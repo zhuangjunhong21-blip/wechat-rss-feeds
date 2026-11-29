@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-11-29T07:09:12+08:00",
+  "generatedAt": "2026-11-29T08:37:48+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 5,
@@ -21,9 +21,9 @@
           "contentLength": 3581,
           "hasFullContent": true,
           "hash": "4533fc0cd3285d9c8c4abf830edd459ea9e04dd36800b4264ce75789c9562372",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "文章从网友把《疯狂水世界》戏称为《GTA 6》的对手切入，对比两款游戏使用生成式 AI 的不同路线。《GTA 6》由人工打磨开放世界，靠任务设计、物理反馈和系统联动构建沉浸体验。《疯狂水世界》用 AI 批量制作肥强短剧，测试广告转化，并把短剧放进游戏以提升留存。文章认为，AI 能降低获客成本，但广告与实际玩法的落差可能影响留存。未来，3A 大作或借 AI 辅助开发，小游戏则会尝试把流量沉淀为长期 IP，扎实的交互体验仍是留住玩家的关键。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-11-29T08:35:37+08:00"
         },
         {
           "title": "谷歌正在打造一台「AI 红果机」，把你的生活拍成24小时播放的爆款剧",
@@ -33,9 +33,9 @@
           "contentLength": 4230,
           "hasFullContent": true,
           "hash": "2dd263e989f3478c36eecc84b9fa173f7c9a47e579b1b653b2931ad49ed21661",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "谷歌在一项专利申请中提出「My Channel」，为每位用户打造全天候播放的私人电视频道。系统根据观看历史、用户画像和兴趣偏好生成并编排节目，还可利用用户的照片、视频和声音制作数字分身，让本人出演主角，并在节目中插入个性化广告。目前尚无证据表明谷歌正在开发完整产品，但视频生成、数字分身和广告投放等能力已经存在。文章认为，平台正从推荐内容走向按需生成内容，每次观看都可为下一次生成提供参考，而高度个性化的节目也可能让共同的文化体验变少。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-11-29T08:36:03+08:00"
         },
         {
           "title": "《黑神话》制作人：后AI时代人不该再证明自己有用/OpenAI反诉苹果/海康威视回应「取消大小周遭抵制」",
@@ -45,9 +45,9 @@
           "contentLength": 9828,
           "hasFullContent": true,
           "hash": "2c9df6e65ae6a614f0aaf0cab3b0670a7d6ea062cb3fc98d9ca0eb2879a0428d",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "APPSO 汇总科技与汽车动态。《黑神话：悟空》制作人冯骥认为，AI 替代脑力劳动可能削弱普通人的议价能力，降低创作门槛也可能扩大头部 IP 与普通创作者的差距。他建议将部分超额财富作为公共红利按人头平等分配，让人不必为生存终生劳作或证明自己有用。OpenAI 反诉苹果，指控其获取未发布的硬件资料并向供应商施压。海康威视称取消大小周遭员工抵制的报道不实。千问否认后训练负责人离职，小鹏计划明年一季度让人形机器人进部分门店试做导购。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-11-29T08:35:37+08:00"
         }
       ]
     },
@@ -63,9 +63,9 @@
           "contentLength": 2137,
           "hasFullContent": true,
           "hash": "d1a6dd789736ae4659e8df3dbbaa067a2fa227ea4ae330cac15cdd4dfd5983cb",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "据 Datawhale 报道，Anthropic 研究团队借助 Claude 重写黎曼猜想的 Lean 形式化证明，通过展开定义、合并重复推导和替换部分证法，将代码从 1553 万行压缩至约 7.6 万行，保留原有五个定理。MIT、滑铁卢大学和日本理研的研究者分别完成独立核验，紧凑版通过编译和内核检查。目前仍缺少配套论文和数学家的完整审阅，形式化陈述与原猜想是否完全等价仍待人工核对。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-11-29T08:34:33+08:00"
         }
       ]
     },
@@ -81,9 +81,9 @@
           "contentLength": 1769,
           "hasFullContent": true,
           "hash": "d77ad227f2c4c09b9f62db2276b663efecc5664374ff0c7939d368d89eb04764",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "匿名模型 HungerG 的单日用量在 OpenCode 连续四天排名第三，限时免费是走红的重要因素。作者在 Qoder 实测网页、PPT、3D 仓库演示和亲子鼓点游戏，发现它响应快，能高效完成要求明确的任务，也能按反馈精准修正，但审美仍有提升空间。作者认为，评估模型应兼顾智力与「智效比」，也就是从提出需求到拿到成品所花的 API 费用、等待时间和人工干预。模型身份尚未确认，网上主要猜测是 Qwen4-Flash、GLM5.4-Flash 或 Step5。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-11-29T08:35:33+08:00"
         }
       ]
     },
@@ -99,9 +99,9 @@
           "contentLength": 1224,
           "hasFullContent": true,
           "hash": "3928122bdb26638374bbff8064a826b7c2ddf83e574caa3b49b1f063c402ab30",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "文章从近期 GitHub 开源榜单选出三款工具。BatteryHub 在 Windows 10 和 11 的任务栏显示兼容无线外设的电量，支持低电量提醒和历史查询。NeonClipping 根据音量变化、欢呼声和字幕内容寻找长视频的精彩片段，在本地生成带字幕的竖屏短视频。麦田把多平台视频上传、文案和定时发布集中到同一计划，部分平台需手动确认发布，发布后可汇总播放量、互动和粉丝变化，接入自有网站后还能追踪注册与收入来源。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-11-29T08:36:07+08:00"
         }
       ]
     },
@@ -117,9 +117,9 @@
           "contentLength": 4694,
           "hasFullContent": true,
           "hash": "2daa41cf30f72fa98489b0cbd5dd8dc71fdfd04d2cfaf25f63386520ab98f868",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "中国电信用8192张昇腾910C和昇思MindSpore从头训练了Xing4.1-Preview，开放模型权重和API，并发布32页技术报告。该混合专家模型总参数2850亿，单token激活170亿，支持百万token上下文，在SuperCLUE代码和智能体评测中均列第三。团队采用更宽更浅的架构、混合分片和通信调度提升训练吞吐，并通过TeleGym支持长任务续跑。这套训练方案为国产算力集群提供了参考，团队已在昇腾平台上训练万亿参数模型。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-11-29T08:34:59+08:00"
         },
         {
           "title": "最新：黎曼猜想证明通过独立验证！",
@@ -129,9 +129,9 @@
           "contentLength": 2168,
           "hasFullContent": true,
           "hash": "3181296bc0b7d96b7253524e75fb264236cd905d4eb129587c33856d4ddd6877",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "据量子位报道，MIT和滑铁卢大学的研究人员分别从源码编译了约7.6万行的黎曼猜想Lean形式化证明。两组用Comparator逐一核对题面，确认经典黎曼猜想及其推广在内的五项定理全部匹配，仅依赖Lean的三条标准公理，且通过六种检查器复核。MIT研究人员还在Lean中推出了Schoenfeld误差界。滑铁卢团队已整理出证明主线，三个中间结果的完整推导仍需查阅代码。截至发稿，克莱数学研究所仍将黎曼猜想标为「Active」。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-11-29T08:34:19+08:00"
         },
         {
           "title": "合并模型不用重训了！360×北大直接改权重，5.43%参数融出互补能力｜NeurIPS'26",
@@ -141,9 +141,9 @@
           "contentLength": 3487,
           "hasFullContent": true,
           "hash": "7e055df02f901e04ee7deae03e8a67727842ed9254a4ebe62a1aa42097578895",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "360智脑与北京大学提出稀疏互补融合方法SCF-RKL，将权重差幅度与行级反向KL散度结合，筛选少量参数并直接用互补模型的对应权重替换，其余沿用锚点模型。融合无需训练数据、模型采样或梯度更新。Mistral-7B实验仅替换约5.43%的参数。GSM8K测试中，四组模型对的长度型生成失调率均低于1%，部分基线超过97%。TinyR1实验显示，融合可提升数学与科学专家的综合得分，也能改善代码和安全评测表现。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-11-29T08:35:03+08:00"
         },
         {
           "title": "量子位编辑作者招聘",
@@ -153,9 +153,9 @@
           "contentLength": 1697,
           "hasFullContent": true,
           "hash": "981faa8e8a31e86c347966355d1a692ef64104c461152ef3c27682d642babf66",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位在北京中关村招聘AI编辑作者，开放AI产业、财经商业和产品三个方向，分别聚焦芯片、AI基础设施与云计算，创投、财报与资本动向，以及软件应用与硬件终端。社招按能力匹配编辑、主笔或主编，分别看重通俗表达、原创深度写作和选题带队能力。校招面向应届毕业生，接受可转正实习，并提供主编一对一指导。应聘者需将简历和代表作品发至招聘邮箱，在邮件主题注明应聘方向及姓名。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-11-29T08:34:59+08:00"
         }
       ]
     }
