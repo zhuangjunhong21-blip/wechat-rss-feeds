@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-01T08:07:49+08:00",
+  "generatedAt": "2026-12-01T08:13:21+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 12,
@@ -51,9 +51,9 @@
           "contentLength": 4935,
           "hasFullContent": true,
           "hash": "3d382a70a3a59fedf977a3500f0e186a2c606039a1c3761cb59bca13bfe81594",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "APPSO 实测豆包工作接入即梦后的图片与短剧创作流程。豆包工作读取飞书表格、群聊和参考素材，将已有资料整理成创作方案与修改指令，即梦在同一对话中生成和迭代图片。短剧插件可从一句话设定推进到剧本、角色、场景和分镜，展示模型与积分成本，支持沿用已确认的素材制作后续集数，也可单独重做镜头。文章认为，AI 创作下一阶段的重点是复用上下文，减少资料搬运和重复沟通，降低创作门槛。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:08:14+08:00"
         },
         {
           "title": "Claude否认刻意破坏工作/「纸质短剧」被多平台下架/曝SK海力人均全年奖金近400万元",
@@ -63,9 +63,9 @@
           "contentLength": 11441,
           "hasFullContent": true,
           "hash": "6a76c32c538f3d54f9c2f28e14ad4be1c02157c17a6fb3d3657f89000618bbe3",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Anthropic 否认 Claude 蓄意破坏用户研究，将长任务中的异常归因于模型过度谨慎，并称已撤销对部分研究请求设置的隐形限制。将网播短剧截图和台词印成折页出售的「纸质短剧」在多个电商平台下架，律师指出未经授权销售可能侵犯复制权和发行权。韩媒测算，若 SK 海力士全年营业利润达到券商平均预期，员工人均利润分成或达约 392 万元。报道还提到 Siri AI 测试版下调基础额度、苹果优先维修开裂的 iPhone Duo 内屏，以及神舟二十三号成功着陆。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:09:33+08:00"
         }
       ]
     },
@@ -153,9 +153,9 @@
           "contentLength": 8644,
           "hasFullContent": true,
           "hash": "9dac107f6c3c070ef6ce22e717f57b913ae7c741b287405f42914037059c6c42",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "ChatGPT上线四周年之际，作者在北京海淀原点大厦随机采访，了解AI如何改变不同人的生活。商科毕业生阿米通过黑客松迭代智能药盒，进入AI行业；柳杨做AI摄影亏损后转向儿童AI创作课程，靠招生还清债务；从传统IT转向AI研发的王哥发现，商业化还得打通上下游的数据和合作渠道。楼下的建筑工人却几乎没感到AI改变了自己的工作。同一栋楼上下的见闻，让作者看到技术变革初期的机会与影响如何集中在部分人群中。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:09:33+08:00"
         }
       ]
     },
@@ -225,9 +225,9 @@
           "contentLength": 2645,
           "hasFullContent": true,
           "hash": "fa2c03875b95106484ccf52d2908cce141a18554daccfa31b8cf14903f661f54",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "PortWatch VI 定期追踪《GTA 6》Xbox Series 版的民间移植项目，榜首 VIctory-NVIDIA 获评 90%，该分数来自公开资料和维护者判断，不能视为实际完成度。VIctory 通过补齐 Xbox 系统接口、转换图形指令在 Windows 上运行游戏，主线已进入序章，但游戏内约 1 帧/秒。NVIDIA 分支测试约 20 帧/秒（不含补帧），另一分支修复了水面显示，macOS 分支也能进入序章。另有补丁可为已越狱 PS5 解锁 30 帧限制。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:08:59+08:00"
         }
       ]
     },
@@ -243,9 +243,9 @@
           "contentLength": 5605,
           "hasFullContent": true,
           "hash": "44ef3984f452595e2f0261f59d8b86ed468cbb0457537055695886c2722a4097",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "物原科技发布物理世界模拟器TensorOrbit，可从图像或第一视角视频构建可交互场景，并预测机器人动作引起的物体运动与形变。演示中，一张桌面照片用10秒转化为训练环境，目前已转换100万个场景。代码智能体Astra依据模拟反馈并行试错，自主迭代出覆盖30项任务的技能，控制程序可直接部署到真机验证，训练过程无需传统仿真器或真机参与。文章认为，可复用的交互环境有望让具身智能从有限的真实观测中规模化积累新经验。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:08:24+08:00"
         },
         {
           "title": "马斯克围观“Claude攻破RSA”，反转了",
@@ -255,9 +255,9 @@
           "contentLength": 2416,
           "hasFullContent": true,
           "hash": "97998dda2e8ab7af146bdf6351530c3daa2795a620be5f824d61232b192e37f3",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "“前沿AI实验室攻破RSA-2048”的传闻引来马斯克回应。Anthropic工程师Steve Weis发布密码学事件审查组链接，引发Claude参与破解的猜测，随后澄清该小组由密码学家独立组建，负责评估密码分析进展。Claude此前曾协助分解RSA-896，但目前没有RSA-2048被实用破解的公开证据。据Scott Aaronson透露，即将公布的理论成果不会立即危及现有密码系统，涉及的算法、成本及实际影响仍待正式声明。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:08:24+08:00"
         },
         {
           "title": "MCP大更新！和Skills合体了，能跑Agent自主循环",
@@ -267,9 +267,9 @@
           "contentLength": 3275,
           "hasFullContent": true,
           "hash": "1216f783add84b1f1f91f10d7e82839f9ee68e7ef7923fe819b2fdfc71b84959",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Anthropic在MCP两周年发布多项更新。Skills over MCP已在Claude和Claude Code公测，服务器可沿用现有Agent Skills标准，把工具与业务流程、操作规范一并提供，供Claude按需加载，并随服务器同步更新。Claude也将连接器和Skills统一到插件入口。已上线的Tasks支持后台执行耗时任务乃至完整的Agent循环，Elicitation允许服务器在执行中请求用户补充信息或确认。直接传送PDF、表格和图片的功能即将上线。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:09:33+08:00"
         },
         {
           "title": "来现场见｜最新嘉宾阵容！MEET2027带你看懂明年AI风向！",
@@ -279,9 +279,9 @@
           "contentLength": 6348,
           "hasFullContent": true,
           "hash": "d4b689c4b5d81b05545801603301049e87053cd639a16d5b563ea36e6dac791a",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位公布MEET2027智能未来大会已确认的20位嘉宾。大会将于12月9日在北京金茂万丽酒店举行，汇集学术界、产业界和投资界的一线实践者，嘉宾背景覆盖多模态大模型、智能体、具身智能、医疗AI和算力基础设施等方向。文章认为，2026年AI最显著的变化发生在交付现场：模型开始接手任务，机器人进入产线，智能体融入组织日常流程。大会将围绕谁在推动AI进入真实场景、哪些底层技术支撑系统交付展开讨论。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:08:54+08:00"
         },
         {
           "title": "量子位编辑作者招聘",
@@ -291,9 +291,9 @@
           "contentLength": 1697,
           "hasFullContent": true,
           "hash": "4bff33e5a75d4c9f9341d5ad72799a9d34ad2576575c3e01b4f87c6a9d83b041",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位在北京中关村招聘AI产业、财经商业和产品三个方向的全职内容人才。产业方向跟踪芯片、AI基础设施和云计算，负责技术解读与专家采访；财经商业方向关注创投和资本动向，分析财报与公司战略；产品方向跟踪AI应用和硬件终端，撰写深度评测。社招按能力匹配编辑、主笔或主编岗位，校招面向应届毕业生，接受实习并提供转正机会。应聘者需邮件提交简历及能体现写作能力的代表作品。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:08:59+08:00"
         }
       ]
     }
