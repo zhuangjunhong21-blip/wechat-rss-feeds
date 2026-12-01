@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-01T07:09:29+08:00",
+  "generatedAt": "2026-12-01T08:07:49+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 12,
@@ -21,9 +21,9 @@
           "contentLength": 5159,
           "hasFullContent": true,
           "hash": "7dfc561c3bd9a4a341fbacbd0f8761258aa83443469ee59a98c8a55d84229463",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "鲁工比较了199个Coding Plan、93款模型的API报价和8个榜单，将套餐额度统一折算为每10亿Token的成本。按主力旗舰的标准档计算，国内外套餐中位价接近，原厂订阅普遍比第三方聚合套餐便宜。编程工具的调度、缓存计费和短时限额也会影响实际用量。按价格和综合能力计算，全渠道帕累托前沿的6个方案均来自Claude、Gemini和Codex的原厂订阅，按量API更适合临时补充。部分国产模型在编程专项榜上也进入了各自的性价比前沿。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:06:39+08:00"
         }
       ]
     },
@@ -39,9 +39,9 @@
           "contentLength": 4283,
           "hasFullContent": true,
           "hash": "378477fd1fc409f30fee5ba94fbc09a793cf89a7d8073a18669d5075b1fce2ac",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Claude 在没有专用生图模型的情况下，用代码做出了带三维场景、运镜和转场的交互式演示《The Last Boring Slide》。语言模型可以把视觉需求写成规则和参数，交由计算机实时渲染，还能通过编写、渲染、检查和修改的循环优化结果。这种方式便于精确排版、局部编辑和随数据更新，也能生成可调整的教学动画和参数化 CAD 模型。文章认为，编程让通用模型能够调用和组合现有软件、算法与专用模型，竞争范围因此远超编程市场。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:07:15+08:00"
         },
         {
           "title": "豆包工作 × 即梦：把上下文变成创作资产，视觉创作简单到「对话即成片」",
@@ -81,9 +81,9 @@
           "contentLength": 3552,
           "hasFullContent": true,
           "hash": "bed64771aab3982fbd2d60409889c542703c523109cf6d306dd13edd44837d2e",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Anthropic CEO Dario Amodei 宣布，因模型权重保护和对齐尚未达标，下一代 Claude 的预训练将推迟至少六周，逾百名核心研发人员转岗安全，新训成的前沿模型设14天自我改进冷静期。他认为，仅靠企业自律难以防止抢跑，建议立法要求评估内部训练风险、开展强制第三方审计、引入嵌入式评估员，并设置60至90天冷静期和训练及发布的安全门槛。他还敦促美国收紧对华芯片出口和远程算力访问限制，防范模型蒸馏，为安全研发争取时间。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:05:05+08:00"
         }
       ]
     },
@@ -99,9 +99,9 @@
           "contentLength": 6526,
           "hasFullContent": true,
           "hash": "6e65d361e27407397ce2768ec3ced33496c67bcf0ea80e0caeaf335006043874",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Telos 成立四个月后发布首款全模态全双工模型 Telos-Live-1，预览版在 τ-Voice 测试中超过 GPT-Live，达到最佳成绩。模型以毫秒级微轮次对齐视频、多人音频、环境反馈和自身输出，借助保留停顿、插话和打断的真实交互数据，学习何时倾听、发言或调整判断。它能边说边推理，将耗时任务交由后台异步处理。团队正与行业伙伴和开发者在销售对练、互动教学、面试等场景验证模型，计划分阶段开放商业化 API。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:06:04+08:00"
         }
       ]
     },
@@ -117,9 +117,9 @@
           "contentLength": 1553,
           "hasFullContent": true,
           "hash": "3882f082004c80fdcb2a65bf27289682611c5cd7c21cad91f07d1bd886acc4e0",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "刘小排认为，底层模型能力比 Harness 更能决定编程 Agent 的实际表现。他以用户先从 Claude Code 转向 Codex、再涌向 Gemini 为例，指出即使外围工具体验欠佳，更强的模型仍能吸引用户。他还提到，同一模型搭配不同 Harness 时效果差异不明显，而 Vercel 删去 80% 的专用工具后，任务成功率从 80% 升至 100%，Token 消耗减少 37%。他的结论是，Harness 多用于弥补弱模型的不足，模型升级后，旧补丁反而可能拖累表现。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:06:00+08:00"
         }
       ]
     },
@@ -135,9 +135,9 @@
           "contentLength": 2438,
           "hasFullContent": true,
           "hash": "f38f8e50b4d9edd90784ed1192f577b73e0c8ca89cc05dec845c842f5eb0ef6a",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "刘聪实测 TRAE 小助理 2.0，用手机同时交代和查看多个任务。小助理支持跨会话记忆，可把任务分派到自带云电脑或已授权的本地设备，并集中查看产物。他用云电脑制作并一键部署了儿童互动玩具和双模型盲测工具，又调用本地 Spark 盒子生成图片和一段 15 秒视频，还可通过定时任务整理开源模型动态。作者认为，把记忆、多任务调度、端云算力和成果交付串起来，让它更接近能实际干活的个人智能体。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:07:07+08:00"
         }
       ]
     },
@@ -171,9 +171,9 @@
           "contentLength": 11593,
           "hasFullContent": true,
           "hash": "78a0c01f4fb337bbd14302a7bab4f880143b72c2021b900cd400483c0627e97c",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "美国从投资、远程算力和芯片代工三方面收紧对华科技限制。COINS 实施细则草案拟将生物科技、部分 AI 智能体、智能体框架及物理 AI 纳入投资限制，已有企业融资受阻。已生效的 BIS 新规要求海外数据中心为超门槛的高端算力服务申请许可，涵盖训练和推理，并收紧先进芯片代工与封测审查。受访者认为，遏制中国前沿科技发展是美国两党的长期共识，建议企业把合规前置，结合目标市场和供应链规划融资与出海，重视国资带来的订单和产业资源。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:05:35+08:00"
         }
       ]
     },
@@ -189,9 +189,9 @@
           "contentLength": 3795,
           "hasFullContent": true,
           "hash": "5e1895de69c1277552212d975c6ee9d7a95db43a2ae7ba892921cb4ef34c18fa",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "中国电信开源星辰大模型 Xing4.1-Preview，采用混合专家架构，总参数2850亿，原生支持百万级上下文，使用8192张国产昇腾910C和昇思MindSpore框架从零训练，并针对芯片特性优化网络结构和注意力机制。作者实测发现，模型能一次完成交互网页和小游戏，推理价格较低，但尚未进入国内第一梯队，也不支持多模态。作者认为，此次开源的主要意义是跑通了千亿级模型的全国产预训练路径，降低对海外算力的依赖。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:06:43+08:00"
         }
       ]
     },
@@ -207,9 +207,9 @@
           "contentLength": 261,
           "hasFullContent": true,
           "hash": "4df661b25891cab2ef0acc0ce75e3f6254c53fea3f3eef8855fc19765c860878",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "文章以 ChatGPT 四周年为切入点，回顾它发布之初的用户增长。2022 年 11 月 30 日，OpenAI 正式发布 ChatGPT 的研究预览。上线仅 5 天，注册用户数便突破 100 万，两个月后月活跃用户突破 1 亿。原文称其为互联网史上用户增长最快的消费级应用，并把发布当天视为一个旧时代悄然结束的节点。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-01T08:05:26+08:00"
         }
       ]
     },
