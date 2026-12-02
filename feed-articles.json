@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-03T07:20:25+08:00",
+  "generatedAt": "2026-12-03T07:26:00+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 12,
@@ -51,9 +51,9 @@
           "contentLength": 3841,
           "hasFullContent": true,
           "hash": "19546668c3a3c4432124cded729a6b23b2b11a1f275469517f14369143629a7d",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者以新闻学本科四年的亲身经历，回顾 ChatGPT 如何从校园里的新鲜玩具，变成写论文、做小组作业和改毕设的日常工具。毕业时，导师借助 AI 写批注，作者再请 AI 解读，仍没弄清具体该怎么改。作者认为，AI 降低了获取信息的门槛，却没有缓解保研、评奖和求职的竞争，反而让竞争延伸到谁更会用 AI。部分入门工作也能由 AI 完成，加重了毕业生对就业的焦虑。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:21:39+08:00"
         },
         {
           "title": "「股神」巴菲特去世，享年96岁/英伟达联手SpaceX发布太空超级计算机/潘通公布 2027 年度色",
@@ -63,9 +63,9 @@
           "contentLength": 12642,
           "hasFullContent": true,
           "hash": "b36d7bd66839b20e863946351dce77b8d1c09103daaacd1c2de6529831c19929",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "APPSO汇总科技、商业与消费动态。伯克希尔公告称，沃伦·巴菲特于12月1日去世，享年96岁，并将于下届股东大会纪念他。英伟达与SpaceX公布轨道算力系统Kyber Galaxy，体积约为地面版的三分之一，计划2027年发射。潘通选定水蓝绿色Aqua Splash为2027年度色。同日报道还包括力箭一号首次海上发射并将三颗导航增强卫星送入轨道、零跑和小鹏11月交付创新高、小米18 Fold涨价1000元，以及DeepSeek开源已用于线上服务的昇腾推理代码。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:22:20+08:00"
         }
       ]
     },
@@ -93,9 +93,9 @@
           "contentLength": 730,
           "hasFullContent": true,
           "hash": "0a45c6db70c242bb749aefab9c32f4670c19523867e8194af1fe829c4cfefc81",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "据文章报道，巴菲特去世，享年96岁。他从送报少年成长为投资者，将伯克希尔从纺织厂发展为多元集团，并在芒格影响下转向以合理价格买入优质企业。他坚持投资自己看得懂的生意，重视竞争优势和安全边际，倾向长期持有。对AI，他关注失控和诈骗风险，在保险等业务中有限采用。文章称，伯克希尔投资Alphabet看中的是搜索和广告业务的持续盈利能力。巴菲特认为，AI会改变许多行业，企业能否长期稳定赚钱仍是投资判断的核心。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:21:52+08:00"
         }
       ]
     },
@@ -111,9 +111,9 @@
           "contentLength": 1954,
           "hasFullContent": true,
           "hash": "608bfc2510159634e06939689b4c62aab59ab2b6df6425544c566b9b1d66f102",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Founder Park 将于 CES 期间的 1 月 6 日晚在拉斯维加斯举办 AI 硬件交流会，招募 50 支团队，每队用 2 分钟英文讲清产品、解决的痛点和希望对接的合作伙伴。现场设有硬件体验区，未参加路演的团队也可携带产品交流。活动预计 100 至 120 人，全程英文，采用定向邀请和报名审核，帮助软硬件团队对接工程、供应链、北美渠道及投资人。主办方还计划于 1 月 9 日或 10 日在硅谷南湾举办闭门交流，讨论 AI 商业化与早期创业经验。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:21:00+08:00"
         }
       ]
     },
@@ -147,9 +147,9 @@
           "contentLength": 2363,
           "hasFullContent": true,
           "hash": "0d273986f2ccb673f423ad4524eabe82ea74e3ea1587d527467da3b3955db209",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者实测了阿里云 QBot 的多 Bot 协作和云端定时任务。在维护开源项目 Subcast 时，分诊 Bot 先归类并排序 GitHub 反馈，作者确认后，由研发 Bot 开分支修复并补测试，再由验收 Bot 核验。合并后，证书报错和翻译问题得到解决。QBot 还能通过云电脑操作没有 API 的网站，定时生成流量报告。作者认为，这种协作方式让人负责设定目标、规则和关键审批，AI 团队负责分工与持续执行。12 月 2 日至 17 日 23:59，Qoder 订阅用户可领取 1000 QBot 专用积分。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:20:46+08:00"
         }
       ]
     },
@@ -165,9 +165,9 @@
           "contentLength": 7906,
           "hasFullContent": true,
           "hash": "021584b2b835aed728e0c2b4b3c269c3889a8de220937209654d19c505479e57",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者以同时指挥3000个Agent为思想实验，指出AI能力可以即时调用，但验收、协调和决策仍受人的注意力限制，错误也会被更快放大。他提出，AI管理学的核心是在不增加注意力负担的前提下，让更多智能持续、正确地为共同目标创造价值。为此，人需要定义值得解决的问题，拆解任务与依赖，用独立证据和现实反馈验证结果，按风险和边际收益分配算力，并把经验转化为可执行、可修正的制度。即使AI能接手管理，人仍需决定目标、设定边界并承担责任。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:21:39+08:00"
         }
       ]
     },
@@ -267,9 +267,9 @@
           "contentLength": 7143,
           "hasFullContent": true,
           "hash": "9034800a77df7a9d617fb5e32a5a373286eb45de69455b4704710516ebade242",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "亚马逊云科技在re:Invent 2026发布首款开放权重前沿模型Amazon Ergo，采用MoE架构，总参数1.1万亿，支持百万Token上下文，在两项基准测试中均排名第二。Trainium3与专用SRAM芯片分别处理预填充和解码，使Turbo模式推理速度最高达2200 Token/s。文章将Ergo与预算管控、智能路由、企业数据上下文图谱及自动化规则约束等发布联系起来，指出AI Agent正成为云计算的超级用户，推动云服务围绕高频推理、数据查询和安全治理升级。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:21:00+08:00"
         },
         {
           "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
@@ -279,9 +279,9 @@
           "contentLength": 686,
           "hasFullContent": true,
           "hash": "9ad400a71b54c3195dfb72e0a768f20a46acaf210d2c2a0dbbfd02593b26720e",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "2026中国人工智能大会暨全国人工智能学院院长（系主任）年会将于12月5日至6日在成都空港国际会议中心举行。大会由中国人工智能学会于2015年发起，本届聚焦基础理论、关键技术、交叉应用与人才培养，设有10余场主旨报告、30余场专题论坛和1场互动体验展。人才培养是今年的重点，同期年会将围绕学科专业建设、课程改革、师资建设、拔尖创新人才培养及产教融合等议题交流办学经验。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:21:00+08:00"
         },
         {
           "title": "啥？连影视飓风也开始做benchmark了？",
@@ -291,9 +291,9 @@
           "contentLength": 2896,
           "hasFullContent": true,
           "hash": "c0b79117728fc16c88947bacfd182f3a5f131f40c4776ce27fca1461f4806cd4",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "影视飓风联合国科大等机构推出多模态评测基准 MediaStormBench，将影视制作中的实际工作转化为标准化测试。首个子集从330段未调色的实拍素材中各抽取三帧，要求模型仅凭画面判断拍摄所用的Log曲线。13款模型中，Gemini 4 Carbon以25.9%的准确率居首，7款低于始终选择最常见曲线的16.4%基线。提供官方技术规范和测量指南后，模型在合成图像上最高达到82%，在实拍素材上最高仅27%，显示模型仍难以在真实场景中定量分析光线和色彩。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:21:10+08:00"
         },
         {
           "title": "MEET2027最新嘉宾阵容及议程公布！",
@@ -303,9 +303,9 @@
           "contentLength": 454,
           "hasFullContent": true,
           "hash": "9256d31ff60d20b5316600195cc0ba96645b47903ffbf38d612c0a33d543b0ea",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位宣布，MEET2027智能未来大会将于12月9日在北京金茂万丽酒店举行，主题为“智行合一·驭见未来”。组委会认为，技术路线正在收敛，产业格局正在重排，投资逻辑正在转换，三者交汇处有望出现新的突破机会。大会除全天议程外，还预留了交流时间，方便嘉宾、同行与产业伙伴当面交流。正文未列出具体嘉宾名单及分场议程。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:21:39+08:00"
         }
       ]
     }
