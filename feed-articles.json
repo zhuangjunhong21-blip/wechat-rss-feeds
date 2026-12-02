@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-03T07:09:06+08:00",
+  "generatedAt": "2026-12-03T07:20:25+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 12,
@@ -21,9 +21,9 @@
           "contentLength": 4481,
           "hasFullContent": true,
           "hash": "79b5c5b81b0122b6c7a708fb30392ba78baa3c8f1ca48ca3b222dd8ec3b04df5",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "匿名模型 HungerG 是阶跃星辰开源的旗舰模型 Step 5。作者在 Claude Code 中用相同配置，让 Step 5、GLM-5.4 和 DeepSeek V4.1 Flash 完成六项实战任务，由 Gemini 4 Neon 统一评分。Step 5 在网页复刻、金融看板、存量仓库开发和文献转 PPT 中获最佳，数学推导和长图导出两项落后。六项合计消耗 5056 万 Token，较两款对手节省约六成。作者认为，它适合日常代码修改、看板搭建和汇报制作。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:18:20+08:00"
         }
       ]
     },
@@ -39,9 +39,9 @@
           "contentLength": 5849,
           "hasFullContent": true,
           "hash": "a13621d942fbe25ed5e23e063f3bdf61dc925f3e526925228b2df379ae7dd717",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "APPSO在相同环境下对比实测阶跃星辰旗舰模型 Step 5 与预览版。第三方评测显示，新版综合智能指数从29升至40，输出 Token 总量减少约38%，API 成本降低36%。两项编程任务耗时缩短约67%至79%，低思考档已能应付部分简单任务。Step 5 还在零人工干预下完成地图动画并通过全部验收，在演示文稿修改和行业研究中也展现了交付能力。文章认为，按量计费下，旗舰模型的竞争力越来越取决于完成任务的质量、耗时和总成本。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:19:29+08:00"
         },
         {
           "title": "我与 ChatGPT 同窗的四年",
@@ -81,9 +81,9 @@
           "contentLength": 7168,
           "hasFullContent": true,
           "hash": "5b8ba28d95df01a14a115b83ef7358fca1283a17c169f936bdbed9648af374b9",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Datawhale结合官方文档、客户端静态分析和公开实测，拆解 Google Antigravity 的 Swarm 多智能体架构。协调器拆分任务，成员通过共享看板协作，在独立工作树中并行修改，由只读验证员复核，后台监控负责发现停滞。官方评测中，Gemini 4 Neon 换用原生运行框架后，软件工程得分从 12.8% 升至 39.0%。Swarm 适合可拆成互不冲突的子任务、且能独立验收的复杂改造，日常小改动或串行任务更适合用单会话双模型协作。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:18:48+08:00"
         },
         {
           "title": "巴菲特去世",
@@ -129,9 +129,9 @@
           "contentLength": 2443,
           "hasFullContent": true,
           "hash": "4b6bc3d687c66fdeefae9e98a92c696e205b5cd4cde7e8e413426155c20ce49e",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Qoder 的 QBot 将面向开发者的 Personal Agent 扩展为 7×24 在线的 AI 团队。用户向主 Bot 设定目标，由它协调具备独立记忆和职责的专职 Bot，分派任务并推进交接。作者出差时用手机跟进，调度不同模型和已授权的家中设备并行制作两款游戏，并通过主 Bot 反馈修改意见。QBot 也能在云端定时执行巡检等任务。作者认为，这种协作能节省项目管理时间，但新 Bot 仍需磨合，跨设备传文件仍需手动操作。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:19:41+08:00"
         }
       ]
     },
@@ -183,9 +183,9 @@
           "contentLength": 3456,
           "hasFullContent": true,
           "hash": "e5e8d698ea17083c888f913d3723e7b59fdbbeebd6c4f4fd5d01667171cfe64e",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "字节、阿里和腾讯计划在2027年上半年为AI办公投放超10亿元广告，争抢活跃用户和头部企业。尽管部分产品日活已达千万级，厂商披露的收入和客户数口径各异，受访销售仍面临试用多、订单少、采购周期长的问题，也更愿意卖收入更高的云资源和模型API。企业买了席位还要整合系统，单点提效也难以支撑持续付费。AI编程降低了定制门槛，小团队已能为客户打通多个业务环节，甚至直接带来新增客户。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:18:54+08:00"
         },
         {
           "title": "产业占据全球上游，中国企业还要在海外重学做品牌",
@@ -195,9 +195,9 @@
           "contentLength": 5057,
           "hasFullContent": true,
           "hash": "6aab4993bff81a084f3243d3b20a411f689f9558cbbb5062c78c43e82f6b1dfb",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "中国企业在玻尿酸原料和储能电池等产业上游占据优势，但在成熟的海外消费市场仍需重新建立品牌。护肤品牌凌博士根据亚马逊消费数据调整产品，以自有玻尿酸和次抛包装做出差异。便携储能品牌 GEYOTO 在上市前研究北美用电场景，加入无线快充和防撞保护，并增设美国仓点缩短配送时间。两家企业的实践表明，原料、研发和制造能力可以复用，产品需按当地需求重新设计，还要长期投入合规、履约和售后，才能把产业优势转化为消费者信任。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:19:29+08:00"
         }
       ]
     },
@@ -213,9 +213,9 @@
           "contentLength": 11725,
           "hasFullContent": true,
           "hash": "2b2631f8611c4be37ba9a8d1d0de114ba4375953f95eb6c566982c0ade31b538",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "上周的匿名模型 HungerG 是阶跃星辰 Step 5 的早期版本。正式版在 Artificial Analysis 的综合智能指数从预览版的 29 分升至 40 分，评测输出 Token 总量减少约 38%，单任务 API 成本下降 36%。作者将 API 接入 Qoder，实测瓶中海景、3D 卡包动画、参考图建模、卡纸特效视频和黑洞小游戏，认为正式版指令遵循度高、长程任务稳定、审美有提升，但遇到复杂结构或模糊需求时仍倾向简化。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:18:48+08:00"
         }
       ]
     },
@@ -231,9 +231,9 @@
           "contentLength": 2781,
           "hasFullContent": true,
           "hash": "ff201213834ffd257768790b75ea569a950afa119cf0890d37dbef3b920f4f0f",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者实测 PICO Space Pro，体验了这款头显的轻量佩戴、双眼 8K 显示和 World 应用，并在《星尘》中亲手推动天体，观察撞击碎片如何聚成月球。他还让 AI Agent 阅读开发文档、搭建 Unity 环境，一个多小时做出面向文科生的 10 分钟互动课《走进大模型》，让学习者动手理解词元、注意力和训练。作者认为，AI 与混合现实结合，可以把抽象知识变成可进入、可操作的场景。他已开源课程，并将构建流程封装成插件。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:18:54+08:00"
         }
       ]
     },
@@ -249,9 +249,9 @@
           "contentLength": 2484,
           "hasFullContent": true,
           "hash": "1b458245b8b3292cef4e8e30b698b696cbb027a73d5543f1bb4f428c9dfb0bbd",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "曾以 HungerG 代号亮相 Qoder 和 OpenCode 的匿名模型，实际是阶跃星辰面向编程和办公任务的开源旗舰模型 Step 5，支持百万级上下文和图文输入。作者用相同提示词对比测试像素肉鸽游戏、喷气发动机演示和 3D 传送门，发现 Step 5 在这些案例中交付更快、费用更低，发动机测试中也消耗了更少的 Token。作者认为，这种效率有利于将模型用于需要反复迭代的日常任务，并给出了编程工具、WorkBuddy 和开放平台的接入方式。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-03T07:19:41+08:00"
         }
       ]
     },
