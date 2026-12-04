@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-04T07:09:09+08:00",
+  "generatedAt": "2026-12-04T08:08:48+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 13,
@@ -39,9 +39,9 @@
           "contentLength": 6094,
           "hasFullContent": true,
           "hash": "efde064e141c1d17f94c8e167edc4d54348ee1c6615c1d27d03a69a3a776e0a0",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "MiniMax 发布 3 万亿参数旗舰模型 M4，计划数周后开源。APPSO 通过纯代码 3D 场景、复杂应用、办公研报、批量修图和体育场购票组件进行实测，认为 M4 的前端开发与通用智力工作达到国产领先水平，部分任务可媲美海外前沿模型，人物脸部建模仍有不足。M4 通过稀疏注意力、跨集群训练和 SSD 分担推理缓存降低算力与存储压力，推理效率接近国产千亿级开源模型，价格进入 Flash 档。文章认为，开源后企业可基于自有数据开展深度后训练。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:05:28+08:00"
         },
         {
           "title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
@@ -51,9 +51,9 @@
           "contentLength": 5308,
           "hasFullContent": true,
           "hash": "4ae2baa02e64fbc3c5b235a986633eb44a5ffc83faf6a99d35b470be85837aa5",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "豆包工作 AI 同事已向所有飞书企业客户开放，经管理员审批后以独立身份入职。APPSO 让它担任编辑部项目协调员，在授权范围内跨群同步、更新选题库、参会查进度并跟进待办，还可通过接口或操作界面接入业务系统。供应链和售后案例显示，它能按既定规则串联岗位与系统，缩短测算和响应时间。文章认为，将 AI 纳入组织流程可减少团队沟通与等待，同时需明确权限边界，并由人工确认关键操作、处理复杂问题。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:07:24+08:00"
         },
         {
           "title": "ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年",
@@ -81,9 +81,9 @@
           "contentLength": 3005,
           "hasFullContent": true,
           "hash": "9e7dc6145765229f6b1266aeffc76e79174da372614b5c386a0ca72ee678dcda",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "DeepSeek在透明度中心公布系统性风险管理政策，明确继续采用MIT许可，网页与API服务和开源权重分别审批。拟开源模型须关闭平台安全过滤，在四个高危领域逐项对标最强开源模型与闭源前沿。低于最强开源模型可公开权重；达到开源前沿但低于闭源前沿，须通过红线分析、落实缓解措施并经伦理委员会批准；追平或超过闭源前沿，若无法书面证明剩余风险与红线之间有足够缓冲，则暂停公开权重。评估同时权衡滥用风险与防御收益。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:05:19+08:00"
         }
       ]
     },
@@ -99,9 +99,9 @@
           "contentLength": 519,
           "hasFullContent": true,
           "hash": "03b255d7a9891abc9c482145e38ae50a414fe5f1b000cfc9b2231772a53d2544",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Founder Park 从 Muse 和 Grok Bot 两位产品负责人的访谈中提炼出五条 Agent 产品经验。Meta 的 Muse 定位为长期了解用户的个人助理，Cursor 团队的 Grok Bot 则是一支各有分工、拥有独立电脑的 AI 同事团队。两支团队从真实体验验证需求，先明确 Agent 与用户的关系，再决定产品形态，并按风险安排发布节奏，分别用了 7 个月和 7 周。他们还观察任务执行中的具体问题，从用户意料之外的用法中寻找新的产品与市场契合点。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:06:31+08:00"
         }
       ]
     },
@@ -153,9 +153,9 @@
           "contentLength": 4429,
           "hasFullContent": true,
           "hash": "5d80879d5d6ded4418f8519f8870fec16c27425c17577c9d5508b8c7d08b748f",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "传统短剧审核收紧之际，网易、抖音分别以最高档30万元以上、最高20万元的保底招募互动剧。作者认为，平台看重观众做选择带来的停留和讨论，已有成片的团队可复用经过验证的人设和主线，用 Yoroll 补做分支。《绝杀时刻》在30集里新增30条分支，各路线随后回归原片，按每条1分钟估算，纯算力约2700元。作者建议先挑一部试水，让不同选项带来可感知的剧情差异，再探索游戏改编和角色IP变现。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:06:58+08:00"
         }
       ]
     },
@@ -189,9 +189,9 @@
           "contentLength": 10150,
           "hasFullContent": true,
           "hash": "1dafd82e3a532b695b0cb63367ebea92a150d1d55536591f1e008a8c13f26496",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "从 Alpöge 宣称借助 Claude 证明黎曼猜想谈起，数学博士王小康指出，AI 能跨领域调用方法、加速证明和验证，也让年轻研究者重新思考该学什么，并使期刊面临论文激增的审稿压力。他认为，数学直觉仍需在亲手解决技术难题中培养。未来可由 AI 承担大部分验证工作，数学家则负责提出有价值的问题、理解和简化证明，并把成果传给学生和其他领域。他正通过 EulerVertex 尝试用知识图谱组织数学成果，供研究者持续审阅。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:06:13+08:00"
         }
       ]
     },
@@ -207,9 +207,9 @@
           "contentLength": 4458,
           "hasFullContent": true,
           "hash": "9b02fecca11cf0fb4fed25bcf95a2d2f162d88788cd84ce4c62ac47d4f477d92",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "文章以 PocketOS 删库和编程助手漏洞为例，指出提示词难以约束拥有执行权限的 Agent。Akamai Functions 与 Agent Sandbox 基于 WebAssembly 和 Spin，将 Agent 与生成代码放在两层隔离环境中，默认禁止生成代码联网，仅放行白名单地址，并限制 CPU 和内存。该方案仍处于技术预览，适合短时、间歇性任务。作者认为，AI 代码能否用于生产，取决于运行时能否限制故障造成的影响。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:06:04+08:00"
         }
       ]
     },
@@ -225,9 +225,9 @@
           "contentLength": 3316,
           "hasFullContent": true,
           "hash": "b260c5193e25b874580b647298630ecb86e669377872910eaf0cb7c8c9def8fa",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "12月3日，13个沉寂多年的早期比特币地址陆续转出约650枚比特币，按当时价格约值3600万美元。逐笔记录显示，各地址均将约50枚早期挖矿奖励连同后来收到的零钱，扣除手续费后转入此前为空的新地址。作者据此推测，可能是同一人有计划地迁移资产。文章指出，老地址的公钥早已公开，迁往新地址可降低潜在风险，但这些转账不足以证明比特币已被攻破。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:06:53+08:00"
         }
       ]
     },
@@ -261,9 +261,9 @@
           "contentLength": 4600,
           "hasFullContent": true,
           "hash": "67d703033d175fa5da4eff0d9bbef0dc520181d033f2b7aee4ce5224b22161f0",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位实测了即梦新上线的音频模型 SeedAudio 1.5。模型可结合提示词、视频、图片和音频参考，在保留原画面的同时生成对白、环境音、音效与配乐，单次最长6分钟，混合音频最多可拆成6条独立音轨。作者用谍战短片和眼镜广告验证了配乐、对白及音效与画面节奏的匹配，并用菜市场录音测试分轨。模型支持30种语言翻配，可同步输出成片、内嵌字幕和独立SRT文件。文章认为，这些能力补齐了即梦从图像、视频生成到声音后期的创作流程。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:07:37+08:00"
         },
         {
           "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”生意",
