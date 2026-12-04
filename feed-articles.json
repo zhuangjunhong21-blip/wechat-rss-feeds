@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-04T08:08:48+08:00",
+  "generatedAt": "2026-12-04T08:14:26+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 13,
@@ -21,9 +21,9 @@
           "contentLength": 3958,
           "hasFullContent": true,
           "hash": "07d720390eb6c478ab32adb048e05202663a3380d24752a120855250eb021e21",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "鲁工用LibTV桌面端制作了30秒《姜维传》概念片和26个分镜的《湖心亭看雪》，实测通过本地盘和NAS跨机共享素材，让TV Director调用Blender做白模预演以控制镜头走位，并通过飞书收集审片意见、修改后回传。长片迭代中，智能剪辑能快速出粗剪，但对白间的留白仍需手调。作者用低清素材试剪，定稿后只增强入选镜头来节省积分。他认为，打通本地素材、专业软件和团队协作，能减少文件搬运，让生成和返工更可控。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:10:42+08:00"
         }
       ]
     },
@@ -63,9 +63,9 @@
           "contentLength": 4562,
           "hasFullContent": true,
           "hash": "09fc33189102c6798f896f06edd4fa4bf303a873473f8c64db6a5a4553208ac3",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "ChatGPT 问世四年，周活跃用户达 12 亿，但 OpenAI 的模型领先优势缩小，预计 2026 年将消耗 450 亿美元现金，下调后的融资目标仍未达成。Anthropic 凭借 Claude Code 和企业 API，在第三季度以近 170 亿美元营收超过 OpenAI 的约 100 亿美元，经营亏损也低得多。文章认为，免费用户持续产生推理成本，Google 又有自有算力和成熟业务支撑。OpenAI 需要找到大众愿意付费、足以支撑现有用户规模的 AI 应用场景。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:10:24+08:00"
         }
       ]
     },
@@ -117,9 +117,9 @@
           "contentLength": 3168,
           "hasFullContent": true,
           "hash": "a84ce44fd6f6e5c4ed9ca8dbc12285f639314e39b92697e4c410a0a0840f083f",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "刘小排认为，Orca 的核心价值是把 Git Worktree 融入开发流程。做产品和业务开发时，应在项目的独立 Worktree 中直连 Claude Code、Codex 等编码助手，亲自审查代码改动、把关架构并做关键决策。把开发交给 Bot 群聊会增加 Token 消耗和会话管理负担，也会削弱开发者对产品的把控。作者列举了多模型并行审计、跨机器监控等实践，并建议把 Bot 用于工单分诊、定时巡检和运营杂务。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:11:00+08:00"
         }
       ]
     },
@@ -135,9 +135,9 @@
           "contentLength": 2719,
           "hasFullContent": true,
           "hash": "24a068b5aa0d28c9d8fd53b9f6b8128965d42ce892abbee518201a8d1324e520",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "刘聪用三天在 LibTV 桌面端完成 AI 短片《纸娘》第二集。他通过本地资产库跨集复用角色定妆图，在近百个节点的画布上流畅拖动和缩放，并用 Computer Use 查找港片分镜和配音参考、操作 Blender 预演茶楼戏的人物站位与遮挡，再将截图用作分镜参考。他还试用了本地部署的 MiniMax H3，可用自家显卡生成视频，省下平台积分。作者认为，桌面端能减少团队找素材、对版本和沟通修改意见的时间，让多集作品有更多打磨空间。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:09:57+08:00"
         }
       ]
     },
@@ -171,9 +171,9 @@
           "contentLength": 4601,
           "hasFullContent": true,
           "hash": "0c399bcb53a92a038ba4f96fea39fca85ef6cd02ee3e1be6df6f899016a9f0ff",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者体验了采用分体式设计、头戴部分仅264克的PICO Space Pro，并认为VR长期面临的核心瓶颈是虚拟世界制作成本高、内容消耗快，导致用户少、开发投入不足。PICO World提供可进入和互动的3D世界，PICO CLI则支持用AI Agent生成资产、搭建场景并进行真机调试。作者用自然语言做出了霍格沃茨过山车原型，认为AI有望降低空间内容的创作门槛，吸引更多创作者，打破VR内容供给不足的循环。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:11:09+08:00"
         }
       ]
     },
@@ -243,9 +243,9 @@
           "contentLength": 2319,
           "hasFullContent": true,
           "hash": "db6e4bbd27b1b904e21bd80e7fbeb2abf4bbae6bb06a143e25170a7cec15f68a",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者因 Codex 自带远程功能偶尔加载缓慢、指令反馈滞后，改用 ToDesk 从手机直接控制电脑。Codex 或 Claude Code 可继续在电脑上运行，遇到要调整 Codex 权限，或公众号、小程序后台限制 Agent 操作时，作者便远程接手，处理完再让它继续。文章还梳理了快捷键、鼠标模式、声音传输、远程终端、虚拟屏、隐私屏和文件传输等功能，手机和电脑安装客户端后用同一账号登录即可连接。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:10:15+08:00"
         }
       ]
     },
@@ -273,9 +273,9 @@
           "contentLength": 5833,
           "hasFullContent": true,
           "hash": "646a1389b1c9db8107e2b4332bfdbd5c4e4f6f66993ac59e57cd9deffe474216",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "以估值200亿美元的Mercor为参照，文章拆解了沐晨科技如何规模化交付高阶训练与评测数据。沐晨将任务边界和评分标准写入题包，在受控环境中验证模型的执行过程，并通过专家分工、实操认证和工具复用稳定供给。评测发现的能力短板还会用于下一批训练数据和评测题的选题。按开票额计，沐晨11月单月业务规模约为1月的10倍。文章认为，行业竞争的关键是把专家判断转化为可复现、可规模化交付的工程流程。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:09:25+08:00"
         },
         {
           "title": "老黄穿蓝夹克空降GTC！太空版Vera Rubin亮相，单星算力抵900颗H100",
@@ -285,9 +285,9 @@
           "contentLength": 2135,
           "hasFullContent": true,
           "hash": "776be2548f6c77e5fc5d05d70072647401ac922bac37d40d7e26d4f90fc6ca1f",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "黄仁勋复任英伟达CEO后，身穿蓝夹克突现华盛顿GTC大会，介绍英伟达与SpaceX联合设计的轨道超算Kyber Galaxy。该系统集成72颗Rubin GPU和36颗Vera CPU，体积约为地面版的三分之一，单星推理算力最高相当于900颗H100，首批计划于2027年入轨。黄仁勋设想将工厂和数据中心搬到太空，并建议AI Agent在部署前通过数字孪生环境进行红蓝对抗测试，运行时采用最小权限和持续监控。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:09:25+08:00"
         },
         {
           "title": "来现场见｜硬核嘉宾阵容！MEET2027带你抢先一步看懂明年AI风向！",
@@ -297,9 +297,9 @@
           "contentLength": 6642,
           "hasFullContent": true,
           "hash": "b515ad33ad6a03d8a73b17c2148c5954e47d0159446d4a1fac4dc87fc1566599",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位主办的MEET2027智能未来大会将于12月9日在北京金茂万丽酒店举行，主题为“智行合一·驭见未来”。目前已有21位嘉宾确认出席，阵容涵盖学术界、产业界和投资界，涉及多模态大模型、智能体、具身智能、算力基础设施及医疗、工业等应用。文章将模型接手任务、机器人进入产线、智能体嵌入组织流程视为2026年AI走向实际交付的信号。大会将围绕谁在推动AI进入真实场景、哪些底层技术支撑交付展开讨论。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-04T08:10:11+08:00"
         }
       ]
     }
