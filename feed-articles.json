@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-05T07:09:22+08:00",
+  "generatedAt": "2026-12-05T07:15:05+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 11,
@@ -21,9 +21,9 @@
           "contentLength": 3325,
           "hasFullContent": true,
           "hash": "fda657524ccad33cacea159efa54834bb060af94444c47867b6c42e3f9fd7530",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Antigravity 的原生 Computer Use 仍在 Insiders 内测，支持专属预览窗口和敏感操作审批。公开版桌面端和 CLI 已可通过本地 MCP 接入官方合作方案 Cua Driver。它优先读取 macOS 辅助功能树，遇到无法识别的界面才用截图定位，可在后台操作应用，无需抢占前台窗口或鼠标。作者实测，桌面端约两分钟完成 Zotero 论文检索与总结，CLI 三分钟内完成 ITK-SNAP 影像导入与冠脉长度统计，认为这套方案已能满足日常后台操控需求。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-05T07:11:30+08:00"
         }
       ]
     },
@@ -39,9 +39,9 @@
           "contentLength": 3679,
           "hasFullContent": true,
           "hash": "f1dceffebf1d097f6a36f7cd8f34c3c1e5bfd33855ed62a49148b464b4fbb354",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "一项针对约140名知情志愿者的研究发现，AI智能体能利用公开网络资源和付费查询服务，交叉核验分散线索，推断当事人未直接公开的隐私。在小规模在线测试中，AI花16美元便达到专业私家侦探平均花费284美元取得的成绩。97%的档案评阅者发现至少一处错误，部分错误可能造成重大伤害。文章指出，调查成本下降削弱了信息分散带来的隐私保护，使大规模个人画像成为可能，需要技术、平台与法律协作应对。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-05T07:11:30+08:00"
         },
         {
           "title": "字节最低调的王炸，音频模型的 「Seedance 2.5 时刻」来了",
@@ -51,9 +51,9 @@
           "contentLength": 3310,
           "hasFullContent": true,
           "hash": "c07ff4f47fd064890eab2ff39414a9e8b5f944f187de55e54dbd4c050f400148",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "字节跳动更新 Seed Audio 1.5，将语义理解与声学特征对齐，让模型根据语境调整停顿、语速和重音，同时减少长音频中的音色漂移和漏字，提升有声书、短剧配音和实时语音对话的稳定性。文章对比了 ElevenLabs 的工业化配音、OpenAI 与 Kyutai 的端到端语音交互，以及 Google 将音频生成融入长文本理解的路线，认为独立音频应用降温后，音频模型正成为内容生产和硬件交互的基础设施。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-05T07:14:04+08:00"
         },
         {
           "title": "微信完全适配iPhone Duo/曝美国要求OpenAI和Anthropic暂停密码学研究/苹果2026年度最佳应用公布",
@@ -63,9 +63,9 @@
           "contentLength": 14777,
           "hasFullContent": true,
           "hash": "9b0176ac36f9cd8693e6bbaac0a1020f7b123d931886faaf351b13cb101cc3e2",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "APPSO 实测发现，微信 iOS 版 8.0.81 适配 iPhone Duo，聊天列表和朋友圈可铺满折叠外屏，功能标签移至右侧竖排。据《纽约时报》报道，美国国家安全局要求 OpenAI 和 Anthropic 暂停公开 AI 密码学研究，苹果等八家公司则呼吁加快迁移至 NIST 后量子密码标准。苹果公布 2026 年 App Store 大奖，17 款应用和游戏获奖，(Not Boring) Camera 获 iPhone 年度应用，《明日方舟：终末地》获 iPad 年度游戏。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-05T07:14:11+08:00"
         }
       ]
     },
@@ -81,9 +81,9 @@
           "contentLength": 6964,
           "hasFullContent": true,
           "hash": "a7e0a7da4ea357fafacf2dd27c659f0da55b33efb356c2b03ec808c53a120481",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "阶跃首席科学家张祥雨复盘 Step 5 的后训练。正式版沿用预览版架构，通过缩短思维链、并行调用工具等优化，智能指数从 29 升至 40，单任务平均输出 Token 减少 53%，API 成本下降 36%。张祥雨认为，高质量的模型自主探索轨迹是效率提升的重要来源，模型深度的作用仍缺少明确因果证据。阶跃也在探索用代码表征视觉和用 Loop Transformer 逐步增加有效深度。参数规模更大的 Step 5 Pro 已平稳完成预训练，正在做最后的后训练打磨。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-05T07:12:12+08:00"
         }
       ]
     },
@@ -99,9 +99,9 @@
           "contentLength": 5873,
           "hasFullContent": true,
           "hash": "25778e78aa6b531eb0bb0bcea390674ca2b1ff99f98adda25ed5baff84ecda95",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "刘小排结合自身做产品的经验，解读了 OpenAI 对 1819 位科研人员逾 58 万条科研消息的研究。解释科学概念是最常见的任务，全自动科研仅占消息的 0.4%，近三分之一的初始请求需要人工澄清、核查或修改。科学家在探索阶段让 ChatGPT 提出方向、发现盲区，到了确定问题和核心假设时则由人主导。作者认为，AI 能加快写代码等工作，但时间、人手、经费和验证仍制约科研进度。做产品同样需要亲自理解行业、接触用户并验证想法。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-05T07:13:10+08:00"
         }
       ]
     },
@@ -117,9 +117,9 @@
           "contentLength": 1486,
           "hasFullContent": true,
           "hash": "8c1f244e70669323eda4f32f52f2b23302b2157dc886df7f48e77dd02b167236",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Qwen4-35B-A3B 总参数量为 35B，激活 3B，采用 3:1 的线性注意力与全局稀疏注意力混合架构，部分表现可媲美 125B 的 Qwen3.8-Flash-Next，部署要求更低。作者在 Spark 上初测 Q4_K_M 量化版，速度达到 85 tokens/s。三个交互式前端案例显示，模型具备较好的视觉表现，但布局和交互细节仍需调整。作者认为它适合本地智能体任务，并提到 Qwen4-27B 已在 Transformers 中出现相关 PR，有望近期开放。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-05T07:11:30+08:00"
         }
       ]
     },
@@ -135,9 +135,9 @@
           "contentLength": 6838,
           "hasFullContent": true,
           "hash": "496a2d35794c9bc3a33b79c610b37d4925a0f14ee6fc7e6c3243a70a30d58dd3",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者结合技术报告和实测评估MiniMax M4。这款原生多模态模型拥有2.74万亿参数，支持百万Token上下文，通过稀疏注意力、缓存压缩和SSD预取缓解国产芯片的显存瓶颈，实测生成速度稳定在每秒100 Token以上。技术报告中，M4在30项评测中有27项位居参评开源模型首位。作者认为，其3D、网页和视频生成的审美表现跻身第一梯队，但复杂编程与长程软件工程仍落后于海外旗舰，项目分析任务也偶有查漏和误读。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-05T07:13:34+08:00"
         }
       ]
     },
@@ -153,9 +153,9 @@
           "contentLength": 8055,
           "hasFullContent": true,
           "hash": "8da8e9cf3eaae4444dc4dae15f07787845adfa6a0450704b0d85a5efa1499f4a",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "报道梳理了黄仁勋在美国国会的两次质询。议员围绕英伟达芯片是否经客户 Megaspeed 转运至中国、黄仁勋与特朗普的关系及公司治理追问。黄仁勋承认供应链中存在芯片走私，称英伟达仍在调查相关芯片去向，并承诺强化合规和安全管理、与美国政府合作。国会对英伟达及特朗普政府处理出口管制的调查将持续。出口管制收紧也带来连锁反应，东南亚部分算力租约转售，中国高端服务器涨价，部分科技公司考虑将预算转向国产芯片。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-05T07:12:12+08:00"
         }
       ]
     },
@@ -171,9 +171,9 @@
           "contentLength": 6454,
           "hasFullContent": true,
           "hash": "0cd4dceca37a579dd4b2e818b7d23603b37ee76b727157f805d742318c198fc7",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者在 MiniMax Code 上实测总参数 2.74 万亿、激活参数 660 亿的 M4，测试涵盖游戏开发、视频制作与剪辑、网页生成。M4 用 57 分钟生成 3D 动作游戏，并调度 40 多个子 Agent，耗时 7 小时完成一款机制完整的像素游戏。作者认为，M4 的整体表现已接近 Claude Fable 5.2，视频剪辑仍有差距，API 价格更低。作者还认为，国产芯片推理适配和大规模强化学习能力为 M4 继续缩小差距提供了空间。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-05T07:12:12+08:00"
         }
       ]
     },
@@ -189,9 +189,9 @@
           "contentLength": 3218,
           "hasFullContent": true,
           "hash": "026e7b4be366ca2c2b4f32b599c5705cbd100c311fdac796c35f1cb5f3bc6055",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "联想天禧AI在AGI Bar举办活动，嘉宾围绕个人智能体展开讨论：有人强调个人数据和上下文多在电脑上，有人判断智能体将留在各个超级App内，联想陈学桂则认为用户最终会保留一个主力智能体，由操作系统承载并调度各项服务。作者实测天禧AI的超能模式，发现它能自主拆解电脑体检任务、重试失败命令，并按风险给出清理建议，还支持手机远程派活、同步进度和预览结果。活动后半场以天禧币拍卖联想硬件和啤酒塔。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-05T07:11:30+08:00"
         }
       ]
     },
@@ -207,9 +207,9 @@
           "contentLength": 2936,
           "hasFullContent": true,
           "hash": "8bd808109e0edbf510c68fcf1f7bc6355d1dd62a6869b64f94da0aaae2c28844",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "文章盘点了六个近7天 Star 增长超1000的 GitHub 开源项目。Reloc 可免越狱模拟 iPhone 和 iPad 的位置与移动路线，NO SPEAKER 通过 Mac 触控板马达振动发声，Stream Tube 支持本地订阅和跳过已标记的口播广告。llm.asm 用汇编实现模型推理和小模型训练，推理程序约14 KB，权重需另行下载。100x Engineer Skill 为 Agent 开发加入复审和规则验证，验证仅覆盖建模范围。OpenGame 提供25款可修改的网页游戏模板，支持 Agent 在浏览器中实测。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-05T07:13:10+08:00"
         }
       ]
     },
@@ -225,9 +225,9 @@
           "contentLength": 4574,
           "hasFullContent": true,
           "hash": "02bc429771d913e7c0dab0ca4fac3db90fcf71bda89db67aa88fa1c1f6a197d7",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "豆包工作AI同事于12月3日向所有飞书企业客户开放。它经审批进入企业通讯录，拥有独立身份和可配置权限，团队成员可在群里@它派活、接力改稿。量子位实测中，它跨群补齐信息，制作活动页、主图和短视频，申请素材和数据授权，并在负责人审核后将结果回写台账。恒安集团用它处理售后查询和催办，单次响应从约3分钟降至30秒。文章认为，企业AI正从个人提效走向团队协作，由AI跨系统执行、持续跟进，由人把关关键决策。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-05T07:13:10+08:00"
         },
         {
           "title": "特斯拉机器人明年交付，目标年产百万台！马斯克：全球没对手",
@@ -237,9 +237,9 @@
           "contentLength": 2867,
           "hasFullContent": true,
           "hash": "278ca04aa4bd875b8b4db04a4755a0f3d02dc82b87970ad2c7a9e3cba00d4f49",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "马斯克在特斯拉2026年度股东大会上称，擎天柱人形机器人预计约一年后交付，2027年第四季度实现规模化量产，弗里蒙特产线目标年产100万台。耐用灵巧手、机电可靠性和定制零件供应是主要瓶颈。他称，目前没有其他直接对手具备机器人规模化量产能力。特斯拉还计划逐步停产Cybertruck，将资源转向Cybercab和FSD，并推进自建晶圆厂及年产100吉瓦的光伏项目。特斯拉与SpaceX已成立特别委员会，评估深化合作或合并的可能。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-05T07:13:04+08:00"
         },
         {
           "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
@@ -249,9 +249,9 @@
           "contentLength": 3023,
           "hasFullContent": true,
           "hash": "cf11bbc35b1c0818db96dc44528c06ba36527ebae8913e4707b4d0f2f10823f3",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "SpaceX收购Cursor母公司后，OpenAI曾因担忧服务条款被违反而宣布断供，随后与SpaceX达成新协议，撤回断供决定。更名为Grok Build的编程工具保留GPT直连并接入全系GPT-6，其中6.2 Astra面向复杂排障和架构任务，6.2 Sol侧重日常编码。个人用户须订阅每月30美元起的Premium才能使用第三方模型，并按API价格另付费。OpenAI称新协议加强了对模型及其输出使用方式的保护，文章将此与防范对抗性蒸馏联系起来。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-05T07:12:12+08:00"
         },
         {
           "title": "来现场见｜硬核嘉宾阵容！MEET2027带你抢先一步看懂明年AI风向！",
@@ -261,9 +261,9 @@
           "contentLength": 6642,
           "hasFullContent": true,
           "hash": "8b9c2b25df2375cb9a511c4e5cc69425df0ec11691068cd01a6fa0d54701543c",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位主办的MEET2027智能未来大会将于12月9日在北京金茂万丽酒店举行，已确认21位来自学术、产业和投资领域的嘉宾。大会聚焦2026年AI从模型能力走向实际交付的变化，包括模型接手任务、机器人进入产线、智能体嵌入组织流程。嘉宾阵容覆盖多模态大模型、具身智能、医疗AI、工业质检和算力基础设施等方向，将探讨谁在推动AI进入真实场景，以及哪些底层技术和基础设施支撑这些应用。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-05T07:14:11+08:00"
         }
       ]
     }
