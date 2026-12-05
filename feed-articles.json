@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-06T07:09:35+08:00",
+  "generatedAt": "2026-12-06T07:20:33+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 7,
@@ -21,9 +21,9 @@
           "contentLength": 928,
           "hasFullContent": true,
           "hash": "14ca8220e2dc60a3fd10c9aefc0999978d3555b28620dcf878f3d3e1253fc568",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者用两天时间实测了 MiniMax M4 的几个大型案例，认为实际能力与其 AA Index 47 分相符。M4 较 M3 提升 28 分，追平 Kimi K3.1 Pro、并列开源第一，单任务成本不到 Kimi 的一半。作者指出，M4 通过稀疏注意力和将 KV 缓存卸载到 SSD 来缓解显存带宽压力，体现了算力受限下的工程优化。作者认为 M4 是一款成功的开源模型，但与 Opus 5.5 等海外前沿闭源模型仍有明显差距。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-06T07:15:37+08:00"
         }
       ]
     },
@@ -39,9 +39,9 @@
           "contentLength": 3048,
           "hasFullContent": true,
           "hash": "1b5e0b3e0c646c932ea675e5d2bb98d1698643b8e54e9c7b1047eda02a179c74",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Anthropic 的 Claude 多代理系统用约 11 天将费马大定理的已有证明转写成可由 Lean 检查的形式，抢先完成了数学家凯文·巴扎德原计划用五年实现的目标。巴扎德核验后表示欢迎，认为自动形式化有望让研究边做边验证，帮助发现文献错误、减轻审稿负担。他仍在推进可供人类阅读的证明，并为 Mathlib 补充现代数论基础。陶哲轩则提醒，AI 擅长可验证任务，数学研究和训练应借它增进理解，对难以验证的任务保持谨慎。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-06T07:16:37+08:00"
         },
         {
           "title": "用了 AI 之后，我变得不幸福了",
@@ -51,9 +51,9 @@
           "contentLength": 5342,
           "hasFullContent": true,
           "hash": "2f06141c45010c54b97469ce7d9534bb5d3e660bdc90ed7e60df1f4092480787",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Anthropic 调查约2000名 Claude 用户，半年后回访624人。生活满意度、自我认知和人际关系基本稳定，只有能力自信显著下降，其中18至24岁用户的降幅是整体平均的三倍，四分之一的年轻受访者自述至少一项技能退化。访谈显示，AI 帮助部分用户习得新技能，也让一些人减少了写作、编程和独立思考的练习。使用时长与幸福感几乎无关，主动、有目的地使用 AI，以及感到自身能力得到拓展，与较高的幸福感评分关联更强。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-06T07:18:00+08:00"
         },
         {
           "title": "6.4万元，特斯拉FSD正式入华/ChatGPT付费用户破亿/腾讯叫停员工AI额度试点，外部模型不再设上限",
@@ -63,9 +63,9 @@
           "contentLength": 7804,
           "hasFullContent": true,
           "hash": "8bc63f0594599658ffd67ebee9262cd561cbabf62e6348cde89deed974ba8e30",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "特斯拉在中国公布首批可开通 FSD 辅助驾驶套件的车型，选配价为 6.4 万元，符合条件的车辆交付并购买套件后，预计需 2 至 6 周完成开通准备，驾驶员仍须全程监督。OpenAI 筹备上市期间拟优先推进能较快带来营收的项目，ChatGPT 付费用户已超过 1 亿。腾讯暂停员工 AI 额度试点，12 月 7 日起取消外部模型的额度比例上限，各部门仍可按岗位需求分配总预算内的额度。快报还涵盖工信部规范云服务和算力计费、阿里开源千问模型及《旅行青蛙·中国之旅》取消停运。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-06T07:17:51+08:00"
         }
       ]
     },
@@ -81,9 +81,9 @@
           "contentLength": 12769,
           "hasFullContent": true,
           "hash": "fcdc5b04599094aaebc7665414720273e15ace7f669f7955b8efc6b0bf1e1ef1",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "文章以飞书群接入第一性原理课程知识库为例，拆解 DeepSeek Super-agent 如何缓解多任务协作中的人工跟进瓶颈。实测中，机器人无需被@即可忽略闲聊、主动接手提问，65 秒内引用课件作答，后续跟帖还能唤醒原工单继续教学。系统通过两级消息筛选、讨论串订阅、常驻路由与独立执行会话、工单状态持久化，并行跟进跨周期事务，让人把精力留给决策与验收。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-06T07:16:01+08:00"
         }
       ]
     },
@@ -99,9 +99,9 @@
           "contentLength": 11761,
           "hasFullContent": true,
           "hash": "fca5f03cc747cf5f0559af0b2c7a7978b85ff396b23da247b3fbfb022c26f213",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Vivix 创始人刘宇认为，现有视频模型主要为短剧、短视频等既有内容提效，面向消费者的新格式需要低成本、低延迟，并能响应触屏、手势等多模态输入。Vivix 联合优化模型与基础设施，使 W1 生成 5 秒视频的核心耗时降至 3.5 秒，720P 视频生成成本降至每小时几元。目前用户仍多用它低成本批量生成视频。刘宇预计，创作者将转向设计剧情和玩法，模型则根据用户互动实时生成内容，推动分发从整条视频细化到帧，转折点或在 2027 年下半年。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-06T07:17:00+08:00"
         }
       ]
     },
@@ -117,9 +117,9 @@
           "contentLength": 438,
           "hasFullContent": true,
           "hash": "f6a7e8566573a67d3654ccf7963f9aef2e15cf4e4bf7cab7ebf60cd2967dd860",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Qwen4-35B-A3B 的循环改造冻结了原有参数，仅新增 22.8 MB 的适配器，对中间第 12 至 27 层进行循环训练，共训练 40 步。LiveCodeBench v6 得分从 48.3% 升至 66.7%。Strata 已适配该模型，作者实测生成速度超过每秒 100 个 token，认为它可以替代两款旧版 Qwen，也能在大部分场景替代 Qwen-Flash-Next。作者同时指出，更大的参数规模仍需充分的后训练。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-06T07:15:33+08:00"
         }
       ]
     },
@@ -135,9 +135,9 @@
           "contentLength": 1417,
           "hasFullContent": true,
           "hash": "b489507bfe8f80dc8405672527c2412fa60b1259c025746ac0bea02124f44a35",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI 与加州政府签署协议，通过 OneGov 将 ChatGPT 企业版的政府采购优惠从联邦扩展至州和地方，约 2300 万美国公职人员符合资格。协议免收许可费，用量费减半，无最低人数或消费要求。各机构可自行控制支出，政府业务数据不用于模型训练，OpenAI 还提供公务员培训和网络防御服务。文中以税表数字化、多语种通知翻译和公共卫生文献综述为例，说明 AI 可将部分政务流程从数周缩短至数小时或数分钟。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-06T07:16:37+08:00"
         }
       ]
     },
@@ -153,9 +153,9 @@
           "contentLength": 4854,
           "hasFullContent": true,
           "hash": "a3c116543d29f5a88d4b5b5adb05def92a97ae070d75a14b629c5bb4c8b97a6c",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "逐际动力提出用机器人净值（RNV）衡量上岗价值，将各岗位的工作时长乘以对应时薪后加总，再扣除人工陪护成本。提高自主性可减少陪护，增加可复用技能可拓展岗位。张巍认为，当前机器人落地更缺技能，具身智能应像制造业一样，用物理产线生产本体、用数字产线生产技能。逐际动力借助视频、仿真和自动标注降低训练成本，推出技能开发平台和商城，让机器人按岗位部署技能，并用上岗数据迭代。张巍预计，2027年将是验证产品市场契合度的关键一年。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-06T07:16:01+08:00"
         },
         {
           "title": "Claude之父：黄仁勋是个贪婪的人",
@@ -165,9 +165,9 @@
           "contentLength": 3405,
           "hasFullContent": true,
           "hash": "aabea00e4e9684a59b22e10afbed620fc736b72b83c26cb544543f1117343cc4",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "据《华盛顿邮报》援引Anthropic前员工回忆，公司寻求海湾资本的内部沟通外泄后，CEO达里奥·阿莫代伊在一次全员会上强调自己仍会坦率发言，并称黄仁勋「贪婪」，具体原因不明。文章由此切入Anthropic的内部文化：双周全员会公开讨论公司问题和战略，会上提出的想法不算正式决策，员工也可在Slack上直接反驳CEO。公司还通过文化面试考察候选人是否认同以AI安全为核心的使命，并在扩张中试图保留这种文化。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-06T07:17:09+08:00"
         },
         {
           "title": "最新研究：失眠怕不是缺维D了",
@@ -177,9 +177,9 @@
           "contentLength": 3087,
           "hasFullContent": true,
           "hash": "026fc69db78d6cbfce48efe4e0c8d7f3befd3c0ba832ed9f1ad83ab5404fa8b0",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "约翰斯·霍普金斯大学研究团队对460名40岁以上、认知功能正常的中老年人进行血液检测，并用腕部运动记录仪监测睡眠。维生素D水平最高组比最低组平均每晚多睡近20分钟，夜间醒来后也更快再次入睡。维生素D缺乏者比水平正常者平均每晚少睡约23分钟。脑内维生素D受体、炎症调节和褪黑素合成提供了可能的机制线索，但横断面研究只能说明两者有关，补充维生素D能否改善睡眠仍待验证。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-06T07:17:20+08:00"
         },
         {
           "title": "来现场见｜硬核嘉宾阵容！MEET2027带你抢先一步看懂明年AI风向！",
@@ -189,9 +189,9 @@
           "contentLength": 6642,
           "hasFullContent": true,
           "hash": "de9a32fb901c45641805815e2f9f8acc1f0a17c9cb2ce8bfeaee7499996a4749",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位公布了MEET2027智能未来大会首批确认的21位嘉宾，涵盖多模态大模型、智能体、具身智能、算力基础设施及医疗、工业等应用方向。大会将于12月9日在北京金茂万丽酒店举行。文章指出，2026年AI的重要变化发生在交付现场，模型开始接手任务，机器人进入产线，智能体融入组织日常流程。大会将汇集学术、产业和投资界的一线实践者，探讨AI如何从模型能力转化为可交付的系统，以及谁在推动实际应用、提供底层支撑。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-06T07:17:38+08:00"
         }
       ]
     }
