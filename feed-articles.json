@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-07T07:09:18+08:00",
+  "generatedAt": "2026-12-07T07:14:23+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 6,
@@ -21,9 +21,9 @@
           "contentLength": 7223,
           "hasFullContent": true,
           "hash": "5b60ba8f8ddd664e8ffa03bcbc9e418d0c634f4b4257ed9614e38a5acf59c9a8",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "MiniMax 创始人闫俊杰在伙伴日复盘 M3 掉队后如何做出 M4。公司从单一部门负责语言模型转向全公司协作，自建训练和推理基础设施，用稀疏注意力与 SSD 降低对高带宽显存的依赖，并借助异构芯片和任务调度，将强化学习系统的整体吞吐提升至原来的 5 倍。M4 在 2.7T 基础模型上整合了 28 个专家模型，闫俊杰仍只给它打 50 分，认为强化学习还有很大提升空间，而极致效率是持续推进智能前沿的前提。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-07T07:11:58+08:00"
         },
         {
           "title": "抗癌重大突破！48 小时清除培养皿中的癌细胞，AI 立大功",
@@ -33,9 +33,9 @@
           "contentLength": 3452,
           "hasFullContent": true,
           "hash": "90bbbd02229cc5f56fcdfc02f1f3d2d13796f982ee3ec14d7c1c0ca0ebb7e815",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Google DeepMind 开源了可在消费级 GPU 上运行的 CellGemma。它将基因表达数据转成类似句子的序列，预测细胞对药物和基因干预的反应。研究团队通过逾百万次虚拟预测筛选候选药物，发现其中一种药物预处理能增强 CAR-T 对三种甲状腺癌细胞系中两种的清除效果。一组对照实验中，处理组代表癌细胞的荧光在 48 小时后几乎消失。结果表明 AI 有望缩小实验筛选范围，目前仍处于体外概念验证阶段，尚未进入人体临床试验。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-07T07:12:33+08:00"
         },
         {
           "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
@@ -45,9 +45,9 @@
           "contentLength": 2288,
           "hasFullContent": true,
           "hash": "035de14f7f93908cc14e00386706e0c8767ae3cdae968e3023477d7b3ceef603",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI 与 Anthropic 联合声明称，两家公司在测试尚未发布的 AI 模型时，分别借助模型发现了部分互联网密码学体系中原有的数学弱点。现有发现暂不直接威胁公众，也不影响后量子密码学标准。两家公司已限制研究成果的访问权限，将自身系统迁移至后量子密码学的期限提前到 2027 年上半年，关键系统将更早升级。AI 能加快发现密码学弱点，但全球加密基础设施升级耗时较长，两家公司因此呼吁行业加快迁移。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-07T07:11:58+08:00"
         }
       ]
     },
@@ -63,9 +63,9 @@
           "contentLength": 1916,
           "hasFullContent": true,
           "hash": "5fa75a699f8a295a17e74b6ac43299a377e0a5684f6bb401553a9ded90bc0489",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Datawhale 推出 Hello-Agents 续作 How-Agentic《从零开始设计智能体》，补充 2026 年的智能体新知识与代表性应用。全书共 10 章，上篇讲解基础知识，下篇围绕记忆、多智能体协作、自进化、强化学习、具身智能体和基础设施展开，每个专题都配有可运行项目。手册把核心原理、设计取舍与动手实验串联起来，并提供完整代码和云端镜像，帮助读者从搭建智能体进阶到理解其行为、独立做出设计决策。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-07T07:11:58+08:00"
         }
       ]
     },
@@ -81,9 +81,9 @@
           "contentLength": 12812,
           "hasFullContent": true,
           "hash": "9dc932c13e1d6cc504f64ce84bd970f5a6eeb65ee8b9e6ee0353037ae0fc2d10",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "刘小排与曲凯讨论了AI小团队如何找需求、验证产品与市场匹配并实现增长。他借“四圣谛”拆解方法：收集真实抱怨、追问成因、设想问题解决后的状态，再用AI结合行业理解落地，检验用户是否愿意投入时间或金钱。他以论文虚假引用核验为例，梳理了搜索新词、自身痛点、小圈子、大共同体和全人类共同需求五个层次，强调按自身阶段选择切口、想清楚如何触达用户。他看好能持续接管专业工作的垂直Agent，建议先用盈利小产品稳住现金流。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-07T07:11:21+08:00"
         }
       ]
     },
@@ -99,9 +99,9 @@
           "contentLength": 7128,
           "hasFullContent": true,
           "hash": "a143700a7a54197b69ecdef95a33418397d69071e00e39e22cc28143c62e213f",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "闫俊杰在 MiniMax 伙伴日复盘 M3 失利与 M4 的研发过程。M3 阶段一度只有一个部门研发语言模型，此后公司调整分工，让全公司围绕前沿智能协作，并重构约 80% 的基础设施。M4 在 2.7T 基座上经过两个月强化学习，整合了 28 个领域专家模型。团队用稀疏注意力和 SSD 降低对 HBM 的依赖，将强化学习系统的整体吞吐效率提升至两个月前的 5 倍。闫俊杰认为，效率是持续推进前沿智能的前提，M4 在内部只达到 50 分。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-07T07:12:33+08:00"
         }
       ]
     },
@@ -117,9 +117,9 @@
           "contentLength": 1856,
           "hasFullContent": true,
           "hash": "70abef4dfc19f364dc8561435567a1416b1285e180c70d945da6deb46dca05f2",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "冯骥试玩多款用 Fable 5.2 制作的网页游戏，其中不少由开发者用几句提示词生成。GitHub 开源项目 Awesome Fable 5.2 汇集了这类游戏、3D 场景和互动作品，不少可直接试玩，部分公开了源码和提示词。另一个开源项目 OpenGame 提供跑酷、赛车和解谜等游戏模板，用户可让 Codex 或 Claude Code 按文档接入，在模板基础上修改场景、关卡和玩法，并连接 AI 服务生成角色图片、音乐、配音和视频素材。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-07T07:12:33+08:00"
         }
       ]
     },
@@ -135,9 +135,9 @@
           "contentLength": 7703,
           "hasFullContent": true,
           "hash": "d73095e44866a6996200a30bb3777e6dc54f3414251731e0237603cd00e2638d",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "中国电信正式发布用8192张昇腾芯片训练的星辰大模型Xing4.1-Preview，总参数2850亿、激活参数170亿，支持百万Token上下文，主打编程和长程智能体任务。量子位实测7个场景，模型完成了游戏与3D交互开发，并在模拟任务中定位宽带认证故障、查明销售增长却转亏的原因、修复大型代码仓库的退款缺陷。模型通过混合专家架构、长上下文优化和TeleGym后训练提升长程任务执行效率，实测未对百万Token上下文进行满载验证。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-07T07:11:21+08:00"
         },
         {
           "title": "MiniMax闫俊杰复盘：内部给M4打分不及格，模型RL仅用两成算力",
@@ -147,9 +147,9 @@
           "contentLength": 4411,
           "hasFullContent": true,
           "hash": "13235199a3ed6f9c3d2d1d0a4fe881f6486284c3ae805d34c014ccc366fae2b9",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "MiniMax创始人闫俊杰复盘M4研发：M3受挫后，公司集中资源研发语言模型，一年内重构约80%的底层基础设施，在2.7万亿参数基座上训练并融合28个领域专家模型。团队用稀疏注意力和SSD预取缓解高带宽内存瓶颈，通过预测式调度和推理优化，让万卡级强化学习系统的吞吐在两个月内达到此前的5倍。M4内部评分仅50分，本轮强化学习使用全公司20%的算力，下一代计划提高至50%。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-07T07:11:21+08:00"
         },
         {
           "title": "配个“错题本”，Agent越学越聪明！南理工等让补丁经验跨漏洞复用，修复率达90.46%｜ICSE'27",
@@ -159,9 +159,9 @@
           "contentLength": 3032,
           "hasFullContent": true,
           "hash": "4bdd5dc4513a77cefb72d63ca4947022652251ea74f3f5ea8c7e024d683764ae",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "南京理工大学等团队提出 EvoRepair，让漏洞修复 Agent 在无需微调模型的情况下复用历次成功和失败的经验。系统在修复前按相关性和质量检索经验，修复后从尝试记录中提炼新经验，通过评分更新经验库。基于 GPT-5-mini 的 EvoRepair 在两个基准的 430 个漏洞中，最多 15 轮累计有 389 个补丁通过基准验证，修复率为 90.46%。五个模型引入经验后均修好了更多漏洞，迁移到 Java 漏洞时提升较小。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-07T07:11:21+08:00"
         },
         {
           "title": "倒计时3天｜硬核嘉宾阵容！MEET2027带你抢先一步看懂明年AI风向！",
@@ -171,9 +171,9 @@
           "contentLength": 6642,
           "hasFullContent": true,
           "hash": "0c6dce5900338f0d8e681372e17d05fca7deecc74d0171ff6897450c182cfe9f",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位主办的MEET2027智能未来大会将于12月9日在北京金茂万丽酒店举行，已确认21位嘉宾，涵盖学术、产业和投资领域。大会聚焦2026年AI从模型能力走向可交付系统的趋势，包括模型接手实际任务、机器人进入产线、智能体融入组织流程。嘉宾将结合多模态大模型、医疗应用、具身智能和算力基础设施等方向的实践，探讨谁在推动AI进入真实场景，以及哪些底层技术为规模化交付提供支撑。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-07T07:11:58+08:00"
         },
         {
           "title": "只剩3天！AI圈一年一度的年终聚会等你来！",
@@ -183,9 +183,9 @@
           "contentLength": 451,
           "hasFullContent": true,
           "hash": "0323613337f7dee308250bdf1f87ee7db5ab717d98a83e02acd9991380027ac0",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位发布MEET2027大会报名预告，活动将于12月9日在北京金茂万丽酒店举行，聚焦AI技术演进与商业化落地。议题涵盖递归自我进化、通用循环模型、物理AI与具身智能、国产异构算力、AI4S及量子计算。大会邀请中科院自动化所、百度、蚂蚁、商汤等机构和企业的嘉宾，并安排与同行交流的时间。现场将揭晓「2026人工智能年度榜单」，发布「2026年度AI十大趋势报告」，回顾年度进展并展望2027年的技术与商业走向。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-07T07:12:33+08:00"
         }
       ]
     }
