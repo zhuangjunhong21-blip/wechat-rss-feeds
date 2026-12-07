@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-08T07:09:40+08:00",
+  "generatedAt": "2026-12-08T07:16:22+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 11,
@@ -21,9 +21,9 @@
           "contentLength": 3184,
           "hasFullContent": true,
           "hash": "ae92a2f8a413d01ce829a9e29e6d1f42b646fd7ebbde0924cfe7e32a39171d83",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者用 llama.cpp 在两张改装的 48GB RTX 4090 上本地部署 Qwen4-35B-A3B，并接入 Claude Code。双卡 BF16 在 32K 上下文下约为 95 tok/s，百万上下文接近填满时仍达 44.6 tok/s，但首字需等约 7 分钟。N-gram 推测解码将旧代码改写从 89 提升至 165 tok/s，从零写作则略慢。单卡预加载 Q8_0 后约达 120 tok/s，作者认为已能满足日常本地编码需求。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:11:56+08:00"
         }
       ]
     },
@@ -39,9 +39,9 @@
           "contentLength": 3830,
           "hasFullContent": true,
           "hash": "358636f4b7ff68711f99d2a6d3a85cbddff4242d4449a38c1bec95747902d4d7",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "DeepSeek、MiniMax 和中国电信展示了如何用国产芯片训练和部署大模型。DeepSeek 将推理分阶段部署并优化算子，在昇腾上验证了真实流量下的性能，按闲时 API 价格折算，单卡每小时收入约 118 元。MiniMax M4 用稀疏注意力和 SSD 缓解显存限制，并将分散集群训练的专家模型蒸馏为统一模型。中国电信通过调整模型架构和通信方式提升训练吞吐量。文章认为，在算力受限的情况下，跑通国产芯片上的训练与推理，比短期榜单领先更有助于掌握迭代主动权。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:12:59+08:00"
         },
         {
           "title": "奥特曼：我们正处在奇点前夜，下一代 AI 将发明过去无法发明的东西",
@@ -51,9 +51,9 @@
           "contentLength": 10812,
           "hasFullContent": true,
           "hash": "859a9525c1b85ba1f5e481c1f02a172a2b66d9a31bcefd184b141d326ef35157",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "奥特曼在 a16z 播客中称，AI 的数学突破让后量子加密迁移更紧迫，也让技术进展更难预测。他认为，人类正处于「奇点前夜」，下一代模型借助大规模算力和数据闭环，有望实现过去无法完成的发明与发现，智能体集群则能协同攻克更难的问题。他主张为 AI 的发展速度和能力设定共同上限，以应对递归自我改进的风险，确保人类保有主导权、避免权力过度集中。他预计，AI 会带来大规模通缩与生活质量提升，并激发类似文艺复兴的创造力。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:13:50+08:00"
         },
         {
           "title": "美司法部：暂无证据表明黄仁勋违法/曝苹果探索智能体版App Store/红果短剧撤下「重生」「穿越」标签",
@@ -63,9 +63,9 @@
           "contentLength": 10658,
           "hasFullContent": true,
           "hash": "fb73e547b6dad88dc7f98d41b9cb0694878542a9e6b620f3570191e35fe7b694",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "APPSO 汇总科技、产业与文娱动态。美国司法部称，暂无证据表明英伟达或黄仁勋违反美国刑事法律，调查聚焦 AI 服务器的下游流通与转售。据报道，苹果正讨论为 AI 智能体设立专门的 App Store，下载应用时或自动安装配套智能体。红果短剧撤下热播榜搜索导航中的「重生」「穿越」等标签，手动搜索仍可找到部分剧集。OpenAI 与 Anthropic 发现部分加密技术存在弱点，宣布提前迁移至抗量子密码；天问二号首次取得小行星样品。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:14:51+08:00"
         }
       ]
     },
@@ -81,9 +81,9 @@
           "contentLength": 282,
           "hasFullContent": true,
           "hash": "fc8c39825463e1cbe563438d2252b7a24817a3662778a7a7c0d4ec2e5f0c7f1f",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Datawhale 在八周年之际推出 Hello-Agents 的免费开源续作，面向希望从零开始设计智能体的 AI 学习者。续作提供 10 章中文教程和完整可运行的源码，通过 6 个实战项目，带读者动手探索长期记忆、多智能体协作、自进化、强化学习、具身智能和智能体基础设施等方向。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:12:59+08:00"
         }
       ]
     },
@@ -99,9 +99,9 @@
           "contentLength": 12114,
           "hasFullContent": true,
           "hash": "bccae516368440bdfc4f61972ede37149108ace65ac2f0ef15698be309840bad",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Today AI 创始人齐俊元认为，能以低成本持续在线、主动提供个性化帮助的 Personal AI，有望成为超级入口。大厂入局后，创业公司仍有两条路：趁产品形态未定率先迭代，以中立身份成为各方的合作伙伴。Today 从交互、执行和记忆入手，优化云端基础设施和模型，并通过操作浏览器、打电话和改造接口连接现实服务。齐俊元把认真做数据标注、评测和服务接入视为核心竞争力，计划在 2027 年探索多模态交互、长期任务交付和硬件连接。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:12:52+08:00"
         }
       ]
     },
@@ -117,9 +117,9 @@
           "contentLength": 7364,
           "hasFullContent": true,
           "hash": "39f9f521074ec854e95a639f1d5c257b01ff7ad1209e358671e2eb9ac3c7fdf9",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "刘聪NLP在RTX 4090（24GB显存、48GB系统内存）上实测Qwen4-35B-A3B。相同短题下，Strata与llama.cpp的生成速度分别为228.6和69.1 tokens/s。Strata借助动态专家缓存、KV流式加载和MTP草稿解码，在8K至128K输入测试中均超过200 tokens/s，并可配置256K上下文。原文给出Windows部署及WorkBuddy接入步骤。作者认为，该模型能胜任网页生成、文档处理和发票识别等本地办公任务，复杂任务仍受模型规模限制。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:11:56+08:00"
         }
       ]
     },
@@ -135,9 +135,9 @@
           "contentLength": 7538,
           "hasFullContent": true,
           "hash": "1eb85fab7718776ebda0b374b544ed40f19d7cdc918954792c9ff91cc12f1142",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "阿里视频模型 HappyWan 在 LibTV 联合首发，单次最长生成45秒，最高支持1080P。作者用参考图、参考视频和分秒提示词实测打斗、《偷桃》改编、广告、武术动作迁移、多语种对话和微表情六类场景。成片能一次呈现完整剧情与情绪递进，多语种对白、细腻表演和长镜头表现突出，复杂动作仍偶有僵硬或穿帮。参考视频会强烈影响动作节奏，想改变剧情推进，需要在提示词里按秒写明场景转换。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:11:56+08:00"
         }
       ]
     },
@@ -153,9 +153,9 @@
           "contentLength": 12039,
           "hasFullContent": true,
           "hash": "91763e4b9d6ecbd66a4916d443afa090fcc33c5271dd177418d8889de7c79798",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "文章从RSA和椭圆曲线密码依赖的数学难题讲起，梳理了AI发现密码学弱点、美国政府敦促升级、科技公司加速迁移及比特币市场恐慌的经过。据文中转述，OpenAI与Anthropic分别发现了部分现用密码体系的底层弱点，现行后量子密码标准未受影响，公众也未面临即时威胁。作者认为，AI可能缩短从理论突破到实际攻击的时间，因此基础设施能否快速切换算法，以及各方如何协调披露敏感发现，将成为关键。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:15:48+08:00"
         }
       ]
     },
@@ -171,9 +171,9 @@
           "contentLength": 44403,
           "hasFullContent": true,
           "hash": "50e3ab614901d551a579e1817d038b3e378841a2bbc8205a3268ad74f6538c88",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "阿里与LibTV联合首发融合HappyHorse和Wan的AI视频模型HappyWan，最长可生成45秒视频，支持最多70个图片、视频和音频参考，官方定价为每秒0.60元。作者用纯提示词生成动漫打斗，并展示了结合角色参考图的写实动作片测试。作者认为，HappyWan整体接近一流水平，在电影级人物表演、长镜头和高质感商业广告上可与Seedance 2.5竞争。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:11:56+08:00"
         },
         {
           "title": "全免费、小白直接用！这份开源《Agent人生指南》太香了～",
@@ -183,9 +183,9 @@
           "contentLength": 4891,
           "hasFullContent": true,
           "hash": "3aadbbdc18d70e5ac44d536b9001a444d4c6cedbb65038e93ea6d2e0753504c2",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "袋鼠帝推荐免费的开源《Agent人生指南》，覆盖20个生活场景，提供178条可按需修改、直接交给AI执行的指令。他搭配灵光App，按距离和食客口碑筛选附近餐厅，并用它规划外出期间的宠物照料、了解肠胃镜检查准备。他还测试了用抖音CLI分析内容偏好、筛选收藏，将整理的指令提交给项目审核，部分任务目前仍受权限限制。作者认为，这套组合能帮普通人查资料、做规划并持续跟进生活琐事。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:12:59+08:00"
         }
       ]
     },
@@ -201,9 +201,9 @@
           "contentLength": 1108,
           "hasFullContent": true,
           "hash": "cd5c4d70a4e0c2688ea88c3522ce7a9edfbde0f5fa86f2b4c71cc6aa04c91169",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "谷歌 DeepMind 开源 Formal Papers 项目，用 AI 读取两万多篇数学与计算机论文的 LaTeX 源文件，将定理写成 Lean 代码并交由编译器逐步检查。编译报错就退回重写，证明不得跳步，还要为带前置条件的主定理验证这些条件能同时成立。项目在 829 篇论文中发现反例，占全部论文的 3.3%。其中，Gemini 4 用一条由 8 个节点组成的链推翻了图灵奖得主 Robert Tarjan 与合作者论文中的定理 2，两个算法在第三轮记录的节点上级已出现分歧。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:13:43+08:00"
         }
       ]
     },
@@ -219,9 +219,9 @@
           "contentLength": 2186,
           "hasFullContent": true,
           "hash": "778c8fdf10c7708726599fee1b4c1f379cbc8b1a3b9c31a41df9ba3f2d180752",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Luna 同传是一款低延迟的开源实时语音翻译工具，发稿时已获 4000 多个 GitHub Star。它可通过麦克风或录音输入生成译文字幕并播放译音，支持讲座单人同传、多语言同步翻译和双人轮流对话。Web 和 iOS 端已开源，安卓和 macOS 端仍在开发。文章演示了如何用 Docker 本地部署，先用模拟模式验证字幕和回放流程，再配置 Luna API 启用真实翻译。如需同时显示原文字幕，还可接入百炼。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:14:51+08:00"
         }
       ]
     },
@@ -237,9 +237,9 @@
           "contentLength": 6587,
           "hasFullContent": true,
           "hash": "643636ee9a72d5649c03b94e8c8827f2180e5d2a60bf0aac286aa3d852d37014",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "AI初创公司InfiX以百万美元级成本预训练了总参数2090亿、激活参数140亿的InfiX-V1。其PACE训练方法让模型从小规模起步，在训练中逐步增加专家和网络层数，同步调整语料难度并优化跨卡通信。基座模型在23项中英文评测中平均得分80.59，在另一项研究的20项测试中有10项未检出泄漏。文章认为，企业要掌握自主迭代能力，需要完整训练工具链。InfiX为此开源模型权重、清洗语料和训练框架，并提供私有化方案，支持企业用本地数据训练、部署和更新专属模型。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:13:50+08:00"
         },
         {
           "title": "就在周三！MEET2027就要来了！",
@@ -249,9 +249,9 @@
           "contentLength": 2405,
           "hasFullContent": true,
           "hash": "337258af775a74af2676eb64a1c67a06de1bd737b3721a27f676d5756361ab80",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位MEET2027智能未来大会将于12月9日在北京举行，主题为“智行合一·驭见未来”，已有20余位嘉宾确认出席。大会聚焦AI走向实际交付的变化，上午讨论算力基础设施、新模型架构、具身智能与端侧智能，下午分享AI在内容生产、制造、医疗等领域的应用与商业化。现场还将揭晓2026人工智能年度榜单，发布并解读2026年度AI十大趋势报告，结合行业案例展望2027年技术与商业走向。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:13:50+08:00"
         },
         {
           "title": "Claude开发者亲授AI写作秘籍！五步告别AI味儿",
@@ -261,9 +261,9 @@
           "contentLength": 4202,
           "hasFullContent": true,
           "hash": "8153ca9962f5e1c0a533499c0af3ede947de96b27afcd1d9611991a8d4bd729a",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Claude工程师Felix Rieseberg认为，写作质量受个人审美和读者偏好影响，难以用统一标准衡量，现阶段AI更适合担任思考陪练和文字编辑。他提出五步法：先和AI聊清观点、读者和写作目的，再自行列提纲，请AI提供不同的叙事结构；亲手写一版允许粗糙的初稿，随后新开对话，让AI以陌生读者的视角指出含糊、冗余和不顺之处，最后借AI试验不同表达，摸索自己的风格。量子位实测发现，写前对话尤其有助于理清思路，赶时效时可有选择地采纳审稿意见。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:14:52+08:00"
         },
         {
           "title": "蚂蚁AI安全实验室开源“火眼金睛版Jev”：谣言视频识别率95.3%",
@@ -273,9 +273,9 @@
           "contentLength": 3895,
           "hasFullContent": true,
           "hash": "6be4f6aed21633ffde8a9e4de2f092f81d84cc5ad1d370d40a4503b820604690",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "蚂蚁AI安全实验室联合中国图象图形学学会数字媒体取证与安全专业委员会推出DefakerOne2，用单个决策token统一判别数字与物理场景下的图像、视频真伪，并提供置信度和篡改定位。模型以约5000万条样本训练，通过内容一致的真假样本减少语义偏差，交替采用LoRA与全参数微调，并按预测熵选择视频或抽帧结果。模型在谣言视频基准RRVBench上的零样本准确率达95.3%，2B版在真实攻击测试中以千分之一误检率取得96.36%的召回率。模型权重与基准均已开源。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-08T07:14:43+08:00"
         }
       ]
     }
