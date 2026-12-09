@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-09T07:09:20+08:00",
+  "generatedAt": "2026-12-09T11:13:19+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 9,
@@ -21,9 +21,9 @@
           "contentLength": 4042,
           "hasFullContent": true,
           "hash": "6636ea99bd623a941d91dd9ec9d0a900707d4d4c04714f3c66f4408702bf8a0b",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "APPSO 通过商业摄影、游戏概念图、敦煌壁画和中文排版等案例对比发现，Nano Banana 3 的画面质感、构图和光影仍逊于 ChatGPT Images 2.6。它的优势在于编辑：可选中单个对象进行替换、缩放或删除，直接生成透明背景 PNG，将图片拆成 3 至 6 个图层，并通过 API 或 Google Flow 生成可编辑的分层 SVG。Gemini 还支持保存并用 @ 调用自定义风格。作者认为，能精确、反复地修改成图，是 AI 生图迈向专业创作的关键。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:08:10+08:00"
         },
         {
           "title": "299美元的「AI 拓麻歌子」首批实测：可爱的 AI 快捷键，聊嗨了就红温",
@@ -33,9 +33,9 @@
           "contentLength": 2846,
           "hasFullContent": true,
           "hash": "ce9e290bfd307a6a50631a7e4e318bf972a37e293903761844899a06734014e0",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Meta 的 Muse Charm 售价 299 美元，配有屏幕、摄像头和独立蜂窝网络。首批实测显示，按住实体键就能开口，让用户更愿意随时和 AI 对话，设备也能结合日历回答问题、识别镜头拍到的物体。有用户连续聊约 6 分钟后遇到动画掉帧和语音卡顿，约 10 分钟时设备因过热暂停工作。弱网下的记忆错乱、任务响应慢和消息中转限制，也让它难以脱离手机。文章认为，Charm 现阶段更适合作为随身 AI 快捷键，按需切换蓝牙和蜂窝网络或可缓解发热与连接问题。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:08:10+08:00"
         },
         {
           "title": "首发实测：最有「活人感」的数字人来了，复联 5 上映前，我跟「雷神索尔」聊了聊育儿经",
@@ -45,9 +45,9 @@
           "contentLength": 4862,
           "hasFullContent": true,
           "hash": "812770631ebe6479905d942db4f3ff9e198a8d96133e8e5390918d8b52798946",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "生数科技开源实时视频模型 Vidu S3。APPSO 用参考图、人物设定和知识库创建雷神索尔，和他聊起当父亲的感受，并通过厉娜和多语外教测试口型同步、表情变化与长对话中的角色稳定性。模型扩充了影视对白和互动反应语料，并加入对话中途增删道具等训练样本，支持实时换装、角色替换、局部编辑和特效。文章认为，持续自然的表演能增强对话的代入感，并为陪伴、教育、直播和互动影游拓展应用空间。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:08:59+08:00"
         },
         {
           "title": "实测阿里 HappyWan，我终于体会到了 AI 拍大片的快乐",
@@ -57,9 +57,9 @@
           "contentLength": 3927,
           "hasFullContent": true,
           "hash": "2d170c66f05fec2e6f34b7c1bf39bff6cbd196cbcd35a450b736e1638434e401",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "APPSO通过武侠打戏、舞蹈MV、多语种短片和广告实测阿里视频模型HappyWan。模型可单次生成最长45秒视频，最多接收70个图、视频和音频参考，并按时间戳局部修改。实测中，角色与道具在多场景切换时保持一致，微表情、材质和粤语口型表现自然，仍有个别转场仓促、小字乱码。复杂场景仍需提前设计分镜和准备素材。标准版API价格与上一代持平，作者认为长叙事与局部编辑能减少返工，让创作者更好地掌控成片。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:10:46+08:00"
         }
       ]
     },
@@ -75,9 +75,9 @@
           "contentLength": 1579,
           "hasFullContent": true,
           "hash": "42598ff3b7ea33cae4d121e7823ba8ee1ff1255aaf6b1aba730333739f5e5d2f",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "吴恩达与 Rohit Prasad 在 DeepLearning.AI 推出 63 分钟入门课《Agent Harness Engineering》。课程用 OpenWorker Harness SDK 搭建本地下载文件夹整理器，演示如何用代码控制模型的执行循环和工具调用，拦截敏感文件读取、遮蔽 API Key，并在移动机密文件前等待人工审批。整理器还能保存并复用用户的文件分类偏好。实操环节由编程智能体协助改代码和跑测试，AI 导师按需提示并检查作业。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:08:10+08:00"
         },
         {
           "title": "Datawhale邀你相聚2026魔搭开发者大会！",
@@ -87,9 +87,9 @@
           "contentLength": 653,
           "hasFullContent": true,
           "hash": "1317b90af08701bc74b63450e63b4f26e8bfdd993ec4ea23634243c5fcf94279",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "2026魔搭开发者大会将于12月12日在上海徐汇区西岸艺术中心N馆举办，开源学习社区Datawhale受邀参与。苏鹏将在「AI产品创新与行业应用实践」分论坛分享《从学习者到创造者》。宋志学将在「共创与开发者生态」开放麦分享非计算机科班学习者如何跟上Agentic RL前沿。Datawhale还将在N17展位与参会者交流开源项目和AI学习实践经验。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:09:05+08:00"
         }
       ]
     },
@@ -105,9 +105,9 @@
           "contentLength": 5436,
           "hasFullContent": true,
           "hash": "2c3ea52e1c59023d00540761caf10911c2f5fc45dcc2c7dd3a7ebeeeb98a5005",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "MAGI-2 与阿里 HappyWan 不到两周接连在 LibTV 首发，折射出视频模型厂商开始主动争取创作平台。HappyWan 可一次生成 45 秒视频，支持最多 70 个参考素材，有望减少镜头拼接和一致性返工，也让前期素材管理更依赖视频 Agent。文章认为，视频制作可拆成多个任务，创作者能按场景、成本和效果切换模型。视频 Agent 由此获得参与模型选择和分配调用量的机会，提升对上游的议价能力，模型厂商也能借平台获得真实制作反馈和持续用量。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:09:57+08:00"
         }
       ]
     },
@@ -123,9 +123,9 @@
           "contentLength": 1768,
           "hasFullContent": true,
           "hash": "b3f39fd8320f7ccc6fa4b74dc7790cbc0431ed69004b20b345ded003a3d82f36",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "刘小排的 Raphael AI 在基于 SimilarWeb 数据的 2026 年 11 月 AI 产品出海榜中，以 238 万次访问、环比增长 29.69% 位列第 31，超过访问量 192 万、排名第 34 的 Lovart。他指出，网站访问量与商业收入、估值是不同指标，Raphael AI 的商业化仍与 Lovart 有明显差距。这次排名让他看到，几个人组成的未融资团队也能靠打磨产品体验、用免费工具积累口碑，在全球市场获得每月逾 200 万次访问。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:09:57+08:00"
         }
       ]
     },
@@ -141,9 +141,9 @@
           "contentLength": 7364,
           "hasFullContent": true,
           "hash": "7433c9081dfc923749957c979b0799794520c88d1d9a2448a53f465af71bd3c7",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "刘聪NLP用科幻打斗、中式武侠、厚涂动画和创意广告四个案例实测阿里视频模型HappyWan。模型单次最长可生成45秒，支持480P至1080P、横竖屏及最多70份参考素材。按时间戳编写的45秒脚本基本保住了叙事连贯性和人物造型，动画还原了参考图的厚涂风格，广告中的中英文产品文字清晰可辨。作者认为它能降低创意广告和风格化短片的制作成本，但复杂转场偶有穿帮，打斗和多素材参考仍需细化提示词、反复生成。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:11:32+08:00"
         }
       ]
     },
@@ -159,9 +159,9 @@
           "contentLength": 5231,
           "hasFullContent": true,
           "hash": "03e53974913455084a7b1529fc7eafea4e0073e824c61c1283a196354b4699e0",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者分享了一个“优化100倍”的提示词，用极高的目标促使 AI 重新审视架构、技术选型和重复工作，倍数本身无需兑现。方法是在资源和质量约束下，先依据代码和运行数据提出有证据、收益评估和验证方法的方案，暂缓改代码。作者让 Gemini 4 Neon 探索，Claude 直接查看原始代码、数据和日志做独立验证，再由 Codex 实现。作者认为，AI 降低了探索成本，这种方法也可用于产品、商业、内容和管理。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:11:38+08:00"
         }
       ]
     },
@@ -177,9 +177,9 @@
           "contentLength": 3603,
           "hasFullContent": true,
           "hash": "76b9793952c8c4b1afd522f3ee8b793296c79a88bedc081a4438bdf97133cd79",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "美国11月19日收紧芯片出口管制，中国芯片设计商无法再通过晶圆厂或封测厂核验交货，16/14纳米及更先进制程的适用芯片须逐型号申报。台积电、三星已暂停部分中国客户的车规芯片项目。汽车芯片库存通常只够4至6个月，换用其他智驾芯片平台平均需7至8个月，转向国内代工也面临产能和重新设计的限制。车企正评估替代方案以维持供货。若海外代工到明年年中仍未恢复交付，部分在售车型可能停产。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:10:46+08:00"
         },
         {
           "title": "情感陪伴，Personal Agent 的另一条路径丨100 个 AI 创业者",
@@ -189,9 +189,9 @@
           "contentLength": 9540,
           "hasFullContent": true,
           "hash": "c757932e94cac8c5c50fe231f0768cf780332f83503ca24498c11f41ab7f780f",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "晚点对话无限谷创始人蔡懋和技术负责人王禹，探讨 AI 如何从情感陪伴走向个人助手。无限谷从女性向娱乐切入，让原创虚拟角色陪用户聊天、体验互动剧情，也帮用户管理日程、培养习惯。团队用通用模型执行任务，自训陪伴模型理解情绪、维持人设，并以角色为中心记录双方的经历。产品仍处于商业化验证早期，计划用订阅覆盖推理成本，靠服装、剧情等内容盈利。团队希望长远成为年轻女性的生活消费入口，但国内 App 生态封闭，目前限制了角色能代办的事务。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:10:46+08:00"
         }
       ]
     },
@@ -207,9 +207,9 @@
           "contentLength": 4664,
           "hasFullContent": true,
           "hash": "0ddfb83cb22fc6870aa95e52d81b4b5352f02cb08b0bfccc401dff44e882f733",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "这次 GitHub 周榜兼顾本周 Star 增长和项目新鲜度，集中挑选较少登上榜单的实用工具。正文列出 11 个项目，涵盖视频下载与字幕检索、把录屏整理成带时间戳和截图的 Agent 输入、在 Windows 上运行 macOS 或 Mac 应用，以及用 React 和 TypeScript 开发原生手机应用、把图片转成可编辑的 SVG。微软 FreeHand 将更多运行决策交给模型，公开测试中，较强模型取得更高分且成本更低，较弱模型则在传统框架下表现更好。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:10:41+08:00"
         }
       ]
     },
@@ -225,9 +225,9 @@
           "contentLength": 7102,
           "hasFullContent": true,
           "hash": "c362a0cb2b186eab845d46ff59c752c67753c6e22d8e7f5264952c05272d349a",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位实测网易有道免费AI语音输入法「叭哥说」，约15秒将口述整理成排版完整的会议邮件，并用约饭、中英混输和修改年终总结PPT提示词等场景，展示其理解临时改口、识别专业术语和梳理零散需求的能力。叭哥说结合自研流式语音识别与文本润色模型，减少口述后的整理工作，并通过用户联创征集功能建议。文章认为，随着Agent承担更多执行任务，AI输入法能降低人表达复杂需求的成本，成为跨应用传递意图的入口。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:09:05+08:00"
         },
         {
           "title": "倒计时1天！明天一起MEET2027！",
@@ -237,9 +237,9 @@
           "contentLength": 524,
           "hasFullContent": true,
           "hash": "5f42e048dcb6fca6660f2c7d28c36420639235b4b8e4c88d439d5e467fd9c533",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位MEET2027智能未来大会将于2026年12月9日在北京金茂万丽酒店举行，8:30开始签到，9:15正式开场。大会将与1500多位科技从业者一起回顾过去一年的AI发展，展望下一年的行业趋势。线下观众报名通道仍开放，参会者可通过电子手册查看最新嘉宾阵容与完整议程，也可加入现场群交流。无法到场的观众可观看线上直播。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:09:05+08:00"
         },
         {
           "title": "Claude一口气连破8大世纪猜想，横扫数论界",
@@ -249,9 +249,9 @@
           "contentLength": 3018,
           "hasFullContent": true,
           "hash": "8540de82ac9bdec01b780c83c81af3fbc6e644157362f732a65073edd7734c8b",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "数学家Levent Alpöge称，他与一位同事借助Claude取得八项数论成果，涉及abc猜想、Vojta猜想、Skolem可判定性和扩展黎曼猜想等。他将这些进展归因于找到一个尚未公开的关键定义，并称为有效Mordell定理和有效Roth定理给出了可计算的显式上界。目前公开的41个Lean文件仅包含定义和定理陈述，证明仍是占位符，相关成果有待完整证明发布后验证。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:09:52+08:00"
         },
         {
           "title": "量子位编辑作者招聘",
@@ -261,9 +261,9 @@
           "contentLength": 1697,
           "hasFullContent": true,
           "hash": "5ac80f9cdff30809b278f2cfd45ab93b59bde1b4725ae1071266103ccdd3c2cb",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位在北京中关村招聘三个方向的内容人才。AI产业方向跟踪芯片、AI基础设施和云计算，负责技术解读与产业采访；AI财经方向关注创投、财报和资本动向，撰写融资与公司战略分析；AI产品方向跟踪软件应用及硬件终端，撰写深度评测。社招覆盖编辑、主笔和主编，按能力匹配岗位；校招面向应届生，接受实习并提供转正机会。应聘者需将简历和代表作品发至 zhaopin@qbitai.com。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-09T11:09:57+08:00"
         }
       ]
     }
