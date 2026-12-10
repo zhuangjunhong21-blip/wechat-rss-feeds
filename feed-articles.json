@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-10T07:09:27+08:00",
+  "generatedAt": "2026-12-10T12:38:49+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 11,
@@ -21,9 +21,9 @@
           "contentLength": 3135,
           "hasFullContent": true,
           "hash": "8792ed8c7794d567e8fafe019be96788c363c0c1384edc3cf57cb6aac6e3fb56",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "文章梳理了中小团队做 AI 产品出海的推理选型：先用聚合 API 验证原型，借云厂商补贴度过冷启动，补贴耗尽后再将常规流量切向部署在海外的开放权重模型。按文中测算，自租单张 GPU 每月至少要跑 24 亿至 40 亿 Token 才可能比按量调用划算，超大模型还会增加多卡部署和运维成本。作者以 Akamai Inference 为例，建议流量波动时用按量托管推理，等用量稳定、达到回本门槛或需要更强隔离时，再考虑专属资源。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:35:47+08:00"
         }
       ]
     },
@@ -39,9 +39,9 @@
           "contentLength": 3062,
           "hasFullContent": true,
           "hash": "fdafb41a2984bf9c953231361b8dbb455f0bf8abf25f5e96c837398836e6a84b",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "多伦多大学博士生 Nolan Koblischke 让 Claude 从公开望远镜数据中寻找第九行星或新的矮行星候选体。Claude 编写程序，沿大量可能的运动路径对图像做移位叠加，不到 5 小时便在 TESS 旧图像中找到直径估计为 700 至 900 公里的候选体 TESS TNO-2。多台望远镜的存档影像支持这一发现，另一研究团队也独立找到了它。开放且可交叉比对的观测档案有助于 AI 扩大搜索范围，搜索门槛降低也可能带来更多误报。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:35:15+08:00"
         },
         {
           "title": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
@@ -51,9 +51,9 @@
           "contentLength": 4809,
           "hasFullContent": true,
           "hash": "83733ab82dd89c45036b6f7e175c43190dfc88a055504d4abd74298ed4416aa9",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenRouter 年度报告分析了平台过去一年 3130 万亿 Token、2090 亿次请求。到 11 月，智能体占平台 79% 的 Token 用量和 54% 的支出。以国产模型为主的开放权重模型用量份额升至 78%，闭源模型仍占近四分之三的支出。每百万付费 Token 均价下降 84%，主要来自缓存命中率提高、流量转向开放权重模型和输入占比上升，新模型降价仅贡献 3 个百分点。文章指出，智能体选型还需考虑工具调用稳定性和完成任务的总成本。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:36:31+08:00"
         },
         {
           "title": "极氪交付破 100 万辆！均价近 37 万，中国汽车开始做更贵的生意",
@@ -63,9 +63,9 @@
           "contentLength": 5209,
           "hasFullContent": true,
           "hash": "e6f329c222458175cf21c3ee2d81eec0512db1eb7b7ff1c71f646f5bdffd2077",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "极氪用五年完成百万辆交付，2026年前11个月交付35.38万辆，同比增长82.5%，平均客单价仍接近37万元。文章将销量增长与价格坚挺归因于稳定的车型迭代节奏、提前告知焕新，以及对底盘、安全和制造技术的投入，并以旗舰车型的保值率、用户推荐度和海外售价说明市场认可。文章认为，在行业利润率承压的背景下，中国豪华车可凭产品实力与自主审美支撑溢价，长期经营还需积累用户信任。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:36:37+08:00"
         }
       ]
     },
@@ -81,9 +81,9 @@
           "contentLength": 309,
           "hasFullContent": true,
           "hash": "dcbeb57c3f9e8000f52992d617147547ad1f044d5e153bb7616927d53f59b10c",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "谷歌正式发布 Nano Banana 3，升级重点是提升图像编辑与精准控制能力。新版支持 SVG 可编辑图层，可单独选取和修改画面中的物体，原生支持透明背景，并能在多轮编辑中保持角色形象一致。用户还可精确控制 HEX 色值和字体，使用自适应场景效果，最高导出 8K 图像。新版正陆续在 Gemini App、Google AI Studio 和 Flow 等平台推出。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:38:15+08:00"
         }
       ]
     },
@@ -99,9 +99,9 @@
           "contentLength": 4285,
           "hasFullContent": true,
           "hash": "f9d2acf6a6a754c08629c007c37c4711d94e8b9cd6ff68c1a35907dcfdaf3301",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "张鹏认为，移动互联网普及的是连接，连接成熟后可作为稳定的创业基础。AI 普及的是智能，模型能力、成本和应用边界仍在快速变化，技术和业务都成了变量。创业者应围绕如何让 AI 在具体场景中发挥作用来重构业务，从真实流程中积累闭环数据，把领域经验沉淀为模型能力，再将单次跑通的结果变成稳定、可复制、成本可控的交付能力。盲目抢占市场可能打乱建设节奏，更可行的做法是持续建设、在实践中验证，逐步积累确定性。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:36:04+08:00"
         }
       ]
     },
@@ -117,9 +117,9 @@
           "contentLength": 1167,
           "hasFullContent": true,
           "hash": "856554806b06f26910dc94d4637db89c8e8b7b15c4f74fc24dd23336e1e01c7a",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "刘小排结合深度使用体验，把 Orca 视为 2026 年 AI 超级个体的首选。他认为 Orca 能覆盖多种 Agent 和 AI 编程工具的功能，能力上限高，但上手门槛也高。随着 Orca 推出精简模式、T3 和 PASEO 等补齐能力，他预计这类工具的体验和能力会趋同。对于 30 人以下的 AI 原生团队，他看好 Multica 成为 2027 年的协作首选，但认为自己团队要全面采用，还需要模型能力再提升。他也看好独立开发者帮助传统企业落地 Multica 的机会。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:36:37+08:00"
         }
       ]
     },
@@ -135,9 +135,9 @@
           "contentLength": 5187,
           "hasFullContent": true,
           "hash": "85499359a0b6d1163c44f5891e156045ab04f22a36088662d6ff7abf8fa67970",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "MiniMax 的论文把 Harness 效率拆为 Token 消耗、人工注意力和流程复用三层，以单位资源的验收通过工作量衡量效率，并用非劣效检验守住质量底线。MiniMax Code 通过精简工具输出、异步压缩历史、按需加载工具和保持缓存前缀稳定来节省 Token，由单一协调者管理后台任务以减少人工介入，并将常用流程封装为可复用能力。同样运行 M4，MiniMax Code 在得分接近时比 Claude Code 少消耗 57.1% 的原始 Token。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:35:37+08:00"
         }
       ]
     },
@@ -153,9 +153,9 @@
           "contentLength": 6989,
           "hasFullContent": true,
           "hash": "2bf836889ae5d19a40577aaa6b710ce118419cca133650620ebbfe752d9af7a3",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者实测 Nano Banana 3，发现它沿用 Gemini 3.6 Flash 基模，生图质量几乎没有提升，与 GPT-Image 2.6 在画面细腻度、张力和创意执行上仍有差距。升级主要集中在编辑和素材制作：能拆分对齐图层并补全遮挡区域，直出透明 PNG，支持蒙版局部编辑和按色号改色，多轮修改也更稳定。8K 超分可在保留原图的同时补充细节，API 还支持像素级实例分割、深度估计和表面法线。作者认为，这些能力可将生图模型用于素材拆解、重组和三维重建。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:38:21+08:00"
         }
       ]
     },
@@ -171,9 +171,9 @@
           "contentLength": 6115,
           "hasFullContent": true,
           "hash": "c43cd93f167098ff98f813b44afad549bbc547be8e158bfe5b56fe51dbc149bf",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "AI 智能体开始替用户选择服务，操作系统再次成为产业竞争的焦点。文章以鸿蒙终端突破 1 亿台为主线，梳理华为与金山、腾讯等伙伴如何在应用适配中改进开发工具、沉淀跨端方案，并通过补贴扶持走到部分开发者能靠应用获利的阶段。文章认为，鸿蒙初步验证了自主操作系统的商业可行性，让本土产业获得更多制定平台规则的主动权。开源鸿蒙则让不同行业有机会复用底层技术、推进设备协同，把中国积累的制造和供应链能力转化为下一代计算平台的生态优势。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:34:43+08:00"
         },
         {
           "title": "开发周期从 “按月算” 到 “按周算”，大品牌开始用 AI 做新品",
@@ -183,9 +183,9 @@
           "contentLength": 5071,
           "hasFullContent": true,
           "hash": "79d7661e044d621146913b62345ecd98247b2ba8c506d316043fdd1682cc1618",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "快消新品首年渗透率能达到1%的不到4%，品牌开始借助天猫新品创新中心的AI工具，在投产前完成更多验证。倩碧用搜索和成交数据细分需求、确定卖点，阿迪达斯训练专属模型生成并筛选设计，罗莱用500名数字仿生消费者初筛概念，再由30名真实用户验证，将筛选时间从约一个月缩至最快7天。AI主持人也能在7天内完成深访，挖掘购买和复购动机。这些工具降低了前期调研和试错成本，研发、打样和排产仍由品牌权衡。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:34:37+08:00"
         }
       ]
     },
@@ -201,9 +201,9 @@
           "contentLength": 4988,
           "hasFullContent": true,
           "hash": "976ebe7b7741f83d25905127fcb36334a0d2c4e241cd2a3ef87526d6343f1d77",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "MiniMax Code 以 MIT 许可证开源，提供桌面端和 CLI，支持多种模型。文章解读其三类效率优化：通过工具按需加载、沙盒筛选、前缀缓存和历史压缩降低 token 消耗，由 Bunny 协调并行任务、集中汇报以减少打扰，并通过技能库和 Mini Apps 复用工作流。用同一 M4 模型测试 8 款编程框架时，MiniMax Code 与 Claude Code 得分持平，少用 57% 的 token，上下文优化在三款模型上均带来 1.8 至 3.5 倍的效率提升。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:35:48+08:00"
         }
       ]
     },
@@ -219,9 +219,9 @@
           "contentLength": 2615,
           "hasFullContent": true,
           "hash": "b43913cd89af0aa37bb713bc2415cb6f35e03b52255167acb36d6544795fe3c4",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "豆包工作的金融投研工作台预配了万得、同花顺等金融数据连接器，配合公告解读、业绩分析等技能，可把资料检索、财报分析和图表生成串起来。作者实测了英伟达财报、腾讯资本配置、AI 算力产业链和 A 股主题指数对比，获得了研究报告、图表及带来源的数据底表。腾讯案例认为，游戏和广告仍能盈利，后续要看 AI 投入能否带来新收入、是否挤压分红和回购。工作台还可结合定时任务推送开盘简报或收盘总结。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:37:26+08:00"
         }
       ]
     },
@@ -237,9 +237,9 @@
           "contentLength": 2219,
           "hasFullContent": true,
           "hash": "f4c8cf3647fe92b1a128c97e17a740c5e9c1b7d36fda807516115caf2198276a",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位在MEET2027智能未来大会发布2026人工智能年度榜单，涵盖领航企业、潜力创业公司、杰出产品、杰出解决方案和创业新锐五类。评选自9月启动，经过征集、调研与综合评选，考察技术创新、产品与业务进展、市场表现及行业影响力。榜单反映出中国AI创新覆盖算力、基础模型和应用，智能体与具身智能创业活跃，编程、办公、内容创作和制造物流等场景持续拓展。随着AI走向规模化应用，将技术转化为稳定产品和服务、解决实际业务问题成为企业竞争重点。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:36:37+08:00"
         },
         {
           "title": "用Claude发现一颗新的矮行星，00后博士生只用了一条Prompt",
@@ -249,9 +249,9 @@
           "contentLength": 3039,
           "hasFullContent": true,
           "hash": "c2a9c828ee5a8bb51b7c9ff5bc0d89458efc59ec9cc8ddf3e4abb741321c4a3b",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "多伦多大学博士生诺兰用一条提示词让 Claude Fable 5.2 搜寻太阳系第九大行星。Claude 未找到第九大行星，但编写了移位叠加程序，按不同的假设轨迹对齐并叠加历史图像，不到5小时就在 TESS 数据中找到一颗直径估计为700至900公里的矮行星候选体。随后，多台望远镜的历史图像提供了独立观测证据。MIT 团队也发现了同一天体，双方合并观测记录后，轨道拟合精度达到该团队原先的约4倍，诺兰受邀成为论文共同作者。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:37:21+08:00"
         },
         {
           "title": "奥特曼罕见认怂：RSI Stop！真让AI自我迭代人类就悬了",
@@ -261,9 +261,9 @@
           "contentLength": 3454,
           "hasFullContent": true,
           "hash": "f697c2dce37923c140b31acd6f51f81aaefecf6634fe17f6658538b0501c90ca",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "奥特曼在a16z播客中表示，全面启动AI递归自我改进（RSI）的风险难以预估。模型的数学能力进步超出预期，可能在人类完成后量子密码迁移前攻破现有加密体系。OpenAI提出设置困惑度上限，以控制AI与人类的能力差距，并计划与其他实验室讨论具体限制。a16z联创霍洛维茨还转述称，谷歌DeepMind已放弃RSI。奥特曼认为，技术变化已让他难以预测2029年，人类仍须保有创造价值和主导未来的能力。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:37:26+08:00"
         },
         {
           "title": "量子位编辑作者招聘",
@@ -273,9 +273,9 @@
           "contentLength": 1697,
           "hasFullContent": true,
           "hash": "73aff31e5affb863d0e28e45ea8d611a4dc2f00dbe77aa86389bd494b07c16e8",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位在北京中关村招聘全职编辑作者，开放AI产业、AI财经和AI产品三个方向，分别跟踪芯片与云计算等基础设施、创投与财报及资本动向、AI软件应用与硬件终端。社招按能力匹配编辑、主笔、主编岗位，分别侧重通俗解读、原创深度写作和选题带队。校招面向应届毕业生，接受实习并提供转正机会。应聘者需按指定邮件主题发送简历，并附科技行业代表作或能体现写作水平与风格的作品。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-10T12:37:26+08:00"
         }
       ]
     }
