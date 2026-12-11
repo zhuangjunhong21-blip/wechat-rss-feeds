@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-12T07:09:49+08:00",
+  "generatedAt": "2026-12-12T07:16:37+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 10,
@@ -21,9 +21,9 @@
           "contentLength": 2655,
           "hasFullContent": true,
           "hash": "67e133b30673e1f466527357bc7f7db9fbb2d64e923d4e95776f021fe7680b2f",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "鲁工用纯代码、代码结合 Blender、Google Omni 和 HappyWan 制作了三组共 12 支视频，对比四种方案的表现。结果显示，代码擅长精确控制动作和时间线，在留白较多的水彩画面和山水远景中也能取得不错效果。扩散模型则更擅长呈现逼真的水花、光影和真人近景，但局部修改和精确卡点更难。作者认为，Code Video 无法取代 AIGC 视频生成模型，两者可以分工：代码负责分镜、字幕和程序化特效，扩散模型负责复杂物理效果和真人演绎。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-12T07:10:48+08:00"
         }
       ]
     },
@@ -39,9 +39,9 @@
           "contentLength": 1879,
           "hasFullContent": true,
           "hash": "b8f2e340dbc34611b7c89f6a3acfb368109c511c0adf602808310e354c389175",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI 通过关联公司在上海自贸试验区设立全资子公司奥链，经营范围涵盖供应链管理、进出口、采购代理和工业设计。文章将此举与 OpenAI 收购 Jony Ive 的硬件团队、新加坡招聘及媒体披露的供应商合作联系起来：据报道，苹果供应商立讯精密已获设备组装合同，歌尔股份也曾就零部件展开接洽。文章认为，OpenAI 正在形成覆盖美国研发、新加坡制造运营和上海供应链管理的布局，试图借助中国消费电子产业链开发下一代 AI 设备。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-12T07:11:38+08:00"
         },
         {
           "title": "Claude之父卷入「窃书」丑闻，我们居然得指望柯达给文明留份底稿",
@@ -51,9 +51,9 @@
           "contentLength": 5386,
           "hasFullContent": true,
           "hash": "586ef2f0f1e020e8ad3b6a854bb4237959da59955ef18bd73e4d3a19a2bbc734",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "最新公开的诉讼文件让 Claude 联合创始人 Dario Amodei 再陷盗版书争议。Anthropic 曾从盗版资源库获取书籍，也曾批量购入纸书、裁去书脊并扫描，为模型提供高质量训练材料。与此同时，柯达恢复生产缩微胶片，在档案级条件下预期可保存 500 年，仅靠光源和放大设备即可读取。文章指出，随着 AI 加快知识获取，也降低了伪造成本，可用数字副本传播知识，同时将核验过的文献连同来源和归档时间写入胶片，为后人保留独立的查证依据。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-12T07:12:51+08:00"
         },
         {
           "title": "Claude创始人当选《时代》年度人物/曝DeepSeek拟申请科创板上市/小红书年度关键词「手搓」年观看破70亿",
@@ -63,9 +63,9 @@
           "contentLength": 10184,
           "hasFullContent": true,
           "hash": "54e6b66310e99eea04df359b28dc2938f7b48fb0374f1ff7d97638723e0b6431",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Anthropic 联合创始人兼 CEO 阿莫代伊当选《时代》2026 年度人物，其公司将下一轮训练推迟至少六周，以加强模型对齐和安保。路透社称，DeepSeek 拟于 2027 年 2 月初前递交科创板上市申请，寻求约 2500 亿美元估值；Kimi 据报将推出支持国产芯片推理的 Flash 模型。小米 18 标准版配备双 2 亿像素摄像头，Omdia 预计明年全球智能手机出货量将跌破 10 亿部。小红书将「手搓」选为年度关键词，相关内容年观看量超 70 亿次。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-12T07:14:16+08:00"
         }
       ]
     },
@@ -81,9 +81,9 @@
           "contentLength": 5075,
           "hasFullContent": true,
           "hash": "dcb0ef594f949a721e500ba25d5b1d19eb3c9fe4399d4efd6c29387970517e93",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Datawhale 开源了中文审稿技能包 chinese-pos-expression-audit，支持 Claude Code、Codex 等 Agent，可用一行命令安装。文章指出，笼统要求语气自然或设置禁词表，很难解决造句方式和信息表达的问题。该技能从名词、动词、形容词、副词的组合入手，检查单句搭配和修饰范围，再核对句间推导是否成立、读者是否获得了新信息。文章以发布记录说明为例，展示如何指出动词缺位、动宾错配等问题，并给出保留原意的最小改法。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-12T07:10:47+08:00"
         },
         {
           "title": "杭州年底最重磅的AI聚会来了！",
@@ -93,9 +93,9 @@
           "contentLength": 395,
           "hasFullContent": true,
           "hash": "02bcad5e0754a231d2b0ed05b3169b014ac5bc1349a3023e47cf2d2ff3f4659d",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "2026云谷·AI源点嘉年华将于12月19日在杭州云谷中心举行。活动以“开源共生·乘见未来”为主题，连接AI开发者、创业者、企业与开源社区，聚焦技术创新、产业落地与开源共创。现场设有1场主旨论坛、7大生态论坛、1场场景对接会和千平方米AI主题展区，并将举办云谷GALA生态火力大会与AI奇妙音乐夜。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-12T07:10:48+08:00"
         }
       ]
     },
@@ -111,9 +111,9 @@
           "contentLength": 15206,
           "hasFullContent": true,
           "hash": "656ee63a5a59da2ee34b1f11a4b8552e62455844a9a0ba7078678fffcf5148d1",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Ulupia 创始人张宇诺认为，陪伴的核心是情感连接。飞行宠物 Orbi 不说话，也不承担实用任务，靠氦气浮力和双翼飞到用户身边，结合人的状态、发生的事件和自身状态，通过眼神、动作、灯光和声音表达情绪。团队迭代了 17 版样机，累计开展 1200 多次深度访谈，投放测试中飞行宠物定位表现最好。Orbi 计划先进入北美，定价约 500 美元，并销售用于定期补气的氦气瓶。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-12T07:10:48+08:00"
         }
       ]
     },
@@ -129,9 +129,9 @@
           "contentLength": 8471,
           "hasFullContent": true,
           "hash": "04222c6b970e8e951e05c90ea0bf3e9df39d8239cba10219cc922041fd0872d3",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Google Antigravity 面向编程和复杂 Agent 任务。作者以独立客户端为例，讲解安装、项目管理、模型与权限选择，并用团队素材库演示如何通过 /grill-me 澄清需求、用 /swarm 并行分工、用 /run-workflow 将确定性步骤交给代码、把内容判断交给 Agent。/boost 适合反复验证复杂问题，/teamwork 通过阶段审计和上下文交接推进长任务。作者认为缓存优化后额度更耐用，建议优先用 Neon，避免编排模式频繁切换模型导致缓存失效。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-12T07:15:37+08:00"
         }
       ]
     },
@@ -147,9 +147,9 @@
           "contentLength": 4890,
           "hasFullContent": true,
           "hash": "324e8a64a64520facfc0358407a8558946dddd655e53ed866dc3eacea53cc918",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "面对食品新品迭代加快、定制研发周期缩短，星期零自建星源智配 StarBlend AI，将分散的原料、配方、工艺、感官评价及失败打样和客户反馈结构化并建立关联。AI 跨品类检索历史经验、比对参数并缩小排查范围，工程师负责判断和实验验证。糯米小丸子遇热偏糊的案例中，平台两分钟锁定两三个排查方向，团队四天内获得改善反馈。适用项目从配方开发到首轮样品交付由两三个月缩至一两周，星期零也在探索把平台延伸到产线和上下游协同验证。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-12T07:12:59+08:00"
         }
       ]
     },
@@ -165,9 +165,9 @@
           "contentLength": 3286,
           "hasFullContent": true,
           "hash": "8bb1e4c19973199fa64e614d6f2060c7b613bfd1883d415c755268f3b8fe624c",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "即梦陆续接入 HappyWan、Vidu Q4 等第三方视频模型。作者以两分多钟的 AI 短片《遗愿时光机》为例，先用 Seedream 在画布中批量制作美术素材，再用 Seedance 2.5 处理复杂运镜和外星人镜头，用价格更低的 HappyWan 制作部分戏剧性镜头，用 Vidu Q4 生成首尾帧过渡。作者认为，预算充足时可用 Seedance 2.5 主做，预算有限时可按镜头需求搭配模型，在控制成本的同时兼顾画质，把精力留给故事和画面。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-12T07:12:59+08:00"
         }
       ]
     },
@@ -183,9 +183,9 @@
           "contentLength": 1578,
           "hasFullContent": true,
           "hash": "2858bbde741d04fea0da0dd4db6603125d1ffd368d642cc3b7e880ea0b7bd35e",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者为解决店里频繁有人从消防通道进入、需要逐分钟回看监控的问题，开发了完全在 Mac 本地运行的开源插件 BigEye，可通过 DeepSeek Harness 安装。它能监看摄像头、直播、视频和应用窗口，在识别到预设事件后报警、留档、调用 API，或在后台执行键鼠操作，例如自动收杆、关闭更新弹窗。插件使用 LLaVA-OneVision-2.5-4B-Instruct，每秒取最近 3 帧判断事件是否发生，并为需要快速响应的场景提供每秒 15 帧的检测。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-12T07:14:15+08:00"
         }
       ]
     },
@@ -201,9 +201,9 @@
           "contentLength": 2589,
           "hasFullContent": true,
           "hash": "2f32846bf4f10fc059e37446156b20beb0dccf11c6cf3308f80d304c24857179",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "文章盘点了用 Rust 重做旧软件或常用功能的 GitHub 开源项目。VERA20K 主要由 AI Agent 编写，通过分析原版引擎并对照实测还原《红警 2：尤里的复仇》，仍需原版文件，已支持遭遇战和联机，战役尚未完成。Forma 重做 Blender 的部分后台建模流程，让 Agent 在本地按参数建模和导出。rustyfiles 把耗时的文件操作放到后台，WinRust 重做任务栏、文件搜索等 Windows 组件，Craft 系列则覆盖修图、剪辑、办公和二维 CAD。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-12T07:12:59+08:00"
         }
       ]
     },
@@ -219,9 +219,9 @@
           "contentLength": 4612,
           "hasFullContent": true,
           "hash": "249eb84fb0a5092506feac84ab3e89726d97796a47479135492409b4599239d6",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "阿里Qwen-SVG用代码统一生成图像、动画、文字和声音，已跑通9种生成任务，包括文生音频和图生有声视频。其中，CodeAudio将声波切成重叠的短时窗口，用离散余弦变换提取频率成分，将主要成分的系数和背景频带的能量写入代码，再由浏览器中的JavaScript重建人声、音乐和音效。生成代码保留了画面部件、动作和声学参数等信息，让局部修改和素材复用成为可能，但目前能刻画的场景仍有限。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-12T07:11:38+08:00"
         },
         {
           "title": "工业AI好不好用，关键看能不能改变生产结果｜第六镜科技刘闯@MEET2027",
@@ -231,9 +231,9 @@
           "contentLength": 5492,
           "hasFullContent": true,
           "hash": "ebb56863173e48df725ffd629ffef1a89b3a67b3a9ef33d73bf624d3249085bf",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "第六镜科技创始人刘闯以高铁重轨产线为例，指出工业AI的价值取决于能否及时调整产线、改变生产结果。第六镜科技用工业世界模型将专家经验融入智能体，分析钢轨尺寸偏差的根因、推演工艺调整方案，由专家决定是否执行。首条落地产线初步测算年成材率可提升约5%至8%。在安全生产中，智能体识别动态风险、派发工单并跟踪整改效果。刘闯还提出，应从合格工况中挖掘节能空间，通过工厂各环节协同和统一的工业操作系统实现跨设备闭环控制，优化整条产线的质量与成本。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-12T07:11:38+08:00"
         },
         {
           "title": "量子位编辑作者招聘",
@@ -243,9 +243,9 @@
           "contentLength": 1697,
           "hasFullContent": true,
           "hash": "1a8252b68552fcb3b794649e7988a37cdfbd47fa0995eb41b0e5c2b653eba02b",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位在北京中关村招聘AI产业、AI财经和AI产品三个方向的全职编辑作者。产业方向跟踪芯片、AI基础设施和云计算，解读技术进展并采访专家。财经方向关注投融资、招股书、财报和公司战略。产品方向跟踪AI软件应用与硬件终端，撰写深度评测。社招按能力匹配编辑、主笔和主编岗位，校招面向应届毕业生，接受实习并提供转正机会。应聘者需将简历和代表作品发送至招聘邮箱，并在邮件主题注明应聘方向和姓名。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-12T07:11:38+08:00"
         }
       ]
     }
