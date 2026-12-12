@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-13T07:09:25+08:00",
+  "generatedAt": "2026-12-13T07:54:15+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 8,
@@ -21,9 +21,9 @@
           "contentLength": 1103,
           "hasFullContent": true,
           "hash": "561e11a0d58cd92daa2a8505fd7572901df99209bb077fdd9cb7e1fc2c29bd84",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者在 Codex 中开启 Ultra 和倍速，并行运行五六个会话试用一天后认为，GPT-6.3 Astra 扭转了 6.2 的口碑。其 AA 智能指数仅提高 2 分，幻觉率还上升了 5 个百分点，但实际使用中更容易引导，前端与 3D 表现改善，并登顶 Arena 前端榜。模型单价持平，输出 Token 更少，单任务成本低于 Claude Fable 5.2，Codex 订阅额度也更耐用。新模型和三倍额度推出后，作者观察到 X 和 V2EX 上有不少用户转回 Codex。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-13T07:49:49+08:00"
         }
       ]
     },
@@ -39,9 +39,9 @@
           "contentLength": 2602,
           "hasFullContent": true,
           "hash": "5c3c74e82f057c62dbe8e31532ac81871c58fd067f4fde1c7092140d0f4dc71d",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "GPT-6.3 Astra 的首批实测覆盖 3D 建模、游戏开发、音视频理解、音乐创作和视频制作。用户用它生成了可玩的 3D 游戏、多声部乐谱，也结合航拍和飞手视频完成了场景重建。作者实测制作了一段 24 秒的敦煌飞天动画，人物面部细节仍显粗糙，但舞蹈编排和镜头调度完成度较高。Persistent 模式允许用户分配数小时，让模型自主完成建模、编程、调试和渲染。文章认为，这种工作方式让大语言模型有望进入游戏和影视制作领域，并成为专业视频模型的新对手。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-13T07:51:07+08:00"
         },
         {
           "title": "黄仁勋年薪只剩 1 美元，为什么就是不能归零？",
@@ -51,9 +51,9 @@
           "contentLength": 3655,
           "hasFullContent": true,
           "hash": "aad5af62fe2ca07b3a5de86762ffc418530873ab4366e791623f28863c05d56b",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "文章以黄仁勋基本年薪降至1美元为切入点，认为象征性薪酬可为雇佣合同提供对价，降低零薪酬给高管福利、责任保险和相关协议带来的法律风险。这一做法源于美国战时政府对无偿服务的限制，后来成为企业高管在危机中带头降薪、创始人向投资者表明利益与公司市值绑定的方式。文章还指出，高管的实际经济收益可能来自绩效股、其他补偿和原始持股增值，减少现金工资也可能带来税务优势。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-13T07:51:45+08:00"
         },
         {
           "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
@@ -63,9 +63,9 @@
           "contentLength": 4670,
           "hasFullContent": true,
           "hash": "a369990eb80946e99eb1dedfdf53a800a20eebf4359fa51e38e54b3bc8818604",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "APPSO 报道，OpenAI 发布 GPT-6.3 Astra，改进了编程、前端设计和专业工程能力，并可直接分析声音与连续画面的关系。新增的持续模式允许模型独立工作数小时甚至超过一天，能提高部分数学和工程任务的得分，但第三方测试中综合得分略降，成本增至三倍。新模型综合智能排名第二，测试任务成本低于榜首。ChatGPT Plus、Pro 和 Business 用户的额度增至上一代的三倍。文章认为，随着头部模型的跑分差距缩小，审美和交付质量将成为竞争重点。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-13T07:53:06+08:00"
         }
       ]
     },
@@ -81,9 +81,9 @@
           "contentLength": 802,
           "hasFullContent": true,
           "hash": "68619dd727824c09db07438064af79dfcb8dda3f883163b7590f63d7aaf6d96c",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Datawhale 称，OpenAI 发布 GPT-6.3 Astra，首次支持原生音视频理解，可识别语调、音乐和背景声，并跨帧追踪画面变化。新增的持久模式可自主推理和纠错，在 API 中最长连续运行 24 小时。新版提升了编程、视觉设计和专业办公表现，API 响应提速 25%，并加强了高风险操作防护。模型已陆续推送，API 同步开放，Plus、Pro 和 Business 的可用额度增至上代的三倍，原有使用限额也宣布全员重置。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-13T07:51:13+08:00"
         }
       ]
     },
@@ -99,9 +99,9 @@
           "contentLength": 7589,
           "hasFullContent": true,
           "hash": "a7f4dc7c2287f4982fefbbef9faa42cb8dbfdc120c143bf90debce442c1cdb34",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "刘小排高强度实测后，将编程主力从 Gemini 4 Neon 换为 GPT-6.3 Astra。他认为 Astra 审代码更善于发现边界问题和安全隐患，执行更快，同档 Codex 套餐也更耐用。A7s 宣传片实测中，它能用代码渲染视频，并自行抽帧发现和修正画面遮挡。作者看好它将生图、视频制作和 3D 建模精修串联起来，中文写作仍偏好 Gemini。他还根据模型迭代提速和 Anthropic 预训练损失曲线的拐点，推断递归自我改进已启动，认为奇点已过。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-13T07:50:34+08:00"
         }
       ]
     },
@@ -117,9 +117,9 @@
           "contentLength": 5630,
           "hasFullContent": true,
           "hash": "1f1d7006bfdf7fd01f7378fa3e1c8197f9575e8b60984bd9bb3ced35e854dec7",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "GPT-6.3 Astra新增原生音视频感知和最长可自主工作24小时的持续模式，生成速度提升25%，订阅额度增至前代的3倍。作者用持续模式驱动Blender，结合多个子代理反复审查和修改，在约4小时内渲染出《清明上河图》三维漫游视频，并试制了《流浪地球2》的太空电梯镜头。作者认为，模型能够自主检查作品、迭代建模与渲染，并将可精细调整的成果交付到传统制作流程，可能改变3D与影视创作。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-13T07:53:11+08:00"
         }
       ]
     },
@@ -135,9 +135,9 @@
           "contentLength": 2867,
           "hasFullContent": true,
           "hash": "6cfb425af83dd87ef83f89bf33a4d7cb7923f4239adf71e323722ba69e5b0527",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者将一段23秒的单机位网球视频交给 Codex 中的 GPT-6.3 Astra，让它用代码搭建浏览器播放器，根据球员与球的运动估算三维球路，并用击球声对齐原片和回放。播放器支持同步暂停、切换机位，以及单独修改某一拍球路的颜色。文章还结合 Blender 建模、交互网站和工程制图等案例，说明写代码能把素材变成可交互、可局部修改的成品，并汇总了模型跑分、持续模式入口与 API 价格。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-13T07:51:13+08:00"
         }
       ]
     },
@@ -153,9 +153,9 @@
           "contentLength": 2344,
           "hasFullContent": true,
           "hash": "b2a68bec67a7e4104f5ea1f3809858614c0ce5e55932e9cbb34619dd2fb63223",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "中国AI智能体大会将于2026年12月15日至16日在北京举行，由智东西发起、智猩猩主办，近70位嘉宾参会，包括9位GitHub万星开源项目作者。大会聚焦递归自我改进（RSI），探讨AI如何自主研发、建立可靠的反馈与验证机制、降低迭代成本，以及如何将能力迁移到不同任务和真实环境。议程还涵盖个人智能体、编程智能体、长程智能体、记忆和沙箱等方向，并安排AI硬件产业对话、产品展览和交流晚宴。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-13T07:51:50+08:00"
         }
       ]
     },
@@ -171,9 +171,9 @@
           "contentLength": 5988,
           "hasFullContent": true,
           "hash": "5da35da4f8973f9e741cc36b2e30fb3d0458e1089b4eb774b84ad95c89fea74c",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位实测了京东开启公测的个人智能助手JoyAI App。它为作者安排家人来京的车票、酒店和景点，代打电话订餐，通过微信定时推送AI选题和突发新闻，还能按保洁上门时间筛选可及时送达的清洁用品，并致电写真馆核实收费、持续跟踪优惠。文章认为，JoyAI的执行力来自模型能力、京东的零售物流等履约网络和第三方平台接入，使个人智能助手能结合用户偏好，跨平台推进复杂任务，并完成下单、预约等现实事务。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-13T07:51:50+08:00"
         },
         {
           "title": "听懂，正在成为端侧智能的“第一瓶颈”",
@@ -183,9 +183,9 @@
           "contentLength": 6963,
           "hasFullContent": true,
           "hash": "4d788a2067c71e344c25ee949434acac9c2b0293c7d3d934454e9b7db8715a56",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "随着云端Token成本下降，家庭AI的价值取决于设备能否在时延、功耗、隐私和带宽约束下做出正确决策。文章认为，端侧智能的首要瓶颈是跨模态语义对齐，需在共享语义空间中结合语音、视觉、行为日志和环境信息推断用户意图。以中兴通讯为例，文章梳理了轻量化边缘推理、硬件感知训练与量化、家庭语料时序对齐与弱监督等路径，并提出共建意图分层标签、标注规范和评测基准，以推动跨平台部署和语义互通。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-13T07:52:28+08:00"
         },
         {
           "title": "多轮计算反而拉低准确率？复旦×北大32个循环模型验证：模型的读出时机，正在影响最终答案",
@@ -195,9 +195,9 @@
           "contentLength": 3410,
           "hasFullContent": true,
           "hash": "e6d64bb57dc0904a575111aadb2953b07c50a405968b66dc07724fa122bb4aa4",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "复旦与北大团队在累计奇偶性和连续排列任务中逐轮读取循环 Transformer 的输出，用从序列开头连续达到90%准确率的位置范围衡量计算进度。对32个模型的比较显示，在可测量推进速度的模型中，训练时给的循环轮数越少，每轮推进越快。但算对后继续循环可能降低整条序列的正确率，部分设置下，偶数轮能准确作答，相邻奇数轮的完整正确率却降为零。训练轮数会塑造计算节奏，读出时机也会影响最终答案。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-13T07:52:22+08:00"
         },
         {
           "title": "量子位编辑作者招聘",
@@ -207,9 +207,9 @@
           "contentLength": 1697,
           "hasFullContent": true,
           "hash": "da48582618e67dd99c764a799dd436580994d16cb8cf46867b43d50dac554593",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位在北京中关村招聘AI产业、AI财经和AI产品三个方向的编辑作者。产业方向跟踪芯片、AI基础设施和云计算，负责技术解读与产业采访。财经方向关注创投、财报和公司战略，产品方向跟踪AI应用与硬件终端并撰写深度评测。社招覆盖编辑、主笔和主编，按能力匹配岗位。校招面向应届毕业生，接受实习并提供转正机会。应聘者需将简历和代表作品发送至zhaopin@qbitai.com。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-13T07:52:28+08:00"
         }
       ]
     }
