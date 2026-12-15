@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-15T12:13:23+08:00",
+  "generatedAt": "2026-12-15T12:19:20+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 10,
@@ -51,9 +51,9 @@
           "contentLength": 4194,
           "hasFullContent": true,
           "hash": "f03af25fd73f1c623d7529703da106e2e0291890bf1eac9a502a80b312d8e051",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "从背单词游戏《刘晓艳行动》到像素游戏《土豆史诗》、Windows 10 模拟器和开源安卓应用 DSH-Go，B 站年轻创作者用 AI 把个人需求和趣味点子做成可体验的作品。Toy 平台让观众看完视频就能试玩，弹幕、评论和点赞帮助创作者找到首批用户、判断需求并迭代，玩梗接力也能带动二次创作。文章认为，AI 降低了开发门槛，发现需求和判断什么值得做愈发重要，而社区的即时反馈让年轻人敢于在作品尚未成熟时公开尝试。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-15T12:14:06+08:00"
         },
         {
           "title": "突发！「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
@@ -63,9 +63,9 @@
           "contentLength": 1936,
           "hasFullContent": true,
           "hash": "dbf9ae775c7989adf1accbcef56cc9f1fd144a68fdea064c42ba800a85823c16",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "豆包手机助手宣布于12月14日22时下线努比亚M153和NaviX Ultra的系统级智能体服务，豆包App和语音助手仍可使用。该智能体能理解屏幕并模拟点击、滑动和输入，跨应用完成比价、订票等任务。豆包推出屏幕自动化操作声明协议，让开发者自行决定是否允许AI操作，但大量高频应用选择拒绝，削弱了跨应用体验。文章认为，这一产品验证了AI代用户操作手机的可行性，而更大的挑战来自既有移动互联网的流量分配、商业利益和服务规则。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-15T12:15:43+08:00"
         },
         {
           "title": "冯骥评GPT-6.3：惨绝人寰/华为昇腾发货量超百万/仅3C认证的充电宝或不能登机",
@@ -75,9 +75,9 @@
           "contentLength": 10177,
           "hasFullContent": true,
           "hash": "248dee043486cb1d31e259527d67f78dcad81fbc3efb16fd02a53ac4593e13f2",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "冯骥看过 GPT-6.3 Astra 实测后认为，前沿 AI 对各行业的冲击尚未充分显现，单靠使用同一模型很难获得长期竞争优势。华为预计 2026 年营收首次突破万亿元，昇腾发货量已超百万。民航局就充电宝乘机新规征求意见，拟要求境内购买的充电宝同时符合 3C 认证和新国标。OpenAI 公开 12 篇含 abc 猜想证明主张的数学手稿，供研究者核查。国家发改委将应对 AI 对就业的影响纳入 2027 年部署，11 月国内手机出货量同比下降 30.7%。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-15T12:16:32+08:00"
         }
       ]
     },
@@ -93,9 +93,9 @@
           "contentLength": 3738,
           "hasFullContent": true,
           "hash": "dea25d64b9c4d747f85ef44e0bc0eff1509a17bd149643bce09eb02b09eb8706",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "LibTV 上线视频模型竞技场，由 200 位专业创作者围绕 400 道真实创作任务，对匿名视频进行多维度盲评。首期榜单中，HappyWan 总榜和参考生视频榜第一，却在文生视频榜垫底，该项由 Seedance 2.5 领跑。排名差异表明，选模型要看具体场景。文章认为，视频应用正从聚合模型走向定义评测标准，未来可结合盲测结果和实际调用数据，按任务替用户选择兼顾效果与价格的模型。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-15T12:14:06+08:00"
         }
       ]
     },
@@ -123,9 +123,9 @@
           "contentLength": 12262,
           "hasFullContent": true,
           "hash": "48decff9c12d62ab50f864ac4ba6616bdee2a9966c3a8de8ce754f500c86bec4",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "刘小排给出 Orca 的入门配置流程，建议先弄清权限边界，再让具备计算机控制权限的 Codex 安装 Orca 和官方技能包、绑定手机，也可按需接入 Pi Agent。新手可按资源访问权限先建代码、数据和外联三个 Bot，按需增设运维 Bot，通过独立挂载工具、数据只读和外联审批落实权限隔离。日常任务和单线小项目可先用 Bot，产品需要多线并行时再用独立 Git Worktree。文中还说明了多机管理、订阅切换及磁盘、内存和额度优化。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-15T12:16:38+08:00"
         }
       ]
     },
@@ -159,9 +159,9 @@
           "contentLength": 4126,
           "hasFullContent": true,
           "hash": "19c9d109fee8fadb2173569911c501078173a7d52225849d8be5ba9da26f4014",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者在本地和云端渲染算力支持下，让 GPT-6.3 Astra 持续运行近24小时，通过编写代码驱动 Blender，重现《清明上河图》中的北宋汴京，复刻《流浪地球2》的太空电梯，并查阅史料尝试复原1860年焚毁前的圆明园。三个项目交付了可调整镜头、光照和场景的完整工程。作者观察到，建筑和机械建模表现突出，人物手部和面部仍有不足，并认为通用智能体调用成熟工业软件，有望创建可持续产出影像、供人探索的数字世界。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-15T12:15:44+08:00"
         }
       ]
     },
@@ -177,9 +177,9 @@
           "contentLength": 5852,
           "hasFullContent": true,
           "hash": "61a8316d2db5b05888f50cdaf4054cc2aade65a1f6d10e8aad7267694b81535e",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "TRAE 上线 Agent Team，由团队超级助理调度专业 Agent，各角色使用独立上下文，可并行执行任务并独立审查产出。团队可将分工和验收标准沉淀为可复用的 Agent Flow，在云端运行，关键节点由真人确认，还支持真人带教和飞书接入。作者以游戏原型、动画场景复刻、穿搭应用和飞书仓库管理为例，认为多 Agent 更适合需要跨角色协作、规范交付和持续迭代的中大型项目，修小 Bug、写短脚本仍用单 Agent 更划算。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-15T12:14:46+08:00"
         }
       ]
     },
@@ -195,9 +195,9 @@
           "contentLength": 4259,
           "hasFullContent": true,
           "hash": "79a25f67303252a4056a52e2035f875cc92c00278aae0bad02328d45d07f7eef",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者以 AGI Bar 为例，展示如何把报销、开票等业务做成接口供 Agent 调用，再用 TRAE 的 Agent Team 配置分工和工具，将团队助理接入飞书群，让同事在群里提需求，由不同 Agent 按屏幕尺寸制作物料、发送预览，经人工确认后部署换屏，并将步骤保存为固定流程。作者认为，给员工各自配 AI 容易增加信息转换和沟通负担。组织应让 Agent 承担策划与执行，由人把关关键节点，并把执行过程中的上下文沉淀为组织数据。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-15T12:13:53+08:00"
         }
       ]
     },
@@ -213,9 +213,9 @@
           "contentLength": 3662,
           "hasFullContent": true,
           "hash": "516c8c947473037dd844a73fca4265122cdf181e2104177ba21a6978261a0fe1",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "面壁智能开源 MiniCPM5-15B-A2.5B，总参数量 15B，每生成一个 Token 激活 2.5B，并开放多个训练阶段的权重供微调。模型在 36 项测试中平均得分超过 Qwen3.6-35B-A3B，在 CMO 决赛 AI 测试中获金牌认定，在面壁自测的 IMO 试题中超过金牌线。作者给出 Mac 和 Windows 的 llama.cpp 部署步骤，并在 16GB 的 M1 Pro Mac 上运行 4bit 量化版，生成交互网页，还用韦达跳跃法解出 1988 年 IMO 压轴题。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-15T12:15:43+08:00"
         }
       ]
     },
@@ -231,9 +231,9 @@
           "contentLength": 6081,
           "hasFullContent": true,
           "hash": "3f9530063bc209be56e89124b7ffad09532185a02f9c51c622c58e0db9a5a876",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "首届昇腾CANN挑战赛吸引全国524所高校的两万多名学生参与，赛题聚焦来自真实工程场景的算子开发与性能优化。冠军选手用多个AI智能体并行试验，说明AI能降低编写和试验成本，而判断优化方向仍依赖开发者对芯片、编译和性能瓶颈的理解。CANN通过开放底层软件栈、提供真机评测环境和「学练赛证聘」培养路径，把高校实训与企业用人需求连接起来。赛事中的优秀算子方案经验证后可合入社区，供更多开发者复用。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-15T12:14:52+08:00"
         },
         {
           "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
@@ -243,9 +243,9 @@
           "contentLength": 4513,
           "hasFullContent": true,
           "hash": "c54e5136450529cbfa837455ea14c007f3e0b6afceedfd826d703423dbea59fb",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "网易有道张艺在MEET2027提出，随着Agent能执行更多任务，AI产品竞争正向意图入口前移，谁能更自然、高效地理解用户意图，谁就更有机会承接后续任务。他预计未来两三年，语音输入总量将大幅超过传统键盘输入。网易叭哥说结合语音识别与语义理解，将口述整理成适配场景的成稿，通过本地处理和不限额度免费降低使用门槛，并与核心用户共创、快速迭代。口语私教Hi Echo则通过自然对话和个性化学习规划，将语音交互延伸到智能家居和机器人。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-15T12:14:52+08:00"
         },
         {
           "title": "大模型可以定向删除危险知识了！通用能力保留91%以上，微调后依然有效",
@@ -255,9 +255,9 @@
           "contentLength": 2936,
           "hasFullContent": true,
           "hash": "13fdf08079207a06a6350d73e0338ff3b78896045bbffc8cffaba2141c471f79",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "上海人工智能实验室提出REX，将混合专家模型中的危害知识迁移至新增的可拆卸专家，公开发布时切除这些专家并清理残留知识。在三种模型的生物与网络安全实验中，切除版的三项通用测评均保留原模型91%以上的得分。Qwen3.5切除专家后，生物危害知识测评准确率下降48.4个百分点。研究发现，在完整模型上微调后再切除专家，可减少危害知识回升，六组实验的遗忘效果均优于其他通用能力未崩塌的参评方法。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-15T12:14:52+08:00"
         },
         {
           "title": "量子位编辑作者招聘",
@@ -267,9 +267,9 @@
           "contentLength": 1697,
           "hasFullContent": true,
           "hash": "3e89ebda5a5cd8bea1884ab13c8cda20dbf262e9f9c05222af54c59a396d039e",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位在北京中关村招聘AI产业、AI财经商业、AI产品三个方向的编辑作者。产业方向追踪芯片、AI基础设施和云计算，解读技术进展；财经商业方向关注创投、财报和公司战略；产品方向跟踪软件应用与硬件终端，撰写深度评测。全职社招覆盖编辑、主笔和主编，校招面向应届毕业生，接受实习并提供转正机会。应聘者需将简历和科技行业代表作品或能展示写作水平的作品发送至zhaopin@qbitai.com，并在邮件主题注明应聘方向和姓名。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-15T12:15:37+08:00"
         }
       ]
     }
