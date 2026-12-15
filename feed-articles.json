@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-15T07:10:01+08:00",
+  "generatedAt": "2026-12-15T12:13:23+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 10,
@@ -21,9 +21,9 @@
           "contentLength": 2271,
           "hasFullContent": true,
           "hash": "f39d25dcd400c49cbeb91a5a7de628651c07b3713435509301000618bec5a59b",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "鲁工用GPT-6.3 Astra预标注医学影像。模型自行编写血管追踪算法，在ASOCA的40例冠脉CTA上取得平均Dice 0.849，但在乳腺超声测试中，3例恶性结节的分割范围均偏小。作者建议在缺少成熟模型时，先用通用大模型生成标注初稿，由专家复核修订，再用修订后的数据迭代训练专用小模型。这能降低首批数据的标注成本，日常推理则交给本地小模型，以兼顾速度、成本和数据安全。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-15T12:11:35+08:00"
         }
       ]
     },
@@ -39,9 +39,9 @@
           "contentLength": 4322,
           "hasFullContent": true,
           "hash": "100451732ad9b8886af3a6ee7853bb785e59dd37e6481fd8ab016067d64d5673",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI 发布 macOS 版 ChatGPT 功能 Skydive，将实时屏幕画面和语音直接输入模型，让用户边说边指挥 AI 操作软件。基准测试中，平均任务耗时从 11 分钟降至约 2 分钟，最快模式的操作响应速度达此前的 26 倍。Skydive 仍会误操作，发送消息或永久删除文件前需用户确认。OpenAI 同时合并 Chat 和 Work 模式。APPSO 认为，随着 ChatGPT 能理解意图、选择软件并执行任务，它有望成为操作系统之上的主要交互入口。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-15T12:11:24+08:00"
         },
         {
           "title": "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物",
@@ -141,9 +141,9 @@
           "contentLength": 2865,
           "hasFullContent": true,
           "hash": "bb2f99f72af93e89413b235a9245b05f14d16629f63e482a859c8bcdcdd5ed9c",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "开源流式视频编辑模型 Loxi-Edit 可用参考图实时替换直播人物。实测中，40 多秒的角色替换能自然跟随微表情和手势，画质略显油腻。模型用双专家分担四步去噪，通过双流非对称注意力减少缓存，并借助阶段内更干净的历史帧保留细节。单张 RTX 5090 可运行，四张 RTX PRO 6000 在 480×832 分辨率下达到 41 FPS。目前主要支持角色替换，暂不支持单独换背景或衣服。作者还体验了 SoulX-LiveAct 的网页版数字人视频通话。",
+          "summaryModel": "gpt-6.2-sol",
+          "summaryAt": "2026-12-15T12:11:35+08:00"
         }
       ]
     },
