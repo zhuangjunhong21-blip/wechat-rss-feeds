@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-17T07:09:28+08:00",
+  "generatedAt": "2026-12-17T13:06:49+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 11,
@@ -21,9 +21,9 @@
           "contentLength": 1192,
           "hasFullContent": true,
           "hash": "ad6fc44477919d708860db63d7be569d9b6e037c51b4281b6ab2fc86a9831a2f",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者实测OpenAI电脑操控工具Skydive，仅限macOS端Pro 5x以上用户在Codex中开启。它弃用截图加CV方案，改由GPT-6.1 Terra处理实时音视频流，提速17至26倍，OSWorld耗时缩至2分钟，但极耗共享额度。它适合常规软件交互，受限于模型与有损视频流难以胜任视觉精细活，与主打后台长程任务的GPT-6.3 Astra形成分工。运行时会霸占鼠标，未退出时静默仍按秒耗token，用完须连按两次Esc退出。",
+          "summaryModel": "gemini-4-neon-high",
+          "summaryAt": "2026-12-17T12:57:33+08:00"
         }
       ]
     },
@@ -39,9 +39,9 @@
           "contentLength": 5440,
           "hasFullContent": true,
           "hash": "f4afd1d42fd924472c8260298effa86bfcf4c4a172b1b36386e9c368126d64f6",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "面对企业应用AI智能体的信任难题，亚马逊云科技在re:Invent 2026聚焦保障AI安全与以AI赋能安全。其一，通过纵深信任体系、三级授权在模型外落实身份管控、确定性规则与审计；其二，针对AI加速漏洞利用，扩展AWS Continuum覆盖构建、运行与渗透测试。凭借全栈安全与自动合规能力，其在弗若斯特沙利文白皮书获4.50分进入持续信任区间。AI竞争归根结底是信任之争，安全体系能让企业更早放心把核心业务交给智能体。",
+          "summaryModel": "gemini-4-neon-high",
+          "summaryAt": "2026-12-17T12:58:22+08:00"
         },
         {
           "title": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
@@ -51,9 +51,9 @@
           "contentLength": 3096,
           "hasFullContent": true,
           "hash": "633c27184f2ad9c14439fcd86af68fcba28f31d2d0363b744ef25c67106f7c74",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "火山引擎大会发布视频模型Seedance 2.6（提升高动态与长镜头一致性，3.0在路上）、具记忆的交互世界模型Seed-World及Seed 2.2 Turbo等多模态进展。豆包日均Token调用400万亿，字节大模型ARR破500亿元。梁汝波回应称，视频生成仅占推理总量的1.4%且一次生成多次消费，因无需HBM，复用30美元搜推旧芯片，高性能算力仍聚焦语言模型。豆包工作开放AI同事实时参会预览，AI正主动融入工作流并降低创作门槛。",
+          "summaryModel": "gemini-4-neon-high",
+          "summaryAt": "2026-12-17T12:59:35+08:00"
         },
         {
           "title": "《我爱我家》AI二创下架/传追觅赖账飞书百万元/海光推出7.2TB/s带宽AI芯片",
@@ -63,9 +63,9 @@
           "contentLength": 9678,
           "hasFullContent": true,
           "hash": "90cd05784c9d78167a6a9d9051f7fbc20856e4fc8260a79f8983a0bf51b37bdb",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "这期科技与影视快讯聚焦AI进展、硬件新品与行业热点。核心消息包括：海光发布显存288GB、带宽7.2TB/s的AI芯片深算四号；《我爱我家》AI续集因未经授权遭维权，已在B站下架且UP主致歉；追觅飞书账号被曝停用，内部估计坏账或超百万元。此外，DeepSeek在12月已6次服务异常，ChatGPT合并聊天与工作模式，多家厂商密集推出新模型且智能体用量大增，同时涵盖旗舰手机芯片涨价两成、问界新M7上市及国行Switch年底停修等动态。",
+          "summaryModel": "gemini-4-neon-high",
+          "summaryAt": "2026-12-17T13:01:04+08:00"
         }
       ]
     },
@@ -81,9 +81,9 @@
           "contentLength": 10056,
           "hasFullContent": true,
           "hash": "11e75888f38fdd0ad83039935467eacabaeb6004e06c2c5315f68e6258904672",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "对比 Skydive、Freefall 与自研工具 SayDo，拆解 AI 操作电脑“看、想、做、验”循环及三种路线。Skydive 沿用原有模型，以实时音视频流取代逐轮截图，响应快 17 至 26 倍但闭源；Freefall 用帧变化筛选、逐行执行、快慢模型分工和画面验收兼顾速度与开放；SayDo 结合截图与控件清单，先审计划并逐条确认危险动作，换取可控。三者在持续感知、边写边做与先审后做间取舍，实用性取决于防误操作与风险拦截。",
+          "summaryModel": "gemini-4-neon-high",
+          "summaryAt": "2026-12-17T12:56:48+08:00"
         }
       ]
     },
@@ -99,9 +99,9 @@
           "contentLength": 547,
           "hasFullContent": true,
           "hash": "139bda2db228ccd45cff324a3ae0abf56b590836d7ebbaa8aa1a13373f8ca842",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "训练机器人缺乏现成互联网语料，需真人佩戴设备在真实场景实拍动作。一线数据经纪人Jake拆解了该产业全景：数据分遥操作、夹爪与触觉、第一视角视频、仿真与现场部署四类，六档采集设备决定身价，从稀缺遥操作到饱和单目2D视频分层明显。产业链上，头部玩家多自建遥操作车间并外采真实人类视频，上游含平台、采集商、外包、场地和经纪人五层。中印东南亚基础数据趋饱和，拉美起量、欧美有溢价，行业正从拼时长转向拼罕见工种与非标场景覆盖度。",
+          "summaryModel": "gemini-4-neon-high",
+          "summaryAt": "2026-12-17T12:59:06+08:00"
         }
       ]
     },
@@ -117,9 +117,9 @@
           "contentLength": 1680,
           "hasFullContent": true,
           "hash": "5b3fb1c823c4544d30d9f435cb7989448985db9aff2e09b193fe93af36938b1e",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Stripe报告显示，前100强AI公司交易额同比大涨378%，但主要靠大模型和基础设施拉动，应用品类靠后；3500多家公司大盘增速停滞在22%，老客户年消费仅增6%，AI应用收入已躺平。作者认为，AI编程使产品极易被复制，创业者须将PMF从产品匹配市场改为人匹配市场，立项前先回答“为什么是我”。以自身做A7s和微商经营私域为例，作者指出唯有个人洞察的需求与长期信任无法被AI抄走，只要与目标用户保持链接，收入就不会躺平。",
+          "summaryModel": "gemini-4-neon-high",
+          "summaryAt": "2026-12-17T13:00:03+08:00"
         }
       ]
     },
@@ -135,9 +135,9 @@
           "contentLength": 3525,
           "hasFullContent": true,
           "hash": "fb571555137b21c539022e17f18bac237ea0308550972c20716f307ea528df55",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者实测了国产AI工具纳米Work，展示其降低视频制作与剪辑门槛的能力。该工具模型丰富，专注AI视频全流程，内置特效转场与花字，支持导出至剪映、达芬奇和Pr精修。实测包含四种玩法：多条原片自动高燃卡点混剪；零素材全流程原创南京文旅短片；将Qwen-SVG论文与IP形象转为可编辑的前端动画科普课；自主搜素材快速产出品牌宣传片。作者认为，未来Agent的差距取决于对具体行业的理解，AI办公正延伸至专业视频创作。",
+          "summaryModel": "gemini-4-neon-high",
+          "summaryAt": "2026-12-17T12:58:50+08:00"
         }
       ]
     },
@@ -153,9 +153,9 @@
           "contentLength": 4739,
           "hasFullContent": true,
           "hash": "9561bc7781a07bc77a8d50839be66ee405cf0d4e7977a65e757d3be0597a49ce",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "围绕GPT-6.3 Astra的原生视音频理解与推理能力，作者实测分享五类多模态玩法：信息还原，凭运笔或空中轨迹复原画作文字并离线拼合碎纸；视频解说，为赛事与电影生成带旁白和视觉引导的解说及拉片；视频二创，识别情绪加花字并搜集素材混剪；音乐拆解，将合奏可视化分轨制谱及拆解Bbox嘴部动作；配音，实现空气弹琴配乐、人声调音与哼唱编曲。作者认为语言是有损压缩，原生多模态让机器得以感知意会经验，使人类能用最古老的表达方式驱动先进生产力。",
+          "summaryModel": "gemini-4-neon-high",
+          "summaryAt": "2026-12-17T13:01:32+08:00"
         }
       ]
     },
@@ -171,9 +171,9 @@
           "contentLength": 11613,
           "hasFullContent": true,
           "hash": "961f0d904a7d4d2c62a2f403a662adc14844fd0eecc1fd2dd5cc578ec8f4537d",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "火山引擎总裁谭待受访谈及AI时代云计算转型。火山今年收入近500亿元、明年将超千亿，超半数来自MaaS，核心指标已转向每日收入（DRR）。谭待认为，模型带来脉冲式增长，但MaaS只是中间态；个人提效不等于组织提效，流程不变就会成为瓶颈。为此，火山整合飞书商业化团队，提供员工提效、流程改造与产品体验的完整方案，并围绕Agent重构数据、计算与安全产品。他指出，云厂商须更懂并深入客户业务，未来AI云的变革核心在于人机协同与流程重塑。",
+          "summaryModel": "gemini-4-neon-high",
+          "summaryAt": "2026-12-17T12:57:21+08:00"
         },
         {
           "title": "造出两百万辆 “剁椒鱼头” 的五菱，也随大流去造高价大车了",
@@ -183,9 +183,9 @@
           "contentLength": 5160,
           "hasFullContent": true,
           "hash": "08677130c600b98347fd7f27183bbb41db36b1945cf02eda0a9217b76b4a10e6",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "深耕微型纯电车十年、造出两百万辆宏光MINIEV的五菱，正被迫转向高价大车市场。过去在柳州，低房价、本地供应链与政府驻厂审批、免费车位及民用插座等配套，促成了低价小车普及。但产地条件难以在异地复制，随着新能源积分缩水、燃油车萎缩、补贴与购置税调整，叠加大车企以高配车型下探低价带，五菱上半年单车净利仅约731元，小车销量下滑。微利难撑技术迭代，五菱联合华为推出大型六座SUV华境S，转战十几至二十万元家庭市场。",
+          "summaryModel": "gemini-4-neon-high",
+          "summaryAt": "2026-12-17T12:58:16+08:00"
         }
       ]
     },
@@ -201,9 +201,9 @@
           "contentLength": 8646,
           "hasFullContent": true,
           "hash": "4c9a4ae2c616cce21019f2da45d9e06f084dae3a8d697bffed4060c1d8fd5082",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者基于SimNow模拟盘，实测用DeepSeek Harness接入PandaAI及期货CLI搭建本地量化演练流程。先在投研端用自然语言跑两年回测，发现沪深300ETF均线策略反亏8.38%且跑输持有，黄金期货突破策略盈利约28万元并挂模拟盘仅看信号；再接入CLI完成查盘口、算保证金、交易预演、模拟下单与复盘，且测试面对模糊或催单指令会拒绝擅自下单。作者指出量化重在回测避坑而非躺赚，给出五条避坑方法与六个提示词，强调决策权须归人。",
+          "summaryModel": "gemini-4-neon-high",
+          "summaryAt": "2026-12-17T13:05:47+08:00"
         }
       ]
     },
@@ -219,9 +219,9 @@
           "contentLength": 2077,
           "hasFullContent": true,
           "hash": "b4c4e8749c5d61ee9c9bded0a991486274a115adea17dfdde64671e172d4be80",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "剪映开放MCP支持，可供Codex、Claude Code、Astra等Agent调用剪辑，并内置多款第三方模型。相比人工，Agent速度快、支持多线程并行出片且处理复杂信息几乎不出错。作者实测了长视频精剪、QQ头像与水浒卡走入现实视频及混剪。接入时，只需让Agent配置MCP和技能即可调用剪映本地服务，豆包则已内置剪映插件。此外，剪映融合了无限画布、剪映助手与可改多轨道草稿，支持镜头重拍、人工精调及创作者插件分成。",
+          "summaryModel": "gemini-4-neon-high",
+          "summaryAt": "2026-12-17T12:57:10+08:00"
         }
       ]
     },
@@ -237,9 +237,9 @@
           "contentLength": 4932,
           "hasFullContent": true,
           "hash": "b28cfda6e4d14cbc476bbfd63a48ffda7a8ded4dc141e68a9d8f6635950f5f0d",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "开源企业级智能体平台MaxKB（GitHub获2.33万Star、部署超150万次）发布V3.0。新版升级涵盖：知识库支持多模态搜图与图文提问；开放REST API与MCP，可在WorkBuddy等工具中查库或调客服；支持一句话AI生成并修改工作流；新增统一门户入口；支持按组授权并开放社区版身份校验；重构前端并在企业版新增对话与Token概览。此外还演示了部署、配置模型、建库测试、生成工作流并上架门户的AI客服搭建流程。",
+          "summaryModel": "gemini-4-neon-high",
+          "summaryAt": "2026-12-17T12:59:51+08:00"
         }
       ]
     }
