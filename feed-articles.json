@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-18T07:09:44+08:00",
+  "generatedAt": "2026-12-18T19:59:42+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 4,
@@ -21,9 +21,9 @@
           "contentLength": 4866,
           "hasFullContent": true,
           "hash": "5127674651ac0478ad9389f57fc95f203e926e7ce205b12f542618069cf64bb9",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "随着 GPT-6.3 等全模态与视频基模密集发布，基模是否会吞噬视频应用再引热议。复盘文本与编程赛道，基模升级会淘汰“补丁”型产品，缺乏自研模型或操作壁垒的“容器”型产品也难独立。视频领域正出现“中间层塌陷”，主打工作流编排与模板的平台正被基模原生能力吸收。但因文字指挥画面存在损耗，且反复调试与局部编辑追求确定性，对话框无法取代时间轴等操控界面。强基模不会吞噬一切，应用需转向自研模型加平台，或构建全栈工作台与内容生态。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-18T19:57:29+08:00"
         },
         {
           "title": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
@@ -33,9 +33,9 @@
           "contentLength": 5606,
           "hasFullContent": true,
           "hash": "f2402b614436f2aeb39b7b3f817a7436fb9a7c9647c5dc048cdc665c9c2c814c",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "自变量机器人发布全身移动操作方案XRZero-G1，在目标任务后训练阶段无需真机演示，仅靠人类无本体数据即可跨机型迁移。该方案用无基站无线头带与可换触觉、力矩钳口的夹爪采集动作；针对图像动作不同步最易训崩模型的问题，以自动质检系统严控时序对齐，并靠去本体相对动作接口和人类纠错演示消除身体差异。740次真机测试中，其强接触、跨机型桌面及全身移动任务成功率分别达80.0%、93.3%和63.75%，但软布料长流程及遮挡漂移仍有局限。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-18T19:57:40+08:00"
         }
       ]
     },
@@ -51,9 +51,9 @@
           "contentLength": 813,
           "hasFullContent": true,
           "hash": "31fed8265f6aebbb703d7886b1190569b081d8352510349e1c569f7473394eef",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "商汤小浣熊与上咨集团联合主办、Datawhale战略合作的长三角OPC人工智能应用创新技能大赛已开放报名。大赛探索借助AI实现一人全栈能力，设60.2万元奖池与两大赛道：OPC技能挑战赛自主出题，总奖金29万元，金奖10万元并附孵化与商业对接资源；新增的FDE企业揭榜赛由企业出题解决真实业务难题，总奖金31.2万元，设1万元签约奖并有机会现场签约。报名截至2027年1月11日，面向全社会，支持个人或2至3人组队参加双赛道。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-18T19:57:17+08:00"
         }
       ]
     },
@@ -69,9 +69,9 @@
           "contentLength": 10870,
           "hasFullContent": true,
           "hash": "ea2e38dab4553beed998e6e5b506e6dc9dd3743147ed5e7db6c597192580a966",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "AI视频平台Higgsfield估值达150亿美元、年化收入破15亿美元。早期自研模型遇冷后，它转向整合30多款第三方模型，靠运镜预设、广告工作流和营销智能体实现爆发。其核心打法是充当中国模型出海入口并借首发锁定年费，在批量广告场景替客户调度模型以获取上游议价权，以自制内容和创作者生态获客，并主攻广告公司与品牌大客户。它正以垂类模型、品牌素材沉淀和社区网络效应构建壁垒，但面对上游收敛与通用模型冲击，现有窗口期红利能否持续仍是考验。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-18T19:57:17+08:00"
         }
       ]
     },
@@ -87,9 +87,9 @@
           "contentLength": 5483,
           "hasFullContent": true,
           "hash": "4354bac49ad285776e420643a943a225d312b1c0c4439ef72a0805be8dc83d5b",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者实测发现，GPT-6.3 Astra 能精准还原被打码的微信聊天、股票持仓及外卖快递地址等文字。其原理在于马赛克取平均色时保留了笔画密度信息，模型结合视觉、编程、推理与网络知识，先依据未打码文字估算参数，再正向模拟打码逐格比对色值，并结合上下文与外部数据交叉验证。虽然该破解思路十年前就已出现，但 AI 将破解成本降至极低，使传统打码失效。今后隐藏敏感内容应直接裁剪或用纯色实心块完全遮盖，减少不必要的信息暴露。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-18T19:58:29+08:00"
         }
       ]
     }
