@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-19T07:15:48+08:00",
+  "generatedAt": "2026-12-19T07:26:47+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 12,
@@ -63,9 +63,9 @@
           "contentLength": 6332,
           "hasFullContent": true,
           "hash": "7e7f05f03830920f821e940132192dfee941abdc2ee82f037a610cbcec457505",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "美团光年之外发布页问 Tabbit 2.0，APPSO 实测其核心能力。新版支持自定义新标签页与 AI 生成卡片，提供多模型对比、划词提问及智能标签分组。本地任务集成 Codex CLI 并分档控权，可在沙箱内处理文件，还能通过妙用生成个人软件。外部助手经 Tabbit CLI 隔离操作浏览器，实测较 Chrome 节省 13.6% 至 18.2% token 并提效。它汇集本地文件、在线服务与 Agent，成为兼顾隐私、满足个体微小需求的 AI 工作台。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:25:45+08:00"
         },
         {
           "title": "AI 时代除了睡大觉还能干嘛，25 个预测看懂 10 倍速的 2027",
@@ -75,9 +75,9 @@
           "contentLength": 5584,
           "hasFullContent": true,
           "hash": "3cd85b145350cf0ad52cbea19aaa646f950ab56d6a96a5e7cca2e59eb444fb21",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "文章结合2026年进展，梳理并评析了a16z Frontier的25个2027年预测：Agent将形成互雇市场与跨企业协作；企业动态调配token预算，招聘转向看修改过程；预判式消费、生物计算与持续学习机器人兴起；形式化验证普及，程序员转向定义需求；AI作为认知机甲加速科研与数学发现；人类则转向个人能力的量化自我优化。文章同时指出验证、安全与组织滞后等风险，警示智力廉价后，将自我价值全押在机器做不到的事上如同住进随时拆迁的房子。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:25:34+08:00"
         }
       ]
     },
@@ -165,9 +165,9 @@
           "contentLength": 10807,
           "hasFullContent": true,
           "hash": "ca1faeefd764e70bc5eab0f1369a74d7d9370970f3c16dd445dffc73035a3470",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者分享了用GPT-6.3 Astra搭配Codex和Blender复原圆明园的3D制作工作流。前期先解决大型场景的性能与冗余问题，让AI制定实例化建模、模块化复用和自动检查规则。创作时开启持续模式，靠多模态自审与多子Agent交叉审查迭代，创作者通过侧面对话把控审美。渲染遵循先糙后精，经Workbench预览、局部试渲，再借渲染农场先出1080P试片后出4K终版。文末指出，复原九成功劳归于历代研究保护圆明园的学者与古人。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:26:01+08:00"
         }
       ]
     },
