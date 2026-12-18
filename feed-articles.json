@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-19T07:09:08+08:00",
+  "generatedAt": "2026-12-19T07:15:48+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 12,
@@ -21,9 +21,9 @@
           "contentLength": 1650,
           "hasFullContent": true,
           "hash": "c9f3e574b182d69f587a624c89ed364e5c50e81b09a29d627f99e6fc0cc42e34",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "鲁工实测了DeepSeek-V4.1-Flash-1214做Code Video的效果。他认为Code Video除真人外几乎能覆盖知识类视频，且该模型大幅提升、超越MiniMax-M4。他结合史料与自研3D地形技能，制作诸葛亮五次北伐地理短片：考证史书写场景文件，用Three.js渲染地形、逐帧截图并合成视频，再以Python完成配音、字幕、配乐及史料核对。他总结，国产模型能满足日常90%以上工作，够用不必天天追Claude和GPT。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:11:25+08:00"
         }
       ]
     },
@@ -39,9 +39,9 @@
           "contentLength": 3613,
           "hasFullContent": true,
           "hash": "dc9958f016023fae054a6cb509706f746a9b9921545fe8c01aa676de1ed24eca",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Google DeepMind 发布主打速度、效率与高频任务执行的 Gemini Helium，取代上代 Hydrogen。该模型支持百万上下文与五档思考等级，API 单价不变但任务成本更低、响应更快，在多项跑分、编程及长上下文测试中提升显著。但实测表明，其在复杂交互与视觉审美上不及跑分惊艳，知识问答幻觉率也有所上升。在 Agent 时代，谷歌正推行旗舰规划、轻量执行的分工模式，在保证智能够用的前提下将速度与价格做到极致，成为模型厂商的新竞争重点。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:10:21+08:00"
         },
         {
           "title": "刚刚，Claude 用语音重做输入法，键盘真要被 AI 淘汰了？",
@@ -51,9 +51,9 @@
           "contentLength": 3136,
           "hasFullContent": true,
           "hash": "1ad8ceeed64d62ca383e96a4bc2c7030bf413e75c1b0cb8e6aabb179690f1d2d",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Claude 桌面端上线 Quick Write，支持跨应用语音输入与改写，并扩展多语言及实时口译。结合 GPT-Live、Skydive 等进展，语音正从编程延伸至整个桌面。AI 语音能理解自我纠正、降低补充背景的成本，更适配高频管理多 Agent 的需求。借助全双工与异步执行，Voice Coding 正迈向 Voice Computing。AI 时代最重要的能力正从熟练操作软件转向清楚自己想要什么，不再必须知道具体操作步骤。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:11:51+08:00"
         },
         {
           "title": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
@@ -93,9 +93,9 @@
           "contentLength": 6262,
           "hasFullContent": true,
           "hash": "89981fe4c8cf012530a71b1565ab1d853f1af42d3a37d8dafb05bcb564cd7ea4",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "DeepSeek Harness 开源四个月主仓库达 29.5 万星、收录插件超 8,200 个。文章梳理 8 款开源工具的用法与安装：包括自然语言搜插件与安全扫描的市场、集成任务树与 Git 的侧边栏、可本地运行或连电脑的手机端、接入微信飞书钉钉等九大渠道的 IM 插件、助纯文本模型看图的视觉工具、折叠省 Token 的上下文优化工具、跨会话长期记忆及统一风格 AI 设计工作台。同时提醒留意版本与端侧兼容，并给出用创造模式自制插件的思路。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:10:21+08:00"
         }
       ]
     },
@@ -111,9 +111,9 @@
           "contentLength": 545,
           "hasFullContent": true,
           "hash": "93d73c6225566d7b3409e4c34c1d41c45a137ef99d4184aee983ab6013f6ab30",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "近期 AI 技术与赛道变化极快，从业者越发渴望找到一线实践者听取真实判断，通过 Meetup、Demo Day、Coffee Chat 等交流寻找新方向、技术合伙人、认识同行或聊透项目。Founder Park 在自身组织活动连接创业者、开发者和产品团队的同时，发现行业里还有许多分散在不同城市和社群的优质交流未被看见。为此，Founder Park 持续开放「AI 活动公告板」长期征集活动，以连接更多分散的交流机会，扫码即可投递。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:11:25+08:00"
         }
       ]
     },
@@ -129,9 +129,9 @@
           "contentLength": 7051,
           "hasFullContent": true,
           "hash": "dd353b146c2a99248f600ea1f72ab58f93186e9e84f2969f698de1ee76aa6131",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "刘小排按MIT协议免费开源面向编程Agent的全栈AI建站底座A7s Builder。针对商业模板易在安全与账务等生产环节踩坑的问题，项目提炼自千万月活产品并经16轮盲审，将账务规则压入D1数据库层，采用纯Cloudflare与cf CLI，支持按需模块化扩展，把start.md交给Agent即可启动。开源后已有学生一下午建站收款近300美元。作者借此带动A7s Analytics付费，并指出工程门槛降低后，关键在于需求与差异化。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:11:43+08:00"
         }
       ]
     },
@@ -147,9 +147,9 @@
           "contentLength": 6898,
           "hasFullContent": true,
           "hash": "b461f1fbbad83bc878b9a85486dfa9ccac64d58ce1c1ac09aa35d8aecb668ea9",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者在 LibTV 首发实测字节 Seedance 2.6，认为视频模型正从比拼画质与时长转向导演思维和演技。作者围绕科幻大片、导演智能、风格化打斗三个方向对比 2.5 并附提示词。结果显示，2.6 在镜头连贯度、主体稳定性、极简提示下的自主调度及情绪递进上提升显著；风格化内容虽逊于可灵，但画风稳定且具叙事感。不过无参考图直出真人易撞脸明星，建议先固定角色资产。模型已上线 LibTV，低至 0.22 元/秒，flash 版 0.10 元/秒。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:10:21+08:00"
         }
       ]
     },
@@ -183,9 +183,9 @@
           "contentLength": 5350,
           "hasFullContent": true,
           "hash": "abe13e8c43ef8097928a9283a26b5ab6dfa4f3bd268b24a653d872c9dc995da2",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "AI时代，企业用好办公AI的关键是把改进工作的权力交给一线员工。浙江黎明智造、智己汽车、正大天晴、海信等企业让业务人员借助飞书多维表格和豆包工作，自主改造单据管理、智驾研发、供应链排产及图纸流转流程，消除重复录入并提升协同效率。同时，企业调整IT考核、设定AI验收规矩并探索经验共享激励，飞书与豆包工作则通过深入一线和举办赛事，推动内部人才发掘与跨行业经验复用。随着AI深入核心业务，唯有向一线放权，办公AI才能持续焕发生机。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:12:59+08:00"
         },
         {
           "title": "少卖 482 万辆车之后，车企不抢千万级冠名了",
@@ -195,9 +195,9 @@
           "contentLength": 2522,
           "hasFullContent": true,
           "hash": "3238cb5300b35d2a5d6a6ef03eb0d34703d9a55a12c3c6cd2604f2af28d9322d",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "今年前11个月国内乘用车少卖482万辆，车企大幅削减千万级赛事冠名与车展地标广告预算，长安、北京奔驰等接连退出或降级核心赞助。2017年以来，车企主赞助项目从峰值20个回落至14个，参与车企减至10家且已无首席赞助商。外资与合资品牌随市场萎缩成撤出主力，本土车企接手部分项目，同时车企年内密集新签41位明星与运动员代言。降本增效下，车企缩减高成本门店，将预算从品牌曝光转向短视频投放、终端促销与渠道返佣，营销全面以促成卖车为导向。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:13:11+08:00"
         }
       ]
     },
@@ -213,9 +213,9 @@
           "contentLength": 4436,
           "hasFullContent": true,
           "hash": "0d1c42e11e2c7b03e07fac8ce14973f896fa6dee8b1d2243ddaab500b9f3677b",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者实测了GPT-6.3 Astra，指出其在智能主动性、3D审美、原生音视频理解及额度上提升明显，在Codex开启持续模式后可连续自主运行超24小时。实测涵盖人民币、深圳后海与影视3D场景还原，口播自动剪辑导出剪映工程，深港3D导览网页与游戏复刻，以及凭文字稿全自主生成3D科普视频，期间能主动查资料并调用本地工具。虽在人物近景与写作上仍有不足，且常无视规则、抢占桌面操作，但综合能力强且额度耐用，适合作为主力处理复杂任务。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:10:21+08:00"
         }
       ]
     },
@@ -231,9 +231,9 @@
           "contentLength": 12231,
           "hasFullContent": true,
           "hash": "19f555f384568777d9046d9f7baa71091b3ec51cf52e0463aa22d86a45d1469c",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "字节跳动Seedance 2.6于12月18日在LibTV首发并推出低价优惠。针对GPT-6.3 Astra带火代码成片引发的替代担忧，作者认为代码成片擅长建筑复原、科普与三维广告等精确可控场景，而Seedance 2.6靠演技与导演思维破局，平衡了听话与留白发挥，能演绎人类的复杂情绪与口是心非。文章以拖鞋拍跑车广告、虐恋短剧、戏中戏、荒诞抢买单等八个实测案例及提示词验证了效果，认为两者如摄影与绘画般互补而非取代，创作者可结合使用。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:10:58+08:00"
         }
       ]
     },
@@ -249,9 +249,9 @@
           "contentLength": 4520,
           "hasFullContent": true,
           "hash": "080958ea12e5b3ca7ba2556d3bf7513e17d83da3bd2119767cf2d3894d8e311d",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI 发布的 Skydive 可实时看屏并语音操控键鼠，官宣 5 个多小时后即出现开源版 Freefall。其 10 个玩法涵盖打游戏、联动 Claude Code 复刻备忘录、控 11 部手机、操纵机械臂、连头显下棋、无声操控、辅助折纸及助残障人士剪视频。技术上，它在同款模型下将反复截图改为持续传输视频流与音频 Token，并优化推理与连接软件，使点击反应最高提速 26 倍，任务耗时从约 11 分钟降至约 2 分钟。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:13:32+08:00"
         }
       ]
     },
@@ -267,9 +267,9 @@
           "contentLength": 8434,
           "hasFullContent": true,
           "hash": "21b2935960098e16e47a98376161c3dd1274b5bb92ae26357a1b13a3617a14c7",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "快看创始人陈安妮对话量子位，阐述AI互动叙事产品Livo与仿生Agent战略。她认为Agent是新一代应用范式，不做仿生Agent的娱乐公司终将破产，应在Agent里做游戏，打造第十艺术。为此，快看围绕人格、主动意图、预测决策与自进化研发仿生大脑，推出记忆框架MindMem与伞状叙事，拒绝预置资产以待实时多模态，并推行群体智能组织。她直言留在旧范式风险更大，计划2027年按月迭代，目标是成为Agent时代的迪士尼。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:12:13+08:00"
         },
         {
           "title": "0℃超导来了！中国团队领衔，Nature论文三连发打破7年纪录",
@@ -279,9 +279,9 @@
           "contentLength": 2921,
           "hasFullContent": true,
           "hash": "7fcb56ac4c332bffa99f7741cc4359f77081c8392b77f6d9b0ea6409a40b4b3f",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Nature发表三篇独立论文，由吉林大学两支团队（其一联合宁波大学）及德国马克斯·普朗克研究所等机构完成。三方均在镧氢体系中引入钪，合成镧钪氢三元富氢化合物以调控晶体结构与电-声耦合，将高压超导转变起始温度推至270K（0℃）以上，打破LaH₁₀保持7年的约250K纪录，并经零电阻、磁场、同位素实验及样品复测实现三重独立验证。该突破拓宽了多元富氢超导材料路径并提升了实验可信度，但目前仍需约200GPa极端高压，尚无法大规模应用。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:12:35+08:00"
         },
         {
           "title": "量子位编辑作者招聘",
@@ -291,9 +291,9 @@
           "contentLength": 1697,
           "hasFullContent": true,
           "hash": "e327da9fb0135ec0c38c9c1d19d8fbade92c0c25a93dad7df654f9947e0f9941",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位发布全职编辑作者招聘启事，工作地点在北京中关村，面向编辑、主笔、主编层级的社招及可转正实习的应届校招。招聘分三大方向：AI产业方向聚焦芯片、AI Infra与云计算等基建层解读及采访；AI财经商业方向关注创投融资、财报解析与资本动向；AI产品方向跟踪软件应用及硬件终端落地与评测。岗位提供薪资绩效、主编指导与行业资源，应聘者可将简历和代表作品发至zhaopin@qbitai.com。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-19T07:12:46+08:00"
         }
       ]
     }
