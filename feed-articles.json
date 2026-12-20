@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-20T07:09:25+08:00",
+  "generatedAt": "2026-12-20T17:21:22+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 6,
@@ -21,9 +21,9 @@
           "contentLength": 3855,
           "hasFullContent": true,
           "hash": "1de3ae9fd61710ae3148c5a782ef637e5d89adef7978a4a46fb2b60e418f1328",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI发布原生全双工视频语音模型GPT-Live-1.2，支持摄像头实时画面与屏幕共享，让ChatGPT能边听边看并主动反馈。新模型在视频问答、说话人识别、抗背景人声干扰及安全评测中均表现提升，新增接话积极度参数与15种语音，已面向产品与API开放，落地客服和视障辅助等场景。顺应实时多模态交互趋势，OpenAI正推动AI走进物理世界，该模型的感知与对话能力契合传闻中无屏幕AI硬件所需，展现了脱离屏幕的新交互可能。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-20T17:20:10+08:00"
         },
         {
           "title": "微信回应安卓漏洞：已全量修复/调查称19%中国消费者会考虑买二手手机/多地考研入场须摘眼镜检查",
@@ -33,9 +33,9 @@
           "contentLength": 11482,
           "hasFullContent": true,
           "hash": "ff9ca74bb944fd1c4815d49033dbdd2a878a7e078d5cdc96329ea66403c37bda",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "本期早报汇总多项科技与产业动态。安全与民生方面，微信称安卓漏洞已全量修复，用户无需操作；多地研考入场须摘眼镜检查，湖北禁带智能戒指；调查称手机涨价时19%中国受访者考虑二手，六成仍会全款。AI与硬件方面，Google发布更快更便宜的Gemini Helium，AI改变数学研究获《科学》年度头号突破，美光明年高带宽内存售罄并追加360亿美元回购。此外还涵盖中兴终端独立运营、人形机器人标准规划、游戏产业报告、车企动态及周末文娱推荐。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-20T17:20:17+08:00"
         }
       ]
     },
@@ -51,9 +51,9 @@
           "contentLength": 6075,
           "hasFullContent": true,
           "hash": "5bfc08c424ff7fffbfee753f13d5198ea115ed431412cc8782be77515a9850f1",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Datawhale对谈微软VS Code核心团队，回顾其从网页编辑器起步、依托开源与用户反馈迭代的历程，并探讨AI时代的开发变革。面对AI转向Agent自主执行，团队推出Agents窗口与跨工具协议，支持多任务并行协作。如今工程师极少手写代码，转而聚焦需求定义、架构把控与用户体验；为防新人资历断层，团队提出“结对工程”，建议用原型视频参与开源讨论。团队认为，普通人不必焦虑错过新进展，只要持续用AI实践并满足好奇心，就不会掉队。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-20T17:16:03+08:00"
         }
       ]
     },
@@ -69,9 +69,9 @@
           "contentLength": 6859,
           "hasFullContent": true,
           "hash": "40d9b6a039a3d95a782602ec5d361496adea6b8394231f36a21961efae0f43fc",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "2022年底成立的咖爷科技，借汽车与消费电子外溢的供应链和工程师红利，叠加万店级茶饮咖啡连锁的设备需求，切入瑞士品牌主导的商用全自动咖啡机市场。吴鹏团队重组现有工业能力，通过陶瓷刀盘、称重控制、模块化快换及远程更新，以欧洲头部130%性能、70%价格的策略进入肯悦咖啡、古茗、幸运咖等供应体系。这体现了中国品牌从低价国产替代转向靠产品与服务正面竞争的进口替代，但咖爷仍需经历长期门店运行与海外服务网络的检验。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-20T17:16:53+08:00"
         }
       ]
     },
@@ -87,9 +87,9 @@
           "contentLength": 4915,
           "hasFullContent": true,
           "hash": "c180ac67a3c131dc0cfc2fec39916f3131e72af290b3117952206efa7b70e2e8",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "全球巨头竞相布局太空算力，但国内实测单星算力闲置率普遍超六成，星地上行带宽窄、过顶窗口短是重要卡点。中国电信人工智能研究院研发智传网生成式智能传输技术，以计算换带宽，用Token流替代传统比特流，并将解码模型部署至算力卫星完成星地联调：上行传轻量Token流，卫星在轨解码重建高清视频，再经宽裕下行带宽分发给普通终端。该方案较星链提效约20倍，盘活闲置太空算力并打开“天算地用”场景，但规模商用仍面临辐射、散热、发射成本及延迟等挑战。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-20T17:19:19+08:00"
         }
       ]
     },
@@ -105,9 +105,9 @@
           "contentLength": 3302,
           "hasFullContent": true,
           "hash": "c13dbbb89128a7cb3acd251c2bb849f0c16ea35290f5a9670d9128f014c74984",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "文章盘点了8个跨平台与底层开源项目，通过系统转译、虚拟化、WebAssembly与原生移植打破生态壁垒，包括安卓跑iOS的iDroid、Windows跑虚拟iPhone的vphone-windows与Mac应用的WSM、浏览器跑安卓的wasmdroid、Windows用隔空投送的NekoDrop、多端跑游戏AliceHub，以及旧机系统Cheip OS和端侧AI微内核EwokOS。原文指出，多个项目仍处早期开发，存在兼容或功能限制。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-20T17:19:06+08:00"
         }
       ]
     },
@@ -123,9 +123,9 @@
           "contentLength": 6402,
           "hasFullContent": true,
           "hash": "4f7a02bf9fbb920a0e115e4f11a7d80842168df2298635c9bcd8e943f1c0cf88",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "GPT-6.3 Astra发布后，大模型虽深入音视频创作，但复杂成片仍需专业工具支撑。剪映双向打通生态，向外通过MCP为豆包、Codex等Agent开放剪辑能力，向内接入多款主流大模型与视频模型。实测表明，MCP耗时最短，Computer Use灵活但成本高，剪映助手性价比最高。平台还借定制Skill、共创插件及创剪一体工作流保障交付。可见大模型时代创作路径更加多元，剪映将选择权交还创作者，实现通用智能与专业工具结合。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-20T17:17:34+08:00"
         },
         {
           "title": "Grok“土豆姐”神级提示词，狂省40% Token",
@@ -135,9 +135,9 @@
           "contentLength": 3105,
           "hasFullContent": true,
           "hash": "9de86c1891154d4ce4ebad9a4144e9bc141ff5a342cfe7a4061c82906c7b0311",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Cursor与Grok Bot工程师Lauren Tan分享了精简代码库文档的Agent调优方案并开源为pstack。她认为文档与代码注释多为负资产，既耗Token又纵容Agent逃避重构、扩散脏代码，应改用类型系统、Linter与CI强约束。方案分四步：清点分类文档、规则代码化接入CI、双盲消融评估、清理无效文档并将漏洞转为代码护栏。实测可省约40%Token并提速1.63倍，她借此实现单月数千PR合并且回滚率仅约0.5%。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-20T17:18:17+08:00"
         },
         {
           "title": "量子位编辑作者招聘",
@@ -147,9 +147,9 @@
           "contentLength": 1697,
           "hasFullContent": true,
           "hash": "1d4a75a57dea0e38148d9be4b8c14df0f17e8ba0a061b5645dd5ada7fec15bd3",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位发布北京中关村全职编辑作者招聘，面向社招各层级及应届校招（可实习转正）。岗位分三大方向：AI产业方向跟进芯片、AI Infra与云计算进展解读及采访；AI财经方向聚焦创投、财报解析与资本动向；AI产品方向覆盖AI软件及硬件终端评测与新品跟踪。平台提供行业TOP薪资、绩效补助及主编一对一指导，截至2025年全网用户超700万。应聘可将简历与代表作品发至zhaopin@qbitai.com。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-20T17:18:17+08:00"
         }
       ]
     }
