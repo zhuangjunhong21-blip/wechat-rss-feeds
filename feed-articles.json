@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-21T07:09:14+08:00",
+  "generatedAt": "2026-12-21T07:15:40+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 7,
@@ -21,9 +21,9 @@
           "contentLength": 2859,
           "hasFullContent": true,
           "hash": "7fb12240e9f4caacfe25ea2aff62890ba103dddb105108d3c60871f3a2a8b787",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Claude近期再现大规模封号，且Anthropic宣布下一代Opus模型将拦截外部LLM预训练研究，仅内部模型不受限。此举引发海外DeClaude抵制潮，大批用户退订，开发者推出排除该公司的协议，批评其依托开源与公共知识壮大、曾暗中限能，如今却借安全与竞争搞双重标准；国内开发者因长期被封号则较淡定。作者认为，光靠退订难以奏效，唯有GPT、Gemini等竞品逼近，以及DeepSeek等开源权重模型紧跟前沿，才能真正制约它。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-21T07:10:27+08:00"
         }
       ]
     },
@@ -39,9 +39,9 @@
           "contentLength": 5224,
           "hasFullContent": true,
           "hash": "e48a1fd090daa9f98fc38b78d7e529a4390c0dec35a70d5133e35a26fac6fe93",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "APPSO解读了投资人Elad Gil热文《AI 10X in 2027》。AI指数级进化与部署滞后造成“时间错位”，99%的人仍活在一两年前。弱递归自我改进驱动下，资本借Token直接变为智能体劳动力，企业需围绕智能体集群重构组织，市场须警惕线性公司获指数估值的泡沫；突破正向物理、芯片、网安与生物医药蔓延，选品权移向“AI品味”，行业加速融合。结语提醒，原文未提普通人兜底问题，未来拉开差距的关键在于站在哪个版本的AI时代。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-21T07:11:20+08:00"
         },
         {
           "title": "突发｜OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
@@ -51,9 +51,9 @@
           "contentLength": 3498,
           "hasFullContent": true,
           "hash": "3964951e492e3feccd51e6142022da576c79a159b1481f60e6ab75debb7d172f",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI 宣布证明有理数域上所有椭圆曲线的 BSD 秩猜想并发布 896 页论文，尚待同行评议。三个多月来，AI 成果已触及七道千禧年难题中的五道。该证明补上了同余数判定标准的关键一环，给出计算椭圆曲线秩的终止算法，并将交叉理论扩展到新算术问题，与同期三篇论文相互呼应。结合并行智能体探索与计算复杂性进展，人们开始期待 P 与 NP 问题。AI 正改变数学研究方式与规模，创造新知识或成新尺度，数学界的人才培养与评价体系也将重构。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-21T07:12:45+08:00"
         },
         {
           "title": "AI 让世界「眩晕瘫坐」，他们却不得不回到功能机时代",
@@ -63,9 +63,9 @@
           "contentLength": 3601,
           "hasFullContent": true,
           "hash": "2bb1fbee7a2b487a70aef0ddcc8467c6b21a8d36d179353ee133bd5bbcd6225a",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "AI数据中心抢占产能导致全球存储芯片大幅涨价，入门级智能手机成本飙升，非洲等新兴市场低价智能机出货量锐减，功能机逆势增长。为维持生产，部分厂商开始采用经拆解、检测和重新植球的翻新存储芯片，预计2027年搭载翻新芯片的新机出货量将超5000万部，连Meta也在复用退役服务器内存。面对闪存损耗与工艺风险，行业可借鉴汽车再制造模式，建立芯片健康度指标与认证质保体系。存储芯片涨价已成为AI时代的隐形税，正抬高普通人接入数字世界的门槛。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-21T07:12:45+08:00"
         }
       ]
     },
@@ -81,9 +81,9 @@
           "contentLength": 632,
           "hasFullContent": true,
           "hash": "8cc53a3c9dfb017d4d2f81fd8ce785f1b5bda3d6f8d427c575f96878321ca4dc",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Datawhale启动2027 AI冬令营第一期报名，时间为2026年12月20日至26日。该活动为全程免费的线上AI实训，面向本科生、研究生等在校学生及在职学习者，无论新手或有基础均可参加，并提供实习证明和奖学金。活动汇聚AMD、NVIDIA、商汤科技、魔搭社区、蚂蚁数科等企业及多所高校与科创机构，旨在通过项目实践提升专业能力和就业竞争力，特别推荐人工智能、计算机、大数据、数学等相关专业学习者扫码报名。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-21T07:10:26+08:00"
         }
       ]
     },
@@ -99,9 +99,9 @@
           "contentLength": 1991,
           "hasFullContent": true,
           "hash": "ad246e4a58819f1e98cd75fc111e8fe2f09a90339d2b12fe35b74f7923edddb0",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "刘小排将 Orca 默认 Bot 全换为 Google 新发的 Gemini Helium，效率提升 3 到 5 倍，认为它被严重低估。AA 实测其每秒输出 247 token、平均 26 秒给答案，综合榜 55 分追平 Claude Opus 5.5，做到提速不降智；其 API 成本不到 Opus 5.5 三分之一，200 美元包月可用 720 亿 token，是 Claude 套餐的 2.5 倍。该模型在 3D 太阳系、并发找 Bug 和法律评测中均表现突出。作者建议将高难底层问题留给重型旗舰，占八成的日常 Bot 和自动化任务立刻换用 Helium。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-21T07:11:44+08:00"
         }
       ]
     },
@@ -117,9 +117,9 @@
           "contentLength": 3590,
           "hasFullContent": true,
           "hash": "ad8a669ac9f75c3e0b650e750d27224ea3bd43145ffc4301697923f1a6ea2b00",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "电气化与智能化推动汽车底盘竞争从机械调校迈向多系统协同阶段。华为XMC数字底盘引擎与乾崑智驾融合，依托线控转向、6合1全域融合架构及MIMO算法，协同控制动力、制动、转向与悬架，实现防失控、提前减振、晕车舒缓等功能，并将专属配置转化为可跨车型复用的基础能力。当下海外及高端买家对中国品牌关注度上升，豪华车标准正融入平顺与稳定等技术体验。中国品牌要在豪华市场站稳，需经充分标定验证，让智能底盘成为日常可感知的驾乘底气。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-21T07:10:26+08:00"
         }
       ]
     },
@@ -135,9 +135,9 @@
           "contentLength": 3990,
           "hasFullContent": true,
           "hash": "9bd4aa9c059181df5681e086b20f8e3d1eac1ed82fa26962ee6e11af0730aa7e",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者以优化仓颉Skill官网为例，演示了用OJO重构网页的流程：先连GitHub获取真实项目上下文，再在Inspiration Hub筛选风格一键Remix，最后由设计专家Glim打分诊断并推动Agent循环优化。作者认为，当前AI设计的瓶颈不在执行力，而是缺少懂审美的顾问层来弥合品味鸿沟；虽然OJO仍缺乏主动巡检能力，但该工作流已大幅降低了普通人的产品设计门槛。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-21T07:10:27+08:00"
         }
       ]
     },
@@ -153,9 +153,9 @@
           "contentLength": 4457,
           "hasFullContent": true,
           "hash": "25ab179a55a6db813a508775b609ed47378fca42adaa041d6dca877baa6039cf",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "华为盘古团队开源升级版算子库，在昇腾生态上重写了Indexer、SFA和mHC三大主流大模型核心算子。面对超大模型与百万上下文瓶颈，团队将优化思路从减少计算量转向硬件代价最小，通过矩阵单元分担向量计算、相邻名单去重取数、低精度拆分与算子融合等方法，大幅压缩数据搬运开销。实测中，三算子在A3上获2至3.53倍加速，mHC在昇腾950上也达3.34倍加速。这既挖掘了存量芯片潜力、反哺新芯片设计与开源生态，也推动了国芯国模双向演进。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-21T07:11:31+08:00"
         },
         {
           "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
@@ -165,9 +165,9 @@
           "contentLength": 5232,
           "hasFullContent": true,
           "hash": "1d45e77e496496095e5902c851bf075ec585e5fa96ddc71d3b0de537a76e8a99",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "面壁智能联席首席科学家姚远在MEET2027大会上指出，端侧AI已至“撞线前夜”。类比计算小型化历程，用户对隐私、低延迟及智能归属自己的需求正推动智能走向端侧。端侧突破依靠模型、硬件与Infra协同：模型遵循密度定律压缩参数，适配Transformer的NPU提升算力，Infra借助前瞻专家调度技术突破内存限制，让35B MoE模型在手机上无损流畅运行。目前其35B端侧模型水平已超越GPT-4V，端侧智能正加速跨越更高阶任务门槛。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-21T07:11:31+08:00"
         },
         {
           "title": "给灵巧手装上“触觉”，抓球、转物稳定执行！五种几何形状成功率从1%跨到70%",
@@ -177,9 +177,9 @@
           "contentLength": 3922,
           "hasFullContent": true,
           "hash": "c7ee06d028ed0995154bf42d827b8ed9050b224e0b778d960864da74345e0eed",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Sharpa提出触觉条件行为先验模型TacBPM，解决灵巧手在原始关节空间训练难以维持接触的问题。该方法用八种尺度球体专家策略在线蒸馏，融合本体感知与触觉强度、三维位置构建潜空间先验，下游冻结先验并通过残差动作微调。实验显示，共享策略在五种形状上成功率达70%（对照PPO仅1%），可免微调迁移真机完成六向旋转，臂手协同对未见工具仿真成功率达96.73%，证实触觉先验可将可复用的接触技能与任务意图解耦。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-21T07:12:39+08:00"
         },
         {
           "title": "量子位编辑作者招聘",
@@ -189,9 +189,9 @@
           "contentLength": 1697,
           "hasFullContent": true,
           "hash": "71e77db14c72a6e795b5c11493df2d1d297b8b2ca525e29613593fc6570185f9",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位发布招聘启事，面向社招与应届校招（含可转正实习）开放编辑、主笔、主编全职岗位，工作地点在北京中关村。招聘涵盖三大方向：AI产业方向聚焦芯片、AI Infra与云计算等基建层进展；AI财经商业方向关注创投融资、财报解析及资本动向；AI产品方向侧重软硬件终端落地与深度评测，均看重领域认知、结构化表达和采访能力。团队提供行业TOP薪资、完善福利及主编一对一指导，有意者可将简历与作品发至zhaopin@qbitai.com。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-21T07:12:45+08:00"
         }
       ]
     }
