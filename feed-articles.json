@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-22T07:09:51+08:00",
+  "generatedAt": "2026-12-22T07:26:20+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 11,
@@ -21,9 +21,9 @@
           "contentLength": 3016,
           "hasFullContent": true,
           "hash": "de5e468dddf8cb98e9284aa2b58ca1cf9180316e1f46cc0eb7f6929d64305319",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Grok推出统一订阅，30美元档整合了X蓝V、Grok聊天与音视频、Grok Bot、原Cursor改名的Grok Build及三端云虚拟机。作者实测，三台虚拟机均无独立GPU，其中6核10GB的macOS实例无需开发者证书即可冷编译SwiftUI应用并在模拟器验收，便于非Mac开发者做跨端测试；Grok Bot新增绑定Apple ID走iMessage对话入口。虽共用周额度且仅含自家模型，切用友商模型需另付费，但整体仍物超所值。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:20:05+08:00"
         }
       ]
     },
@@ -39,9 +39,9 @@
           "contentLength": 4335,
           "hasFullContent": true,
           "hash": "87fbc0432c0d8828ff997e3fe12bb4893dbaf37f7352c20463897640d57b506f",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI推出面向合作企业与研究机构的Voyager计划及首款模型GPT-Ada，暂不向普通用户开放。该模型能在较少人类指导下自主协调大量智能体，结合工具实验与反馈迭代完成复杂任务，已在编写JS引擎、设计芯片、优化GPU内核降本增效、制作3D游戏、操控机器人及降低汽车风阻等领域展现能力。商业上，OpenAI正探索按成果分成或达标付费模式；因其安全评估已达高和严重阈值，公司将先在有限合作中观察风险，再逐步扩大开放。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:20:00+08:00"
         },
         {
           "title": "让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界",
@@ -51,9 +51,9 @@
           "contentLength": 6783,
           "hasFullContent": true,
           "hash": "2330c547579c579479dc35a601e5215e02a9697d712ad3e5043cb8e39e7fff1f",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "针对大语言模型能写代码建模后专业 AI 3D 模型是否仍有必要的疑问，APPSO 以复刻《红楼梦》大观园及精细物件为题，实测对比了 GPT-6.3 Astra 与 Tripo H3.5。结果表明，大语言模型擅长场景布局与规则体块，但在有机曲面、真镂空和微雕上存在精度瓶颈；检验 3D 模型应剥离贴图看灰模，避开贴图与无序堆面误区。真实创作中二者需协同配合，由高精度专业模型结合 Tripo Agents 矩阵，打通 3D 打印与 3A 游戏生产管线。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:20:59+08:00"
         },
         {
           "title": "硅谷一夜爆发「反 Claude」运动，Anthropic 大型双标惹众怒",
@@ -63,9 +63,9 @@
           "contentLength": 3146,
           "hasFullContent": true,
           "hash": "ccafbb88e282c5ec6e814249514f920b073976f83bc390f40d34b6552601f945",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Anthropic宣布自下一代Claude Opus起拦截大模型预训练外部研究请求并强制降级模型，且承认曾暗中削弱公开版相关能力，但内部研发不受限。此举以防范“算力乘数”扩散为由，因双标且误伤正常科研，在硅谷引爆“反Claude”运动，招致业界广泛批评，开发者纷纷退订并以反爬虫和“MIT + NO CLAUDE”许可证反制。退订与封锁短期难撼动其B端业务，公司意在阻断潜在对手并向监管示好，但已彻底破坏社区信任。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:22:56+08:00"
         },
         {
           "title": "Claude封杀大模型预训练研究，遭英伟达马斯克抵制/Seedance 2.6开放API/蔚来ET5T发布，租电17万起",
@@ -75,9 +75,9 @@
           "contentLength": 7042,
           "hasFullContent": true,
           "hash": "eaec890aaaa4ac70602ee0011efeb9807f93bb7965307bdab29104a118f28707",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "本期科技早报汇总AI与汽车等行业动态。AI方面，Anthropic限制用下代Claude做大模型预训练研究，遭英伟达、马斯克及开发者抵制；OpenAI宣称证出BSD猜想但融资承压；DeepMind研究员离职警示安全滞后。产品上，Seedance 2.6开放API并取消样片模式，英伟达与Meta开源新模型，美国6.1%家庭已为AI付费。此外，蔚来ET5T租电17.08万起，腾势Z月底上市，吉利与沃尔沃拟合资运营根特工厂。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:23:56+08:00"
         }
       ]
     },
@@ -93,9 +93,9 @@
           "contentLength": 658,
           "hasFullContent": true,
           "hash": "a024bde116b1a01154f76f03c0a9dff5762380bba3f2ebeaf109e8297bfc2a67",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "2027 Datawhale AI冬令营第一期上线不足一天报名超8000人，现新增与商汤小浣熊、上咨集团推出的FDE企业揭榜赛方向。此前工信部首次将FDE写入部委文件，12家单位也联合发布了全国首份FDE三级人才能力标准。此次赛事由上港集团、国金证券、高德云图等11家企业直接放出21道真实业务题，覆盖港口集卡调度、餐饮选址测算、合规问答等场景。参赛者可个人或两三人组队完成原型交付实战，角逐31.2万总奖金，每题冠军1万元。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:20:05+08:00"
         }
       ]
     },
@@ -111,9 +111,9 @@
           "contentLength": 4928,
           "hasFullContent": true,
           "hash": "431d48e299fa9d73fbdb747080c6095ea41a28450f150331bf2522412cab67d2",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "12月21日，美团发布全新小美，加入Personal Agent竞争。当前赛道主战场在于能否稳定交付高频事务。与多数AI公司从聊天切入不同，美团依托线下履约积累，选择先帮用户办事，再在交易中理解需求、催生增量消费。新版小美打通美团多项业务及日历邮箱，新增实时语音、长期记忆、500元限额AI钱包与长程任务轻应用，并向微信小微等第三方助手开放履约能力。随着平台边界模糊，互联网的流量、入口与交易关系正走向分离与重构。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:22:46+08:00"
         }
       ]
     },
@@ -129,9 +129,9 @@
           "contentLength": 12967,
           "hasFullContent": true,
           "hash": "5c73ee45ddb0a13cd03e9e7b835a356bb1e7bcf593ae551cb081f8da8531b141",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "LibTV 上线代码成片功能，由 Agent 自动完成分镜拆解、写代码、渲染与自检。作者实测了四类玩法：多素材剪辑与科技周报包装、零乱码的漫威时间线地图推演、调用 Blender 复原 3D 大明宫漫游，以及纯文字生成咖啡品牌广告。平台提供两档模型，常规 2D 与剪辑成本低，3D 渲染耗时耗积分。作者认为代码成片不会取代传统视频模型，前者擅长精准排版、数据推演、自动化包装与可控三维结构，后者强在真人表演、光影与运镜，两者互补。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:20:59+08:00"
         }
       ]
     },
@@ -147,9 +147,9 @@
           "contentLength": 6082,
           "hasFullContent": true,
           "hash": "0a8285ac7373d3eca46ba677961c872fb8009f4d5e39026f1340ea80b3fd8eb2",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "即梦首发上线Seedance 2.6及轻量版Flash。作者结合演示与实测指出，2.6支持原生4K和多模态输入，指令遵循、运镜、微表情与打斗张力表现稳定，适合终稿精修；Flash版主打快速生成且积分不到三分之一，适合前期试分镜筛废案。同时，即梦近期更新了生图、音频、PC端、短剧工作室及企业版，并接入HappyWan、可灵4.5、Pixverse等第三方模型。综上，即梦模型全、试错成本低、工作流连贯，能让创作者更专注创意。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:20:59+08:00"
         }
       ]
     },
@@ -165,9 +165,9 @@
           "contentLength": 5646,
           "hasFullContent": true,
           "hash": "9bcbd77515ba6954b4ca5bd27d20b2fbfb7c6a07123da65505554647577e7d66",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI推出Voyager计划，向AMD、Shopify等首批合作机构提前开放内部前沿模型，并亮相暂未面向公众的GPT-Ada。该模型在芯片与PCB设计、无思维链推理、AI自主优化训练及具身智能评测中大幅领先，并展示了机器人纠错弹琴、设计硬件及生成UE5游戏和3D场景等能力。作者认为，AI自我加速已成现实，但前沿智能获取高度不均匀，智能鸿沟易被误认为人的差距，期待该计划未来向小团队与创作者开放，而非将前沿能力锁死内部。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:19:33+08:00"
         },
         {
           "title": "AI正在校园里，制造一种新的不公平。",
@@ -177,9 +177,9 @@
           "contentLength": 5255,
           "hasFullContent": true,
           "hash": "50b854c2a32fd086274822d2a86bbc9ae8c52329575a9fa464f67818193c982c",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "文章通过采访多位大学生，揭示了AI算力与付费门槛正在校园中制造新的不公平。在高校作业与汇报中，部分学生依靠高价AI订阅快速产出高完成度作品，无形中拉高了评分标准；经济有限的学生则只能拼凑免费额度、借用账号来应对，甚至产生“技术性自卑”。结合“时间错位”概念，作者指出，前沿AI虽终将普及，但学生无法等待，当下的算力落差会固化为成绩、奖学金与实习机会的长期差距。作者呼吁鼓励使用AI的学校提供算力支持，企业也为员工报销Token费用。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:23:19+08:00"
         }
       ]
     },
@@ -195,9 +195,9 @@
           "contentLength": 1362,
           "hasFullContent": true,
           "hash": "fbd8f46283770b1986269e512e8172e942861834f4ca321beb07d08a2728dc94",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "DeepSeek 即将在网页和 App 端首次向普通用户收费，但未采用主流 AI 助手的包月订阅制，而是参考 API 价格按量计费。产品默认免费，用户用完额度后可自行切换付费模式。此前 DeepSeek 已收紧重度用户额度，并为每轮对话标注 Token 消耗与折合费用。面对模型调用量激增带来的算力紧张，按量计费是一种更克制的商业选择，既能实现用户分层、保障普通低频用户体验，又能为重度用户提供付费途径，以平衡推理算力供给压力。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:20:59+08:00"
         }
       ]
     },
@@ -213,9 +213,9 @@
           "contentLength": 16448,
           "hasFullContent": true,
           "hash": "4c650400cb7139ce79a06d07d8eecfacb5dd6a088a9064caee6ff31b6345fd1a",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "针对AI时代高频迭代易改崩及多AI协作难题，作者以小游戏开发为例，演示了用自然语言指挥本地Agent操作Git与GitHub的方法，无需背诵命令。教程先区分了Git本地存档与GitHub云端协作，梳理了安装工具、四步提交流程、克隆及安全回滚等基础版本管理；进阶部分讲解了用分支隔离开发、勤同步处理冲突，以及搭配worktree分配独立工作区让多AI并行干活，最后引入PR与Issue作为合并前的公共审核与记录台，保障主分支持续稳定。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:22:19+08:00"
         }
       ]
     },
@@ -231,9 +231,9 @@
           "contentLength": 3405,
           "hasFullContent": true,
           "hash": "b6df17eb3b22d74a77eb96ce5799a36fdd34c1ef5ad2f078a7c2d9aa59e0d711",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "本周七个热门开源项目涵盖系统工具、本地推理与Agent生态。一周涨星1.15万的Argus是开源Windows任务管理器，可存30天占用记录并支持Codex经只读MCP查历史卡顿。其余项目包括：Context Mode用本地索引省上下文；LangBot将AI与知识库接入群聊并共享上下文；Magnitude靠MoE预加载让32GB内存运行66GB模型；另有Gemini Skills、Claude Code协作教程及60多个开源Codex插件。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:23:07+08:00"
         }
       ]
     },
@@ -249,9 +249,9 @@
           "contentLength": 15011,
           "hasFullContent": true,
           "hash": "7fe9d8d24a89bd5c3db4e2c13dbac66f289211da8116bf5aa7fdd44310695ec7",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "针对AI圈爆火但门槛较高的Coding Video，LibTV上线网页端代码成片（Beta），让无编程基础者无需配环境即可一站式出片。该功能由大模型自主完成素材搜集、脚本规划、代码编写、调用Blender建模及音画渲染，支持对话修改。平台提供两款模型与三档思考强度，按复杂度动态计费且明细透明，常规30秒约耗100至300积分。经商业广告、3D历史复原、知识科普与智能混剪实测，创作者可按需选档控本，低门槛产出复杂视觉大片。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:21:53+08:00"
         },
         {
           "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
@@ -261,9 +261,9 @@
           "contentLength": 2831,
           "hasFullContent": true,
           "hash": "0a076a6cd97dd8531ccb27cd75b8eda923a8a4ef858bbe614b2fe3aef50ceb4d",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "12月20日，vLLM、昇腾社区与全球计算联盟在上海举办Meetup，通过实操与六场分享呈现大模型推理演进与落地。vLLM星标破9.6万，2026年贡献者超3700人，实现23款新模型Day 0支持，昇腾成为核心共建方。技术上，vLLM Ascend深化异构算力协同，vLLM-GR与vLLM-Omni拓展生成式推荐与视频推理。结合MindIE Motor，机密推理吞吐提升超20%，金融集群单字延迟降至27ms、处理流量提升约30%。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:21:47+08:00"
         },
         {
           "title": "量子位编辑作者招聘",
@@ -273,9 +273,9 @@
           "contentLength": 1697,
           "hasFullContent": true,
           "hash": "fabe56e4b257122d80c242c915f938af4b3c39d2d1b7c1ac8eb8f377253aaa8b",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位发布北京中关村全职编辑作者招聘，面向社招（编辑、主笔、主编）及应届生（含可转正实习）。岗位分三大方向：AI产业方向关注芯片、AI Infra与云计算等基建层进展及技术解读；AI财经商业方向聚焦创投、财报与资本动向；AI产品方向跟进AI应用及终端硬件落地评测。量子位提供行业高薪、绩效福利与主编指导，并称截至2025年其全网用户超700万。应聘需发简历及代表作至zhaopin@qbitai.com。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-22T07:22:56+08:00"
         }
       ]
     }
