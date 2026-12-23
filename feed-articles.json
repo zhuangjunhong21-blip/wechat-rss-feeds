@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-24T07:09:13+08:00",
+  "generatedAt": "2026-12-24T07:18:51+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 9,
@@ -21,9 +21,9 @@
           "contentLength": 4015,
           "hasFullContent": true,
           "hash": "b142f77ef112c950d2d48ff0468d97a11121fce31c8fb5a92f931fe42a0dc531",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI 与 Anthropic 惯以安全为由炒作未发布内部模型，将不交付包装成技术实力，甚至把配置失误渲染为失控。实际上，OpenAI 解散超级对齐团队并被指先定发布再补安全依据；Anthropic 隐瞒降智措施、删改单方面安全承诺，并限制公开模型的研发能力却豁免内部模型。虽有大规模多智能体协作等真实进展，但正因安全难题为真，才更需独立力量研究 AI 安全，用户应紧盯实际交付的现货产品。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-24T07:13:27+08:00"
         },
         {
           "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
@@ -33,9 +33,9 @@
           "contentLength": 3532,
           "hasFullContent": true,
           "hash": "65591b2270dfb2442466369048522c0a71bc68db73f206f6ede53c68766ec8e2",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI 推出仅限获邀机构使用的 GPT-Ada，加上 Opus 5.6 的使用限制，意味着普通人花 200 美元用上顶级 AI 的时代正在结束。顶级 AI 虽只向少数人开放，却拉高了整体工作标准，使竞争压力波及所有人。当高产出依赖邀请制模型和智能体集群时，能力归属组织而非个人，超级个体反而更依赖大厂背景。随着闭源与开源差距可能拉大，普通人离机会平等正越来越远；充分竞争虽能延缓不平等，但技术加速未必带来更好的生活。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-24T07:15:05+08:00"
         }
       ]
     },
@@ -51,9 +51,9 @@
           "contentLength": 2892,
           "hasFullContent": true,
           "hash": "e18a6e492ce142aaa9733cea82cc38a510b838043ee6b2561bb1a84c5567028e",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者基于 OpenCode 桌面端与开源模板 my-agent-team，提供免命令行三步将 DeepSeek、Qwen 和 GLM 编排为 AI 团队的教程。团队按流程分设总管家、两顾问、审阅员与资料员，顾问和审阅员隔离上下文独立读档，仅总管家改文件并核对分歧，避免多模型同窗互相顺从而漏项。安装软件、建无中文空文件夹由免费模型引导配好模板并填入 API Key 即可运行。实测简历分析中，三模型协作查出共识硬伤与 10 个月经历空档，单轮成本约 0.12 元。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-24T07:13:02+08:00"
         }
       ]
     },
@@ -69,9 +69,9 @@
           "contentLength": 494,
           "hasFullContent": true,
           "hash": "fcb9a36554da3f49e5cab59cc4404a052b29e291cd2ede0534d24297d1d66836",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "年末，Founder Park 邀请二十多位 AI 创业者与实践者结合自身经历，复盘 2026 年变化并探讨 2027 年趋势，总结出五个方向：软件开发与复刻变便宜，壁垒转向私有模型、用户关系和垂直人群理解；Personal Agent 探索更多形态，关键在个人 Context 获取、积累与商业化；AI 视频进入真实生产流程，成本、效率与商业回报将影响发展；具身智能规模化需让懂行业的人直接基于机器人开发任务；AI 硬件价值在于进入软件触及不到的生活场景。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-24T07:13:59+08:00"
         },
         {
           "title": "OpenAI 复盘 Intelligent UI：更智能的「chat」交互，应该怎么做？",
@@ -81,9 +81,9 @@
           "contentLength": 5911,
           "hasFullContent": true,
           "hash": "570d4ba49f1d2676e8e0dd685bc94baa3f041cf04faf893d9d38400a011c2b47",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI复盘随GPT-6上线的Intelligent UI，它可针对提问即时生成交互界面，是通向AGI界面的第一步。此前尝试的HTML生成慢且移动端体验差，预制卡片难以覆盖海量需求。团队最终将卡片拆为带默认样式的基础组件，让模型混写Markdown、JSX与JavaScript调用，并重构链路，借流式编译、客户端运行时、原生渲染与沙箱优化实现边生成边交互。团队由此转向打磨生成系统，未来生成式UI或将临时生成与长期沉淀并存。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-24T07:14:05+08:00"
         },
         {
           "title": "大模型什么都能做了，AI 创业者还在做什么？",
@@ -93,9 +93,9 @@
           "contentLength": 5992,
           "hasFullContent": true,
           "hash": "21cdafb818d63c0c41952307ff01b8a63a787dbc8bdf5aaafc76d49796dcf3c3",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "大模型能力跃升虽压缩应用层空间，却也让过去难以实现的产品成为可能，创业者正聚焦更具体的需求。2026年12月火山引擎冬季FORCE原动力大会上，V-START创业加速器通过展区和开放麦展示了22家AI创业企业的实践，覆盖AI记忆、具身智能与感知硬件、互动娱乐、桌面Agent、金融、营销及文旅等赛道。V-START还以资源代金券、技术与生态融资对接及“AI领航者计划”，助早期团队跨越研发到商业化门槛，推动AI走进真实生活与工作场景。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-24T07:15:04+08:00"
         }
       ]
     },
@@ -111,9 +111,9 @@
           "contentLength": 2067,
           "hasFullContent": true,
           "hash": "4b1553d2c7ac3f66b0437244ae0b56cf1223023f17aa0ed645c344a4902c86bc",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "刘小排针对圈内盲目折腾AI工具与并行Agent却不赚钱的风气，主张回归生意本质的AI实用主义，认为AI只是员工，赚钱是老板的事。他借戴雨森的“时间三分法”指出，AI只能压缩执行时间，无法替代品味、信任与痛点判断。结合硅谷极简创业趋势及Anthropic报告中AI擅长执行却难拍板的数据，作者得出结论：纯打工人缺乏完整决策权，被卡在流水线局部，注定用不好AI；唯有手握决策权并全链路跑通变现，才能真正发挥AI的杠杆。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-24T07:12:07+08:00"
         }
       ]
     },
@@ -129,9 +129,9 @@
           "contentLength": 4584,
           "hasFullContent": true,
           "hash": "56718431c7ef964781309d8f616fec5fe58253867c1f21171cbc68d2d82cac10",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者从主播xQc用AI做游戏遇瓶颈的经历切入，指出人们难以察觉“不知道自己不知道”的认知盲区，提出除用AI找答案外，更应让AI主动帮自己找问题。受万维钢启发，作者结合“最近发展区”理论设计Prompt，配合有记忆和定时任务功能的AI，每日推送难度适中、防重复、附真实参考文献且含三道检验题的拓展文章，还可延展为交互网页、科普视频或连环画。连用20天后作者总结，这是发现未知兴趣的新型个性化推荐，能激发好奇心并打破信息茧房。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-24T07:16:25+08:00"
         }
       ]
     },
@@ -147,9 +147,9 @@
           "contentLength": 5137,
           "hasFullContent": true,
           "hash": "aab72a2334906b5f4f019f872bcdd8b8ce90d36600d2b46b978047007262a44d",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "厘清智能发布物理AI仿真平台Litchi World。李一鸣与娄浩哲认为，生成式仿真存在随机性且不可回溯，不适合具身智能训练，因而押注“万物皆可编码”，用编程智能体加人类校验规模化扩展可复用求解器，预计两三千个可覆盖有效仿真。平台以LitchiCore为底座，耦合城市、跨区移动与灵巧操作三层空间，并与真机共享接口。面对GPT-Ada，李一鸣称其印证了代码化仿真价值，但缺乏多模态数据与社区生态，团队决定逐步全部开源。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-24T07:13:15+08:00"
         },
         {
           "title": "消费税后移：一辆车的利润，明年开始重新分配",
@@ -159,9 +159,9 @@
           "contentLength": 5730,
           "hasFullContent": true,
           "hash": "9044b0b88c809cd63d06e7053765f175ce8dc8dce6e8921fea6a173e754f7bac",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "自2027年1月1日起，我国小汽车消费税（涵盖燃油、增程及插混车）将由生产、进口环节后移至零售环节，税率不变。在车市下滑、经销商卖车亏损的背景下，征税后移推高计税基数，引发两次利益再分配：一是整车厂与经销商之间，车企虽可通过调价或返利博弈，但经销商承压有限，直营车企则需内部消化新增税负，渠道利润面临重塑；二是央地及产销地之间，后移为未来消费税逐步下划地方铺路，将促使地方政府从推动建厂扩产转向重视本地消费与门店稳定经营。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-24T07:14:05+08:00"
         }
       ]
     },
@@ -177,9 +177,9 @@
           "contentLength": 3350,
           "hasFullContent": true,
           "hash": "4dd975840e99da56b4e36202758c5790bfebe5be8f11d58208203013efabc5d7",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "针对国产AI视频模型众多导致选型困难的问题，B站旗下updream平台开放了智能推荐功能updream Auto。团队历时半年联合专业创作者拆解数千场景，跑出上亿条视频样本标注训练出决策模型，可结合素材与提示词综合评估效果和成本，自动推荐模型并给出理由。作者实测用其制作了跨五种画风的3分钟短片，虽对新上线的可灵4.5推荐较少，但多数镜头按推荐可一次直出，耗时1天多、花费5万至6万积分，有效降低了试错成本与选型门槛。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-24T07:16:25+08:00"
         }
       ]
     },
@@ -195,9 +195,9 @@
           "contentLength": 3052,
           "hasFullContent": true,
           "hash": "2cf264bc62c06fb19cb1a3a16e6957709ca363ab093daa2487ece2ffbaaaa7a8",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Anthropic 开源了类 Rust 语言 Rattle，针对 AI 写代码远超人类审查速度的现状，通过预设规则让 AI 同步提交数学证明，由计算机自动形式化验证。两天后，开发者用它做出 1.11 MB 的 3D 引擎 Bob，去掉传统界面，专为 Agent 跑脚本建模、渲染和纠错，体现出软件正转向为 AI 开发。结合业内判断与多 Agent 协作提速训练的实验，大规模 Agent 协作及 AI 迭代自身，将推动 2027 年进入十倍速发展并使强者愈强。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-24T07:16:45+08:00"
         }
       ]
     },
@@ -213,9 +213,9 @@
           "contentLength": 3261,
           "hasFullContent": true,
           "hash": "44245839dcc164ba949fa7cd5a6b36d69dd41edc28f0bfe9b5267324a0917181",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "开源物理仿真引擎Newton升级形变体求解器SolverStyle3D，以刚体-柔体双向耦合方案支持机器人仿真，其提供方为中国公司凌迪科技。发源于服装3D软件的凌迪科技依靠快、准、稳的自研引擎与“仿真泛化+真机检验”数据飞轮，斩获珠海灵巧操作大赛物流分拣冠军，并在ICRA 2027竞赛PhyRC首阶段位列全球第三。2026年公司推出含引擎、资产库、场景平台及多模态数据的SynReal体系，与多家机构合作，正转型为物理AI的高质量数据基座。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-24T07:14:34+08:00"
         },
         {
           "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
@@ -225,9 +225,9 @@
           "contentLength": 6019,
           "hasFullContent": true,
           "hash": "635aa08950a93a830b322d631963de6b86dfda0d9d4ae2de8aaa17236a40fe70",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "2027 WAIC香港大会聚焦AI下一程的五个命题，指出竞争正从模型本身转向综合能力。科研在生成能力充足后更考验问题选择与验证；算力体系从堆卡转向系统效率、互连、能耗与单位成本比拼；具身智能正迈向产线规模化交付与真实环境迭代；医疗、制造与创意等应用除提效外，更重专业质量、人的创造力与组织流程变革；企业出海面临安全治理、合规与本地化考验，香港凭借科研、金融、场景与国际联系优势，成为AI验证与全球连接的关键枢纽。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-24T07:15:05+08:00"
         },
         {
           "title": "黄仁勋复出后首次访谈回应一切",
@@ -237,9 +237,9 @@
           "contentLength": 11422,
           "hasFullContent": true,
           "hash": "511168137f08542ed983d941d55ea745ca23c3917115ccf9062a6c3eb706ee59",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "重掌英伟达29天后，黄仁勋做客《No Priors》播客回应多项焦点。他承认个人错误并承诺重塑信任，称公司正转型为关键基础设施企业，将设首席合规官并强化安全。业务上，部分芯片将只租不卖，以把控生命周期并打造经常性收入。他主张99%的企业网络安全交给免费开源AI，透露Mistral 5基于Nemotron 4打造，并看好超级专用智能。接班方面，他称提前指定会打击其余高管，已组建临时运营团队应急，并强调60人直报实为分布式自主架构。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-24T07:15:25+08:00"
         },
         {
           "title": "量子位编辑作者招聘",
@@ -249,9 +249,9 @@
           "contentLength": 1697,
           "hasFullContent": true,
           "hash": "cd791e708d0791e0bf1c77d1897acdda85a63391e4044c2c4682f0d10e3eaea9",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位发布全职编辑作者招聘启事，工作地在北京中关村，面向社招（编辑、主笔、主编层级）及应届校招，接受可转正实习。招聘分三大方向：AI产业方向跟进芯片、AI Infra与云计算等基建层动态并解读前沿技术；AI财经商业方向聚焦创投融资、财报及资本动向；AI产品方向关注软硬件终端落地与产品评测。团队提供行业TOP薪资与绩效福利，应届新人配主编一对一指导。有意者可将简历及代表作发至zhaopin@qbitai.com。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-24T07:16:02+08:00"
         }
       ]
     }
