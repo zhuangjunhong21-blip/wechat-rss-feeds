@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-23T12:38:57+08:00",
+  "generatedAt": "2026-12-23T12:50:00+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 8,
@@ -21,9 +21,9 @@
           "contentLength": 1142,
           "hasFullContent": true,
           "hash": "97e513c7109e0ca11075e0389e095ade03b4fef373da1f5baf991771427c1a86",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Claude Opus 5.6虽在日常编程上强且省钱，但严苛的安全护栏使其难以胜任科研。护栏会扫描上下文与本地文件，重点拦截生物医学、LLM预训练、模型蒸馏、网络安全及密码学等任务。作者实测医学任务十次八次被拦甚至回退旧模型；系统卡也显示15.2%测试请求被转旧模型，且预训练限制一刀切，连小模型训练和timm作者也被拒。因Anthropic拒绝撤回限制，作者认为它对科研基本不可用，决定继续用GPT-6.3 Astra和Gemini 4 Neon。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-23T12:39:27+08:00"
         }
       ]
     },
@@ -63,9 +63,9 @@
           "contentLength": 1121,
           "hasFullContent": true,
           "hash": "be4491fdf2ca87b58f938713810d436d879e79ed67bae67667896c458c4d61f7",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "李飞飞团队的 World Labs 公布实验性 3D 世界生成模型 Martel，凭一张图可在约一分钟内生成边长 10 米、可自由探索的 3D 场景，并能扩展为城市。与前代 Atlas 整合多视角图像不同，Martel 用 140 亿参数扩散 Transformer 在体素网格中直接生成几何与外观，支持调光、重绘布局及移动物体后重建地形。模型尚处研究阶段，暂无开放时间表。无论是直接生成三维结构，还是通用大模型编程构建 3D 内容，都在降低创造虚拟世界的门槛。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-23T12:39:27+08:00"
         },
         {
           "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
@@ -75,9 +75,9 @@
           "contentLength": 4030,
           "hasFullContent": true,
           "hash": "8174646f470fcc4ed82003ce75b15fb76e6495b0ba2fe1756bc3f43f4588ef20",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "自变量机器人发布面向酒店、康养、文旅等场景的通用服务机器人“椰仔”。产品原生搭载世界统一模型WALL-B与智能体框架XR-Harness，可理解语音意图、动态调整动作并处理异常。硬件采用轮式底盘、升降双臂与可选三指灵巧手，平衡操作性能与工程部署，兼具亲和交互与低噪安全设计，并支持配套外骨骼采集数据，实现交付后学习新技能。借助通用大模型，服务机器人不必盲目复刻人类形态，而应顺应真实生活需求设计身体，但其规模化商用仍待时间检验。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-23T12:42:00+08:00"
         },
         {
           "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
@@ -87,9 +87,9 @@
           "contentLength": 4248,
           "hasFullContent": true,
           "hash": "5e8f29413224e41c6e16f5f8d844f4d4fdf633173ac23931853eabbe78bed885",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Anthropic 发布 Claude Opus 5.6 与免费默认模型 Sonnet 5.6，API 定价不变。Opus 5.6 视觉和空间理解突出，能通过写代码及操作 Blender 等软件制作 3D 动画与游戏，并推出生成打印模型的 3D Builds。它在智能与编程榜单登顶且成本更低，Sonnet 5.6 升级了办公审核能力，但新模型在知识工作评测中退步，实测易偏离目标。随着 AI 成为操作媒介，高门槛专业软件正迎来新机遇。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-23T12:43:45+08:00"
         }
       ]
     },
@@ -123,9 +123,9 @@
           "contentLength": 433,
           "hasFullContent": true,
           "hash": "ca327187b0d881136a5d8b2986285487c2a57b848998968e47d5a3fad95144b0",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "2026年末至2027年初AI线下局密集，Founder Park推荐了6场活动，适合想看产品Demo、聊AI硬件与出海增长、找合伙人或认识同行的人。包括12月下旬上海百度超级智能体大会、北京第八届AI Demo Day、上海NbN全球化创业者年终局，以及1月拉斯维加斯AI硬件Meetup、深圳ATOX亚太青年论坛暨年度嘉年华和新加坡AGI Playground。读者可左滑到底扫码获取完整公告板、报名入口或投递活动。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-23T12:39:27+08:00"
         },
         {
           "title": "昆仑万维 Mureka 重回 AA 榜全球第一，音乐模型为什么也需要思维链？",
@@ -135,9 +135,9 @@
           "contentLength": 7741,
           "hasFullContent": true,
           "hash": "b8d5aa9a84a9ca7ab1f8ba9d7ebd4128dcb3551bca6daff96c6a28250591db5c",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "昆仑万维发布音乐模型Mureka V9.6，在AA双盲评测中重夺人声榜第一、器乐榜第二，说唱与古典交响提升显著。此次升级聚焦两方面：一是升级音乐思维链MusiCoT，先用音频摘要规划段落、和声与情绪再发声，这种“先想后写”已成为头部模型共同趋势；二是通过时域采样与拟真对齐实现“反塌缩”，减少同质化并提升唱法与编曲真实感。商业化上，AI音乐除个人订阅外，正凭借分轨编辑及接入短剧工作流切入专业配乐，AI催生的新增内容将进一步打开市场空间。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-23T12:42:00+08:00"
         }
       ]
     },
@@ -153,9 +153,9 @@
           "contentLength": 329,
           "hasFullContent": true,
           "hash": "a890e26e111aa28e1d0fcad1fe92c307b6e7a29e0be645b249471cec2d824953",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "围绕GPT-Ada走“技术奢侈品”路线，作者引用Qwen-吴晨飞观点指出，大模型正从卖token转向卖资格、按量计费转向成果分成、AI平权转向分层开放。作者认为大模型正走向“阶级化”：过去AI默认普惠，付费即可用上同代模型，差距仅在使用水平；如今最强模型只锁给少数巨头和机构，大众难以触及，焦虑从会不会用AI变成有无资格用上最强AI。一旦模型分出三六九等，前沿能力难以向下流动，未来公司间与人与人之间的差距恐将直接演变为模型代差。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-23T12:39:27+08:00"
         }
       ]
     },
@@ -171,9 +171,9 @@
           "contentLength": 616,
           "hasFullContent": true,
           "hash": "8e42ccd20a6ff047be7f883bbc82586edf21040295fb76b32e4f2fcfc85dc309",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "向阳乔木演示了自研开源免费阅读软件Sip（细品），旨在聚合AI信息、播客、公众号与电子书。核心功能包括：将Newsletter和公众号聚成早报，支持收听及一键转讲解视频；将文章生成视频或PPT卡片，支持划线转海报与关联旧内容；用本机模型为播客视频快速出双语字幕，支持查词并导出Anki；扫码导入多平台关注，兼容微信读书与电子书；内置MCP，可接AI Agent拉字幕做总结。软件支持关闭闲置栏目，适配Mac、Windows和Linux。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-23T12:44:12+08:00"
         }
       ]
     },
@@ -189,9 +189,9 @@
           "contentLength": 3141,
           "hasFullContent": true,
           "hash": "a04bee94cfe7b588e7e08f0a1660752d8da98adf65e9bec68c41f2db96c47ff6",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "GitHub开源项目Awesome GPT-6.3 Astra收录了473个可直接体验的作品和233个视频演示，涵盖游戏、3D场景、网页工具与动画短片。代表案例包括穿越梵高17幅画送信、三文鱼刺身洄游、折叠地图送快递、化身老鹰飞越五百年前墨西哥城，以及支持视角拖动和四个版本切换的《桃花源记》。在制作成本与方法上，三文鱼游戏开发阶段API调用费用约193美元；老鹰游戏用双会话分别打磨画面与飞行手感细节；《桃花源记》则经反复修改修正穿帮并细化动作。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-23T12:43:33+08:00"
         }
       ]
     },
@@ -207,9 +207,9 @@
           "contentLength": 3719,
           "hasFullContent": true,
           "hash": "44b107795ddd54e1beb67888e7c293ed873e8da96ae98a7c17e9f85420dd20c7",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "针对机器人灵巧操作示范数据空间精度与时间分辨率不足的瓶颈，东阳光北京未来实验室推出8相机裸手采集平台XS01、三维重建算法SilHand及约1100万帧400Hz数据集DexHOI。系统无需穿戴设备，推动数据生产标准化，仅用合成数据训练即可实现真实场景毫米级重建。仿真实验中，400Hz转笔数据训练的策略在两种灵巧手上跟踪成功率达92.36%和90.52%，物体状态奖励高于低频数据，验证了高频高精度数据向灵巧操作转化的可行性。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-23T12:42:00+08:00"
         },
         {
           "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
@@ -219,9 +219,9 @@
           "contentLength": 5896,
           "hasFullContent": true,
           "hash": "490ef586a43dbb54225d5ebf341711deaaf79b608813fd24cac797d55ff9841c",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "360披露「蚁蛀」研究，其AI安全系统图龙锋能将低危漏洞与软件正常功能、配置组合，串出远程代码执行等高危攻击链，潜在影响公网数百万台主机。依托安全大模型、智能体蜂群与沙箱验证，图龙锋在Apache翻出1996年旧兼容逻辑，借自进化能力查明OpenLiteSpeed四年鉴权隐患，并回溯1.8万份旧漏洞跨领域验证出多条组合路径。AI打破了组合利用的成本门槛，安全防御需从单点评分转向组合定价，提前阻断连锁风险。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-23T12:43:13+08:00"
         },
         {
           "title": "量子位编辑作者招聘",
@@ -231,9 +231,9 @@
           "contentLength": 1697,
           "hasFullContent": true,
           "hash": "c625795fe2afe9b49e73f1aa530a4134643418ec3bc9a2c528c0e7321d962d01",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位发布北京中关村全职编辑作者招聘，面向社招（涵盖编辑、主笔、主编）及校招（应届生与可转正实习），开放三大方向：AI产业方向聚焦芯片、AI Infra与云计算等基建进展及技术解读；AI财经商业方向追踪创投、财报解析与公司战略；AI产品方向侧重AI软硬件终端落地与新品评测。岗位提供行业TOP薪资、五险一金、绩效福利及主编一对一指导。应聘者可将简历和代表作发至zhaopin@qbitai.com。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-23T12:43:06+08:00"
         }
       ]
     }
