@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-23T07:09:27+08:00",
+  "generatedAt": "2026-12-23T12:38:57+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 8,
@@ -39,9 +39,9 @@
           "contentLength": 4847,
           "hasFullContent": true,
           "hash": "0aa79c97a696261b2eedfe10357b92783addc107491bd166a80076e2965b0fd8",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "APPSO实测了Claude Opus 5.6通过代码生成动画、3D场景与互动项目的能力，涵盖“AI味”短片、应县木塔、微缩重庆、六城长卷、西湖地图及无图纸搜资料建模大楼与产品，并结合外部的机械语言模型和自主设计关卡游戏等案例，同时指出其人脸与审美短板、竞品对比分歧及官方禁令误伤问题。文章认为，代码门槛塌陷正带来软件奇点，稀缺能力转向提出好问题和判断好坏，用户不应躺平，而应亲自实测摸清模型边界。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-23T12:33:28+08:00"
         },
         {
           "title": "AI圈神仙打架！李飞飞甩出3D王炸：像盖房子一样直接造世界",
@@ -51,9 +51,9 @@
           "contentLength": 3536,
           "hasFullContent": true,
           "hash": "9e9586d505119bbee364578dbe5753cd22cbbf4dfc2bbbc98dc71d0ddb94327d",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "李飞飞团队World Labs发布世界模型Martel，探索原生3D生成新路线。它基于140亿参数扩散Transformer，用体素网格先建整体布局再分块细化几何与材质，输出支持3D高斯泼溅和带PBR材质的三角网格，可接入Blender。用户能通过俯视地图局部改建场景、调节光照、编辑物体并向外扩建城市，也适用于室内。相较GPT-Ada靠代码调工具的Agent路线，两者并不冲突，未来可协同推动AI接管从空间构建到内容制作的全过程。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-23T12:33:28+08:00"
         },
         {
           "title": "李飞飞团队发布新模型，AI造世界有了新玩法",
@@ -105,9 +105,9 @@
           "contentLength": 2978,
           "hasFullContent": true,
           "hash": "d67ef0d7b942932301c1249d3fb06ceddc8f69311aa8688d2404618e3da972ca",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Anthropic发布Claude Opus 5.6后，官方推出使用指南。通过3D制作、港口调度、图纸报价和拼图等对比，展示5.6较5.5在复杂任务与准确率上的明显提升，并明确各场景模型选型与默认中等推理强度等建议。实操总结了定验收标准、草图对照、圈定改动范围、细化检查步骤、独立智能体复查、控制测试轮次六项技巧，以及API输出额度与缓存配置。最后建议把旧模型没做成的常做任务交给5.6重试并附上核对方式，以节省后续时间。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-23T12:33:28+08:00"
         }
       ]
     },
