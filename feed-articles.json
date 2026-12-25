@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-25T09:42:47+08:00",
+  "generatedAt": "2026-12-25T09:49:19+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 8,
@@ -51,9 +51,9 @@
           "contentLength": 3188,
           "hasFullContent": true,
           "hash": "cefd84c63be22090201b76434b90053607f674326fc5b7e05c131360b0c0c4c4",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Meta 近期推出 Muse Network，让双方 AI 助手互加好友并协商约饭等日程；微信此前也内测过小微代聊，均将助理对话与真人聊天隔离。软件代理协商日程与交友已研究三十余年，大模型时代约会软件也曾尝试 AI 代聊，但存在交接尴尬。研究表明，察觉对方使用智能回复会拉低评价；即便设好隐私权限，追求高效的 AI 也会错失闲聊中的情感联结。科技公司高估了社交效率需求，低估了社交劳动本身的情感价值。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-25T09:43:25+08:00"
         },
         {
           "title": "上海将发放「词元补贴」/微博CEO炮轰Claude中文「降智」/中国微短剧用户规模达7.7亿",
@@ -63,9 +63,9 @@
           "contentLength": 9613,
           "hasFullContent": true,
           "hash": "8ae872be5fa21791df88b316ecbe5b1fd9b6419ba1d490d4db800d1cd7c5e5ca",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "本期早报汇总了AI、硬件与互联网领域多项动态。上海将为AI初创微企发放每月最高5000元词元补贴；我国网民达11.34亿，生成式AI用户7.11亿，微短剧用户7.7亿。AI方面，微博CEO质疑Claude中文降智，智谱开放GLM-5.4权重，腾讯QClaw停运；李开复称企业AI转型须由一号位推动，戴雨森指出AI无法压缩信任与陪伴体验。此外还涵盖三星HBM份额预计反超SK海力士、AI帕金森药获FDA临床许可及Oatly出售中国业务。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-25T09:43:25+08:00"
         }
       ]
     },
@@ -117,9 +117,9 @@
           "contentLength": 6726,
           "hasFullContent": true,
           "hash": "55d7fab1d9943463d98ac5cb9834e52b753a1b237b4658a429b1f7f11a237bac",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "专家数据公司智能知识在金融实战评测中发现，大模型公开测评与实际工作落差明显，最优模型一次交付通过率仅12.4%。为此，该公司结合中国产业结构与监管规则推出评测体系CKII，并依托约10万专家网络出售单价五千至一万元的训练数据。其核心方法是在虚拟强化学习环境中，通过AI追问将专家的隐式标准转化为可量化的奖励信号。由于蒸馏难以反超，且需求正迈向机械与芯片设计，独立数据公司可化解大厂跨界找人难与需求波动，持续产出顶尖模型做不对的题。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-25T09:43:25+08:00"
         }
       ]
     },
