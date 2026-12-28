@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-29T07:09:31+08:00",
+  "generatedAt": "2026-12-29T07:34:23+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 8,
@@ -39,9 +39,9 @@
           "contentLength": 3330,
           "hasFullContent": true,
           "hash": "d0ff80e1ba7dd91407a9380936fe974e9cbe67cdc38ff319fcb1a4ca0f54374c",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "国内首曝黑客借AI入侵银企直联盗款案，波及50余家第三方支付机构，一企业一夜损失数百万。黑客攻破企业系统及薄弱的第四方接口，趁无二次审核直接划款，迫使银行与厂商调零限额甚至拔网线应急。Group-IB报告显示AI Agent正以极低成本批量攻击金融机构。对此，Google禁止Gemini削弱主流密码体系，云厂商与监管机构也加速后量子密码迁移。AI大幅降低了自动化攻击成本，打破原有安全平衡，让普通企业和个人都面临威胁。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-29T07:32:41+08:00"
         },
         {
           "title": "OpenAI 甩出 2478 页手稿，宣称又拿下一道「千禧难题」，还自创了一套新数学",
@@ -51,9 +51,9 @@
           "contentLength": 3736,
           "hasFullContent": true,
           "hash": "c48a3dad95b34585dcaf222202c503172ca239ee1f85b99ab4e11b2e0c6e3331",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI 在 GitHub 公开 8 篇共 2478 页数学手稿，宣称证明有理数域椭圆曲线强 BSD 猜想，并将公式推广至任意数域阿贝尔簇。手稿近九成篇幅用于构建新理论，其内部模型在算术张量几何基础上又提出合成算术上同调理论，展现出用自创工具解题的能力。研究通过 Lean 进行形式化验证，88 项检查已通过 70 项，但仍待学界认可。随着 AI 加速攻克重大数学难题，知识生产与人类理解速度分化，我们正步入知识不再稀缺、理解力愈发稀缺的时代。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-29T07:33:39+08:00"
         },
         {
           "title": "强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI",
@@ -63,9 +63,9 @@
           "contentLength": 3855,
           "hasFullContent": true,
           "hash": "c927ba56ba9b3b7f9b51f2b8b697ee8ecd5829d83ff33a5af4329b6daecdda06",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI 的输入框预测功能在扩大使用范围后引发热议。它依据对话上下文与任务进展预测用户意图，在 Codex 桌面端等场景中提前生成下一条可能发送的消息，按 Tab 即可采用且不耗额度。该功能将补全从文字延伸至意图，既能启发新思路，也预示 AI 未来或可提前模拟反馈并反向引导思考。但持续给出的合理建议也带来思考领域的无限下拉，易让人沦为只按确认键的肉身代理、难以停工并削弱主动提问能力，真正懂人的 AI 也应懂得何时停止建议。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-29T07:33:45+08:00"
         },
         {
           "title": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
@@ -93,9 +93,9 @@
           "contentLength": 3861,
           "hasFullContent": true,
           "hash": "6ed121a97e329df61f8f9be78850b3e47367340a0bbbd3b553025ab56c4a4930",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "围绕 OpenAI 的 Skydive 与面壁智能在 iPad 本地运行的 MiniCPM-o 5.5，梳理了实时交互的三次技术演进：2.6 代通过交错处理音视频分段实现流式感知；4.5 代借助 Omni-Flow 实现全双工交互，支持边看边听边说与主动提醒；5.5 代通过 OmniAgent-Flow 统一视听说、思考与工具调用，并配合开源桌面框架实现前后台任务并行。多场景实测验证了其动态跟踪、插话响应与实时标注能力，指出受算力与隐私需求驱动，实时交互正加速落地端侧并走向日常。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-29T07:32:23+08:00"
         }
       ]
     },
@@ -111,9 +111,9 @@
           "contentLength": 551,
           "hasFullContent": true,
           "hash": "296cc3cc5d7ee8f2195ae09a23c98ca3e8307ba741461ce8d3e489492a53883d",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "极客公园 Founder Park 两周后将在拉斯维加斯 The STRAT 举办 CES Meetup，已集结 120 位 Builder。针对白天展馆难深聊及团队起步即面向全球的现状，活动旨在讲清好产品、连接对的人。现场涵盖穿戴健康、儿童宠物无屏伙伴、家庭情绪机器人、非屏幕交互、工厂机器人交付售后团队，以及端侧 AI、北美渠道、大厂创新与早期资本伙伴。十六年来其持续连接早期创业者，此次联合亚马逊云科技，把更多好产品带向全球。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-29T07:33:16+08:00"
         }
       ]
     },
@@ -147,9 +147,9 @@
           "contentLength": 3786,
           "hasFullContent": true,
           "hash": "4d900c01a29f1ec2f2515e0aac9de5617072a6fdb54f2d8541c9c44934088605",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "沃尔玛时隔15年在北京重启扩张，计划半年内新开6家店使门店数翻一倍多，首家新一代门店顺义华联店已开业。为摆脱大卖场同质化，沃尔玛聚焦中等收入小家庭与单身客群，将门店缩小至3000多平方米，按购物场景陈列并精选约1万种商品，主打短保鲜食、小包装和配料简单。同时靠端到端供应链提效坚持天天平价、不做促销，并兼顾线上订单与社区店协同。目前其转型初见成效，明年将在全国加速开店，关键是让顾客感知商品已与大卖场时代大不相同。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-29T07:33:46+08:00"
         }
       ]
     },
