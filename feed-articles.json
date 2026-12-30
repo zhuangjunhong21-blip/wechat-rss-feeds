@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-31T07:09:23+08:00",
+  "generatedAt": "2026-12-31T07:25:38+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 10,
@@ -39,9 +39,9 @@
           "contentLength": 3503,
           "hasFullContent": true,
           "hash": "b17972fd83797a7b1cf5a17822416715dbd8abc851ecd09e5a259d208f0a3b80",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "AI 几乎将学术打假成本降至零，推动论文进入大规模核查时代。近期，有学生用 AI 质疑麻省理工学院校长参与的论文缺失数据，多家机构用 AI 筛查海量论文原始数据，查出大量伪随机数异常及数据不一致，连诺奖得主也因此致歉自查，开源核查工具随之涌现。AI 让普通人能依托公开数据提出质疑，抬高了造假成本。科研可重复性危机源于偏爱阳性结果的评价体系，AI 虽助力复核，但需警惕误读，避免公开数据的透明机构吃亏，应鼓励主动纠错而非将 AI 捧成新权威。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:24:03+08:00"
         },
         {
           "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
@@ -81,9 +81,9 @@
           "contentLength": 5880,
           "hasFullContent": true,
           "hash": "dbea2ffee036ec5135a9759cf29fc6889ab94c2136d234e611b9cea6c8b8c1c0",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "北大 DCAI 团队发表综述《Coding2Anything》，总结了让 Coding Agent 将需求转为代码、调用工具执行并依反馈迭代的范式。综述阐明代码作为交付物、中间表示与流程组织者的角色，从规划、表示、验证与记忆拆解工作机制，并梳理软件、音视频、CAD、网页、文档、具身仿真与科研七大领域的验收挑战。研究指出，评测需兼顾交付率、质量与编辑一致性并防范自检盲区；持续迭代中，复用已验证模块做局部修改可兼顾约束保留与实时响应。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:20:20+08:00"
         },
         {
           "title": "Datawhale 邀你晒出年度 AI 成果！",
@@ -93,9 +93,9 @@
           "contentLength": 352,
           "hasFullContent": true,
           "hash": "ec83c60f512e51c11e4470a74371f14ef1d58f2105b308b7863fd4d7760960e0",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Datawhale 发布活动邀请，号召个人与团队晒出过去一年在个人提效、团队协作、业务创新及组织增长等方面的 AI 实践成果，并宣布 2026 腾讯 WorkBuddy 企业版年度评选正式启动。本次评选以“超级组织，超级增长！”为主题，由 IDC 提供评审与研究支持，旨在寻找真正将 AI 融入核心业务流程并带来实际增长的企业与个人。活动期待让更多优秀的 AI 实践被看见，也让更多人从中获得启发，文末附有报名链接，欢迎大家报名参与。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:24:34+08:00"
         }
       ]
     },
@@ -111,9 +111,9 @@
           "contentLength": 8683,
           "hasFullContent": true,
           "hash": "57a7ccde498cdf7ee987808cfdec6b7a54f619ef595602713c0058973345d11e",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "六人团队打造的 Personal AI 产品 Pickle 在美国遇挫后转战韩国，趁大厂未入局做好本地化，两个多月周活达314万、三周留存59.4%，居韩国第一。其不训基座模型，靠多模型组合与云端虚拟机操作网页，覆盖API难及的长尾需求；产品坚持单对话框单Agent，借长期记忆、意图理解、陪伴及A2A社交留住大众，并借Agent放大团队人效。面对平台限制，团队转向协议合作，认为最大威胁仍是模型厂商，做AI产品必须够快。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:20:58+08:00"
         },
         {
           "title": "ChatGPT 的「预测回复」神了，怎么做到的？",
@@ -123,9 +123,9 @@
           "contentLength": 490,
           "hasFullContent": true,
           "hash": "b284fecaf1212c7a2a610682719c9f5044d8d9c74704899c3b8b443f6d2d8ccc",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI Codex 桌面端的输入框预测会在 AI 回复后生成灰色候选消息，按 Tab 即可接续，既省去组织指令的功夫，也能熟悉用户的表达习惯与雷区。该设计已从代码演进到 Agent 对话与多 Agent 任务：Cursor 聚焦代码编辑流判断建议时机；Claude Code 引入对话预测与查漏助手；Codex 在工作线程守住输入权、上下文和用量边界；多 Agent 平台则借后台开关与轻量模型调度平衡效率与打扰。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:24:52+08:00"
         }
       ]
     },
@@ -159,9 +159,9 @@
           "contentLength": 13051,
           "hasFullContent": true,
           "hash": "812d1b71918c7855216520483c2f55fd337e4cc06d4fd691ec3bece15de006dd",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "晚点对话不到40人的Video Rebirth创始人刘威，探讨其在视频模型竞赛中的路线。刘威认为语言模型边界被高估、扩散模型被低估，物理世界应走含时间维度的视频路线，先做世界模拟器再做推理器。团队暂停世界模型，聚焦递归自我改进（RSI），将强化学习与步数蒸馏合一，不用真实数据跑通后训练RSI并用于BACH模型，下一步攻克预训练RSI，商业上主打B端。他判断视频模型2027年收敛，创业公司须靠新范式加速创新留在牌桌，目标明年进全球前三。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:23:10+08:00"
         }
       ]
     },
@@ -213,9 +213,9 @@
           "contentLength": 2965,
           "hasFullContent": true,
           "hash": "c7db7bf5591b180a7dfd700b539549413530ade6fdc71006fd7dfc8451f7789e",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "本周GitHub热门的7个开源项目：英伟达NOCA在独立虚拟机并行运行多Agent操作电脑并核对任务；Cinetic助Agent用代码做宣传片并出源码；Arke后台加载，列百万空文件需2.5秒，快于系统自带5.7秒；Google的GNM分离控制3D角色外貌与表情；DSH Go支持手机运行DeepSeek Harness；TailRemote用浏览器远程控电脑；Blood语言支持增量检查与按需测试，360万行改一行重检约0.2秒。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:23:29+08:00"
         }
       ]
     },
@@ -231,9 +231,9 @@
           "contentLength": 7049,
           "hasFullContent": true,
           "hash": "dde5057b4f2a7b0d7a9f6341d5908b354135fcbeb412a32c47f26a1bd8083317",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "摩尔线程在MUSA开发者大会上展示全国产晶圆，揭晓历时三年、联合数百家伙伴打造的“庐山”工程，宣布打通从芯片设计、制造封测到智算集群的全链条国产化。面向十万亿参数大模型，其发布旗舰GPU S6000、C256超节点、夸娥3.0十万卡集群方案，以及推理卡T1000、96GB显存显卡S180等新品，并推出MUSA 6软件栈，借智能体加速代码迁移与算子优化。目前京东计划与其共建十万卡集群，MUSA开发者破百万，国产算力产业链与生态正加快连通。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:20:21+08:00"
         },
         {
           "title": "翁家翌365字节代码复现宇树转笔，“训具身模型的都是骗子”",
@@ -243,9 +243,9 @@
           "contentLength": 2958,
           "hasFullContent": true,
           "hash": "555f198a05d5963664cfb5c34243a087b76d5a88175377f106f7b5f18ccb036b",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "宇树开源灵巧手转笔方案后，翁家翌让GPT-6.3 Astra在禁用神经网络、梯度下降和人类示范下，仅靠仿真交互生成365字节代码复现转笔。程序通过循环8个手势控制关节，1024次测试成功率89.2%，换粗笔调整后达90.1%。他称这种让模型自主实验并写代码的方法为启发式学习，此前也借此做出66%准确率的ImageNet分类器。翁家翌直言训具身神经网络的公司都是骗钱，认为未来机器人可现场写代码泛化，神经网络或只是通向AGI的中间态。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:22:32+08:00"
         },
         {
           "title": "OpenAI金融组Leader：人大附校友",
@@ -255,9 +255,9 @@
           "contentLength": 4889,
           "hasFullContent": true,
           "hash": "e0befa8262f01f1b2f3f2a0f927aab242128d2e35de6808e4c97d6ef0f4c55c0",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI于12月22日升级ChatGPT for Financial Services，针对GPT-6.3 Astra打造专属金融搜索索引，结合真实金融交易开展后训练，并接入LSEG与Grata Intelligence数据及企业筛选、Office联动等功能，重点强化金融推理与判断能力。该模型在Excel建模等多项金融测评中登顶且单次任务成本大幅降低，但在严格标准下任务通过率仅29.3%，尚难完全替代分析师。此次研发由人大附中校友、宾大三学位得主战文婷带队，她曾在华尔街量化机构AQR任职四年，2024年加入OpenAI并参与了o1等推理模型研究。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:21:37+08:00"
         },
         {
           "title": "量子位编辑作者招聘",
@@ -267,9 +267,9 @@
           "contentLength": 1697,
           "hasFullContent": true,
           "hash": "97ca955fc28031245ba4c10b1e4de69155a03ea7efbf2f3d27d8cf7259baa806",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位发布全职编辑作者招聘启事，工作地点在北京中关村，面向社招（编辑、主笔、主编各层级）及应届校招（含可转正实习）。招聘分为三大方向：AI产业方向聚焦芯片、AI Infra与云计算等基建层进展及技术解读；AI财经商业方向关注创投融资、财报解析与资本动向；AI产品方向侧重AI软件应用及硬件终端落地与评测。平台提供行业TOP薪资、绩效福利及主编一对一指导，应聘者可将简历与代表作品发至zhaopin@qbitai.com。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:22:07+08:00"
         }
       ]
     }
