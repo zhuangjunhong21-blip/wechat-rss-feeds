@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-31T07:25:38+08:00",
+  "generatedAt": "2026-12-31T07:31:11+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 10,
@@ -21,9 +21,9 @@
           "contentLength": 3456,
           "hasFullContent": true,
           "hash": "ab300ff5f711699f8f72e179d534988bb1db70fa4e9fd306f1e8b5630af21243",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "网传Gemini 4 Carbon种子图均系伪造，但谷歌母公司向SEC证实，圣诞期间攻击者利用员工凭证漏洞侵入云端测试环境，窃取了Gemini 4 Carbon与Hydrogen的代码副本。公告排除了数据泄露却未提模型权重，结合重大披露门槛与出站风控，完整窃取权重虽难，但可能存在暴露或部分读取；即便仅代码外泄，其推理优化与风控规则亦存隐患。此事暴露了测试环境权限宽松的盲区，说明全球尚无实验室达SL5级防护标准，行业安全重心须转向内部防线加固。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:26:13+08:00"
         }
       ]
     },
@@ -51,9 +51,9 @@
           "contentLength": 2010,
           "hasFullContent": true,
           "hash": "788703b664e0b552af6028e8ec7d005194b079086f79476da06dc0a69546d513",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "谷歌证实其云端测试环境于12月24日至25日遭入侵，黑客利用员工凭证漏洞窃取了Gemini 4 Hydrogen与旗舰模型Carbon的代码副本。谷歌已阻断访问，称未发现数据或其余模型受损，FBI已介入，Alphabet也将其列为重大安全事件。由于公告未说明是否泄露核心模型权重，外界担忧权重外泄会引发独立部署并移除安全限制的风险。尽管谷歌八天前刚推出网络安全模型Titanium，却仍因传统凭证漏洞失手，凸显AI巨头依然面临基础安全隐患。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:27:16+08:00"
         },
         {
           "title": "突发！Gemini 4 代码被盗/手机电脑家电退出2027国补/曝英伟达RTX 6090最快明年2月上市",
@@ -63,9 +63,9 @@
           "contentLength": 14539,
           "hasFullContent": true,
           "hash": "1473289c449ad36e318dc6a5f208674a5be39be46438708dc18cab0ef38b6cd4",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "本期科技资讯涵盖政策、AI、硬件与汽车机器人动态。2027年国补移出手机和平板，纳入清洁机器人与新能源车，深圳对超6000元电子产品每件补500元。AI方面，Google披露两款Gemini 4模型部分代码被盗，未涉用户数据；Anthropic回应Claude设备检测争议并停测。产业方面，摩尔线程发布新显卡，传英伟达RTX 6090最快明年2月上市；比亚迪获L3测试牌照但现款无法OTA，美国扩大特斯拉门把手调查；蚂蚁灵波完成60亿元融资。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:28:04+08:00"
         }
       ]
     },
@@ -141,9 +141,9 @@
           "contentLength": 2114,
           "hasFullContent": true,
           "hash": "98ff598dae07a5ca3f9e07f2aa3b232e7b60cb912718e3a2edcfb1d7dfa690e4",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "模思智能推出国产 Skydive 产品 Mossdive（纸飞机）并上线 macOS 端。它结合全双工与电脑操控，基于 MOSS-Live 前后台协同架构，前台处理低延迟视听对话，后台异步执行检索、推理与工具调用并共享状态，可边听边看并随时打断纠偏，原速演示覆盖办公、查机票、建模与游戏等场景。作者认为，这种同屏共驾让人重回实时协作回路，虽音视频流成本仍高，但桌面端 AI 关键在于压低实时听、看、动手的延迟与摩擦。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:27:16+08:00"
         }
       ]
     },
@@ -177,9 +177,9 @@
           "contentLength": 341,
           "hasFullContent": true,
           "hash": "ee105d6e4a099f548feaf5ed96cba48bb035bf52b0b8442058720f7536c033df",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者用 6.3 Astra 制作了视频背景更换和 MR 特效，原本只是随意尝试，最终效果超出预期。该方案零绿幕、零动作捕捉、零激光雷达，仅靠纯单目手机视频即可完成。技术流程基于 Python、C++17、Blender 5.2 等，结合 MediaPipe 人脸追踪、RVM 抠像与 DAViD 深度法线重建，实现光流运动补偿、三维反投影、自研点云渲染、程序化植被生长、HDR 光照重建、人物重打光、眼镜反射及景深运动模糊。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:26:13+08:00"
         }
       ]
     },
@@ -195,9 +195,9 @@
           "contentLength": 4492,
           "hasFullContent": true,
           "hash": "80f30ec9b78e9c603439cfeee576207a61aaa508b812114a97e507b9a460fcbc",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "可灵4.5 Preview凭借45秒直出与强动态表现，让AI动画跨过商用临界点，催生个人动画导演风口。为解决长片成本与流量难题，B站自研平台updream联合可灵AI发起双百万挑战赛，依托社区生态、长片工作台与智能路由，借花火商单扶持（第一梯度签约作者人均收入超200万元）跑通变现闭环。针对不支持多图参考的局限，实操技巧包括素材拼图作首帧加约束、五维度定画风、区分镜头与角色帧率并拆解打斗配合停顿增打击感，助力普通人实现原创动画连载。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2026-12-31T07:27:16+08:00"
         }
       ]
     },
