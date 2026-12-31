@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2027-01-01T07:09:26+08:00",
+  "generatedAt": "2027-01-01T07:17:04+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 9,
@@ -21,9 +21,9 @@
           "contentLength": 4103,
           "hasFullContent": true,
           "hash": "e5ef6025601b78c80b785c58b510faff41e179fe0782c17a37c322b8c10fd7e7",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Sand.ai 在 2026 年底发布视频模型 MAGI-2.5，主打加量不加价，支持 4 至 30 秒 1080p 有声视频，国内 API 维持每秒 0.3 至 0.5 元，参考素材增至 70 个。APPSO 实测了其高速运动、人物表情、环境音转场、多人重叠对白及运镜反转表现，并让 Agent 自主完成剧本分镜、调用该模型拍出 90 秒跨年动画《倒数第一》。文章指出，MAGI-2.5 以开源、低价和强指令遵循服务实际创作，适配 Agent 协作并降低制作成本。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:14:22+08:00"
         },
         {
           "title": "数学界等了 60 年的「大一统」，要被 1800 万行 AI 代码拿下了？",
@@ -33,9 +33,9 @@
           "contentLength": 2490,
           "hasFullContent": true,
           "hash": "2d7c66829dcc35fc8ec360ac91d7dab6259b995762cae87d65f454ce3cdf6435",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "圣诞节，匿名用户在 GitHub 上传近 1800 万行 Lean 代码，声称证明了任意数域上 GLₙ 的朗兰兹互反律及大黎曼假设等难题。朗兰兹纲领连通数论与自守形式，若证明成立，大批带条件的数学结论将成为无条件定理。因代码重合且注释提及 Claude，外界猜测作者为 Anthropic 研究员 Alpöge。目前 MIT 数学家正借助 Claude Code 独立验证，8 项检查中 5 项通过、1 项运行中、2 项因数据庞大暂无结论，暂无否定结果。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:14:50+08:00"
         },
         {
           "title": "Claude 封号封到了马斯克头上！Grok 秘密蒸馏被抓包？本人紧急回应：我先停的",
@@ -45,9 +45,9 @@
           "contentLength": 3368,
           "hasFullContent": true,
           "hash": "767cd7dbf47e81dcd70397e8ea0b6f678a0f1527001f84648d4bbfcad41ef783",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "《纽约时报》披露，SpaceX 工程师过去一年多秘密用 Claude 蒸馏训练 Grok，致 Anthropic 多次限制访问，波及特斯拉。马斯克回应称，相对 Grok 约 130 万亿训练 Token，相关样本微不足道；停用是他因“受污染数据”归属争议主动决定，现已解决且特斯拉签了长期协议。类似竞合也见于 SpaceX 与 OpenAI。Anthropic 作为其最大算力租户贡献三季度超三分之一营收，双方既竞争又深度绑定。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:14:35+08:00"
         }
       ]
     },
@@ -63,9 +63,9 @@
           "contentLength": 7090,
           "hasFullContent": true,
           "hash": "b886a5a1bc2eadf6fd4df5dc5c7d7a94d7032c7579b0ed7e40fd020f3bbddbd2",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "硅谷投资人Elad Gil预判2027年AI发展将再快10倍。他指出，AI指数级跃升与人类线性消化造成“时间错位”，资金正直接转化为劳动力。2027年AI默认形态将转向智能体集群，企业需重构组织架构，行业已步入弱自我改进阶段。网络安全是最紧迫的风险，生物医药、芯片等领域将迎来突破。此外，工具选择权正向AI转移，开源主导业务落地，跨界“大合流”加速市场洗牌，创业应更快放弃。他最终认为，技术扩散终将追平错位，AI将推动攻克绝症与科学发现。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:11:24+08:00"
         },
         {
           "title": "Kimi首个Flash模型发布，最新实测来了！",
@@ -75,9 +75,9 @@
           "contentLength": 421,
           "hasFullContent": true,
           "hash": "87cf546f237890a88209b9ebb189f23a355c296e443afdfa832659c71c3f05b4",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Kimi发布首款Flash模型K3.2 Flash，支持100万Token上下文及图片、视频输入。作者让其全程编写Blender代码搭建“昆仑仙山盘龙”3D动画场景，包含云海、宫殿和盘旋金龙。实测整体效果不错，但部分建模细节有待优化，且偶尔在细节上耗时较多。官方评测中，其在33项对比里有29项领先DeepSeek-V4.1-Flash-1214，3D建模得分42.3，高于对方35.6。日常建议选Low或High档，复杂编程与建模可试Max档。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:11:24+08:00"
         }
       ]
     },
@@ -93,9 +93,9 @@
           "contentLength": 6805,
           "hasFullContent": true,
           "hash": "c6f20abe0106d793551831123ff45a27ccbf98752f39719192cd85ec2870a6c6",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "整个世界正加速Agent化，越来越多创业者已默认用户拥有多个Agent，给Agent做产品大有可为。文章盘点了12月值得关注的12款AI产品，覆盖五个方向：个人助手从语音交互、决策分发及金融客户管理切入；交互端探索眼动追踪与手机操控硬件；记忆层聚焦短录音沉淀和跨工具共享历史对话；基础设施提供持久云电脑、多Agent共用电脑及供其询价付费的数据交易平台；游戏领域则尝试为编程Agent配开发工具，并将AI短片改造成互动游戏。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:13:26+08:00"
         }
       ]
     },
@@ -129,9 +129,9 @@
           "contentLength": 3337,
           "hasFullContent": true,
           "hash": "45c2816a088593d02b3b5489013bd0d05a959572cffcaa2677134d052b6385e0",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者回顾了2026年成为父亲、离职转型自由职业、共建三本开源书籍及探索AI硬件等个人变化，并总结了行业观察。他认为AI已从对话迈向实际办公，个人上下文积累不可或缺；Jev决策模型使高频判断回归轻量快速路线；模型自我进化核心在于可靠验证与数据飞轮；端侧开源模型突破正推动个人智能体与AI硬件落地。他指出，工具门槛降低和模型高频迭代会抹平信息差，真正的护城河是对真实痛点的感知、沉淀可复用业务上下文的能力及长期建立的人际信任。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:13:43+08:00"
         }
       ]
     },
@@ -147,9 +147,9 @@
           "contentLength": 6493,
           "hasFullContent": true,
           "hash": "f966bca71a9f267e28ad8d4b280d87ae847f17dd1d1757c95bc57bf6ba4846f8",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "回顾2026年Agent普及、模型能力跃升、数学猜想被攻克及应用供给暴增等剧变，作者借《三体》概念指出，AI正将世界带入“乱纪元”。由于技术以月甚至周计的更新周期首次短于人类成长周期，稳定预期与时间复利正在失效。但AI也大幅缩短了从想法到现实的周期，降低了探索试错成本并瓦解旧壁垒，为挑战者打开新机遇。面对2027年，应摒弃看清未来再行动的旧逻辑，通过行动看清未来，践行“行动，实验，再行动，再实验”。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:14:35+08:00"
         }
       ]
     },
@@ -165,9 +165,9 @@
           "contentLength": 893,
           "hasFullContent": true,
           "hash": "c137d2ab97ec0042452458c1c3a51cefa5f9f02fd80feb9f2eba18295b686522",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "2026年，在AI革命下不投资、不炒股，回报反而高于大多数人。这一年A股和美股成交创历史新高，资金高度集中于AI、算力硬件及中国的具身机器人。由于价格由资金流向决定，顶级对冲基金和散户持仓趋同导致市场加速涨跌，投资进入困难模式。资本集中押注背后是更大的不安：人们低估了技术改造数字世界的速度，AI取代工作已成现实并从软件工程师蔓延至更多白领岗位。面对赛博朋克趋势具象化，人们的第一反应是尽快跟上浪潮赚一笔。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:11:24+08:00"
         },
         {
           "title": "2026 年末晚点回访",
@@ -177,9 +177,9 @@
           "contentLength": 41997,
           "hasFullContent": true,
           "hash": "e2d186dc4b6eb33b834125226e32565d7c42436fd7105818535176a7a13f5745",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "2026年末，晚点团队回访了经济学家、投资人、企业家、AI创业者及网约车司机、县中老师等不同群体，记录他们年度重要事件、冲击时刻、力量来源与新年愿望，并追问人何时感到不可被AI替代。在技术剧变与秩序动荡中，受访者既直面AI引发的行业重构、泡沫风险、智能垄断隐忧与职场压力，也看到具身智能、新药研发与创造力解放等机遇。面对AI突破能力边界，人们回归对健康、陪伴、好奇心与真实情感的珍视，不少人认为人的价值未必在于胜过AI，而在于亲身体验。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:13:26+08:00"
         },
         {
           "title": "一盒 3.9 元的鲜奶背后，中国零售正在重写零供规则",
@@ -189,9 +189,9 @@
           "contentLength": 8795,
           "hasFullContent": true,
           "hash": "1f9a86e247f949a1f17076e5e333b0069865d2e4054d7f0b3ac240e5dc86fbd4",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "新零售平台正通过介入供应链与自有品牌重塑零供关系，成为供应商的直接竞争者。在消费比价趋严与原奶低价下，沃尔玛、盒马等依托前置仓和冷链，以低价自有品牌切入纯奶及深加工乳品，压缩品牌溢价。乳企随之转向直供与代工以拓展渠道、消化产能，但直供毛利承压，靠风味创新亦难夺回定价权。虽有头部乳企借股权和长约绑定奶源守住制造环节，却难挡零售商比价。如今自有品牌与定制共创已扩至全品类，集中订单正倒逼供应链向跨区域整合与规模化稳定交付演进。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:12:32+08:00"
         }
       ]
     },
@@ -207,9 +207,9 @@
           "contentLength": 33628,
           "hasFullContent": true,
           "hash": "def9978426f8a832d74ed0229717037f25121654ee971d9d7789d5b41adca174",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "Sand.ai在开源MAGI-2权重次日发布视频模型MAGI-2.5，全面面向个人与企业开放。新版本优化了前代短板，提升画面干净度与稳定性、声音层次、人物表演及Agent指令遵循能力；维持1080P、最长30秒规格，参考素材增至70个且加量不加价，即时输出0.5元/秒，批量API六折。作者经国风武侠、怪兽惊悚、港台偶像剧与古装战争四组实测，验证了其在运镜、特效融合、真人演技及纯文字生成配角上的表现，认为适合优先用于真人实拍AI短剧创作。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:13:51+08:00"
         }
       ]
     },
@@ -225,9 +225,9 @@
           "contentLength": 4485,
           "hasFullContent": true,
           "hash": "018c0ac68aae521ec034386fde1ccc84a6f97a6b56fa1194cd11264597ef9c48",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "自变量机器人与云深处科技达成合作，将通用具身大模型WALL-B部署于联合研发的四足机器人Quanxta Q1，在电力运维现场完成开柜门、按按钮等精细操作。WALL-B依托世界统一模型架构，具备部件级理解、原生本体感与端侧自主决策能力，实现跨硬件泛化。同时，自变量更新衍进平台，首次以具身MaaS模式向行业开放模型能力，助力从预训练模型起步完成适配部署。模型能力标准化交付正推动具身智能迈向规模化落地，并有望借真实数据反哺形成正向飞轮。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:11:25+08:00"
         },
         {
           "title": "不愧是国模生图第一！实测阿里Qwen-Image-3.5",
@@ -237,9 +237,9 @@
           "contentLength": 4442,
           "hasFullContent": true,
           "hash": "670667c3c3f4e8012f75eec75fe3208216d06513d01c5b1744ae8a98054cd4c3",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "阿里Qwen-Image-3.5拿下Arena三大图像榜国模第一，单图编辑1481分与GPT-Image-2.6打平，官方称其可百轮连续编辑且非修改区像素级一致。实测用同原图与提示词不抽卡连改10轮：ChatGPT真实感与人物交互更优但多轮易损画质；千问画质保持更稳，仅局部细节与交互有瑕疵。此外验证了其10图融合能力，以及原生RGBA透明底、联网查参考、多语言排版特性；其单图成本中位数为对手五分之一，全部2K实测仅花2.76元。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:12:25+08:00"
         },
         {
           "title": "4B开源模型打赢GPT-5.4？秘诀是给它请了个“反面教师”",
@@ -249,9 +249,9 @@
           "contentLength": 3699,
           "hasFullContent": true,
           "hash": "253fe48ce34ba3c7aa0fec088af9839fe0d98fba6c075e5f8946ea22b337b794",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "针对传统视觉蒸馏易产生视觉捷径、模型缺少视觉证据仍能猜答案的问题，厦门大学与Moxin Technology团队提出CV-OPD框架。该方法共享参数构建正负视觉教师，分别输入答案相关与无关区域，以对比散度损失拉近学生与正向教师分布、拉远与负向教师分布，并用差异感知门控筛选样本、聚焦关键Token。基于Qwen3.5-4B仅用6241条数据训练一轮，其在六项细粒度视觉评测平均准确率达78.24%，提升了目标注意力占比并减少幻觉。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:12:32+08:00"
         },
         {
           "title": "量子位编辑作者招聘",
@@ -261,9 +261,9 @@
           "contentLength": 1697,
           "hasFullContent": true,
           "hash": "255d6053e6fd305fbe9fee24c0d3af099f9062c3c9ce49cb1cb30541173ff6fa",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位发布北京中关村全职编辑作者招聘，面向社招编辑、主笔、主编及可实习转正的应届生。招聘设三大方向：AI产业方向跟进芯片、AI Infra与云计算等基建进展；AI财经方向聚焦创投、财报解析与资本动向；AI产品方向关注AI软硬件终端落地及评测。团队提供行业头部薪资福利、主编一对一指导及产业资源，应聘者可将简历和代表作发至zhaopin@qbitai.com。截至2025年，量子位全网用户超700万，日均阅读量200万以上。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:12:32+08:00"
         }
       ]
     }
