@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2027-01-01T07:17:04+08:00",
+  "generatedAt": "2027-01-01T07:22:29+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 9,
@@ -111,9 +111,9 @@
           "contentLength": 3481,
           "hasFullContent": true,
           "hash": "50d3a80e346a1940b1a0bbda5ff9a7344daa7dbd59447f70bde967263bc4cae1",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "作者从美国56岁计算机教授因AI抢走学生工作而辞职、自己却用Claude做出80个应用一事切入，探讨为何年轻人没活干而老教授干不完。文章指出，按明确要求写代码的初级工作正被AI替代，教授则转为扮演老板角色，负责选题、定标准和拍板上线。但作者强调，只顾多做应用远远不够，关键是从身边真实痛点中筛选值得付费的问题，并确认对方已为此付出时间或金钱。最后，作者结合自己创业两周年的经历建议，别再等别人派活，应主动给自己和AI派活。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-01T07:21:02+08:00"
         }
       ]
     },
