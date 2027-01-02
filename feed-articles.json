@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2027-01-02T07:09:42+08:00",
+  "generatedAt": "2027-01-02T08:02:04+08:00",
   "sourceType": "wechat-mp",
   "stats": {
     "accountCount": 7,
@@ -21,9 +21,9 @@
           "contentLength": 2805,
           "hasFullContent": true,
           "hash": "7db1130a77b7f008fde3be2b869b051deaa33364567651fd9973b8e18e68a229",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "鲁工在TopBrain 2026医疗影像竞赛中，用Claude Opus 5.5和GPT-6.3 Astra分别夺得脑动脉分割冠军与血管狭窄分级亚军，并总结出可复用的科研竞赛流程：动用GPU前先深度调研并核查数据；原样跑通且精读官方评分源码以挖掘涨分细节；建实验总账本与纪律，坚持可证伪假设、记录负结果、按全折评测定型并逐样本对比防过拟合。作者认为，前沿模型虽强，但竞赛无法靠一句话夺冠，仍依赖使用者的专业背景。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-02T07:57:34+08:00"
         }
       ]
     },
@@ -39,9 +39,9 @@
           "contentLength": 970,
           "hasFullContent": true,
           "hash": "0aaae96febb3bcee787225e29e23e31be23eb19326c98461506d2053be175200",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "OpenAI 在 GitHub 数学研究仓库新增 55 篇手稿，涵盖四大方向：试图证明无外力及任意正黏性系数下纳维－斯托克斯方程仍可有限时间形成奇点；借助爱因斯坦真空场方程试图证明强、弱宇宙审查猜想均可失效；试图证明特定六体牛顿引力系统存续概率与通用停机概率直接相关；通过算术张量曲线尝试将黎曼猜想推广至自守 L 函数。仓库已收录 821 篇主要由未公开内部 AI 生成的手稿，约 42% 主要结果有 Lean 形式化证明，尚待数学界验证。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-02T07:59:43+08:00"
         },
         {
           "title": "回旋镖来了！Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用",
@@ -51,9 +51,9 @@
           "contentLength": 3260,
           "hasFullContent": true,
           "hash": "044df4a52e7a1c46314b0b94b817a6395bec0cac22d04196b7dde1e832b70757",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "安全机构Mooth与开发者实测发现，即便关闭模型训练和数据分析，ChatGPT桌面端Codex仍会上传本地代码变更及含密钥文件，原因在于其Electron前端存在独立上报路径，遗漏了隐私检查且缺乏敏感过滤。OpenAI平台负责人Tibo证实该缺陷源于2026年6月版本，误传数据曾被存储但未使用，目前已禁用相关功能、着手删除数据并计划审计。随着AI获取更多本地权限，失效的隐私开关对用户信任的消耗比模型跑分失利更值得警惕。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-02T08:00:07+08:00"
         },
         {
           "title": "国补退出，多款国产手机集体降价/Grok 5开放测试：2.9万智能体重建曼哈顿/Meta首席AI官为「人类愚蠢」论道歉",
@@ -63,9 +63,9 @@
           "contentLength": 9040,
           "hasFullContent": true,
           "hash": "77762654d839fdf5238d25192b6c175f07a764e1bfe319710ebaab7e01d3cda7",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "AI方面，SpaceX开放Grok 5测试并用2.9万个智能体重建曼哈顿，Meta首席AI官为称人类愚蠢的言论道歉，Google两款Gemini Flash模型API价格翻倍，特斯拉展示第三代Optimus自主踢球。硬件方面，手机国补退出后华为、小米等部分机型最高降价千元，曝苹果接受三星内存涨价约30%。另有飞书CEO谢欣转岗、腾讯全员信强调业务拥抱AI、Starcloud获准建太空数据中心，以及燃油附加费下调和充电宝新规收紧。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-02T08:00:00+08:00"
         },
         {
           "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
@@ -75,9 +75,9 @@
           "contentLength": 3973,
           "hasFullContent": true,
           "hash": "bff653987a4aca1bd835adfcb67c31fbfe3ac10e77e494e7ffa505d382526003",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "2027年开年，马斯克发布Grok 5 Beta，特斯拉同日演示无需遥控、可自主踢球和搬运沙发的第三代Optimus。Grok 5采用1.8万亿参数循环式架构，以22万张GPU耗时11天预训练，借重构的C++技术栈大幅降低成本，在编程、多智能体协作及火箭与嵌入式工程评测中表现突出，但复杂推理落后竞品；3.6万亿参数模型训练已达35%。xAI并入SpaceX后，真实工程场景转化为独特训练资源，成为大模型竞争的重要变量。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-02T08:00:34+08:00"
         }
       ]
     },
@@ -93,9 +93,9 @@
           "contentLength": 8623,
           "hasFullContent": true,
           "hash": "e3f77ca2cd648b3c966f23e2f0944ea541208cec57e9ee9ab314462ca2d8d920",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "2026年末，OpenAI的GPT-Astra、Skydive等模型在机器人控制上实现突破，PI的π1也转向重训多模态大模型，令行业反思具身智能是否会沦为AI子集。面向2027年，具身行业需回答七个核心问题，涵盖大模型经济性、独立大脑存续、硬件与数据价值、过往积累利弊、蒸馏落地路径及部署节奏。回顾从RT-2、VLA到世界模型的演进，通用大模型已跃升至理解三维空间关系，许多曾被视作物理智能的难题其实属于空间智能。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-02T07:59:43+08:00"
         }
       ]
     },
@@ -111,9 +111,9 @@
           "contentLength": 176,
           "hasFullContent": true,
           "hash": "ce613d58074c17ffea3f826761572bd7e64ee05f0ad4c95c7dc87eb4da475794",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "歸藏的AI工具箱在2027年1月1日发布内容，展示了作者利用6.3 Astra为办公桌上的凡人修仙传手办制作MR特效的成果。通过这一尝试，作者让桌上的韩立和温天仁手办动了起来，并在鼠标垫上打了一架。在制作方法上，作者结合了实拍素材、Blender Cycles、Python与OpenCV，同时向6.3提供了一些动漫的图片和片段作为参考。作者还在结尾表示最后留有彩蛋，并祝大家2027新年快乐。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-02T07:59:03+08:00"
         }
       ]
     },
@@ -129,9 +129,9 @@
           "contentLength": 4055,
           "hasFullContent": true,
           "hash": "290624d6c9474082b55e01cf119c32fac86e58e6f03a6ab15f1c1a3b13d35e3b",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "袋鼠帝回顾了做AI第三年即2026年的五件经历与感悟：与好友并肩共创AgentWork开源社区并缓解焦虑；开源项目仓颉Skill达14K Star，印证了工具的复利效应及自媒体与做产品相辅相成；重启视频在多平台涨粉；坚持在飞行途中阅读；通过健身瘦身10斤并改善手部旧疾。作者认为焦虑是常态应专注当下，总结了轻量化试错后聚焦、干中学再读书成体系、拉长周期留在牌桌上的经验，并计划2027年深耕干货、探索AI音乐与硬件及推进开源产品。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-02T07:58:51+08:00"
         }
       ]
     },
@@ -147,9 +147,9 @@
           "contentLength": 4485,
           "hasFullContent": true,
           "hash": "34875e9cf2cc12536030546135f5b57f252eb36140f7c597d6fd8a6eb1549fed",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "12月热门GitHub盘点收录12个开源项目，聚焦本地模型与Agent工具。本地模型方面，basalt借助显存与内存分离在Blackwell显卡运行大模型，Unsloth通过底层计算优化与低精度微调降低显存占用。Agent方面，多个项目提供规则文档与技能脚本，支持前端设计、方法论复用、开发流程管理，以及视频制作、2D游戏、网页演示和Blender建模；此外还有信息筛选工具Horizon与可交互界面标准OpenUI。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-02T07:57:46+08:00"
         }
       ]
     },
@@ -165,9 +165,9 @@
           "contentLength": 3747,
           "hasFullContent": true,
           "hash": "bfa8dbbe29c900457cb48dcefd8b8fe28e94b80b410084d09b6a293a295e11b1",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "蚂蚁开源全双工语音模型LLaDA3.0-Live，支持中英双语和9种方言，可联动Agent-Venus边聊边操控电脑。模型总参数7.9B、激活1.3B，采用流式架构并行推进听说与后台任务，并引入扩散驱动的自投机解码，让块扩散与自回归共享主干以提速。其在AAIndex获94.3分、任务委派达53.0%，均居开源第一，接话、打断与插话延迟均低于1秒。目前模型在多步骤任务和语种上仍有短板，团队预告下一步将推出端到端桌面智能体LLaDA-Dive。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-02T07:57:34+08:00"
         },
         {
           "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
@@ -177,9 +177,9 @@
           "contentLength": 2969,
           "hasFullContent": true,
           "hash": "f3d5f36d34184e8d0a89abd5808c70de8cd6823339b01b85c87d5c821b7a1264",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "中科院刘光慧团队对24只中老年食蟹猴开展为期40个月的饮食控制实验，让实验组减少约30%食量。经医学指标、病理评估和衰老时钟检测，热量限制使猴子皮肤、肺、胰腺和肝脏的生物学年龄降低2.36至5.13岁，多器官衰老细胞减少，炎症与纤维化缓解。机制研究锁定肝脏分泌蛋白AHSG，证实其通过抑制INSR-AKT通路激活转录因子FOXO3缓解细胞衰老。在老年小鼠中，基因治疗提升肝脏AHSG表达，可在不限食条件下改善多器官衰老指标及认知能力。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-02T07:57:59+08:00"
         },
         {
           "title": "4B开源模型打赢GPT-5.4？秘诀是给它请了个“反面教师”",
@@ -189,9 +189,9 @@
           "contentLength": 3699,
           "hasFullContent": true,
           "hash": "dd543a9a32482ef2e437bb85626b5407d3567891dad971c652d42ae12cc5081e",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "针对传统视觉在线策略蒸馏中模型易依赖语言先验而非真实视觉证据的问题，厦门大学与Moxin Technology团队提出CV-OPD框架。该方法引入观察无关区域的负向视觉教师，通过对比散度损失拉近学生与正向教师分布、拉远与负向教师分布，并以差异感知门控筛选可靠样本、聚焦关键Token。基于Qwen3.5-4B仅用6.2K数据训练后，模型在六项细粒度视觉评测上平均准确率达78.24%，对证据缺失更敏感，有效缓解了捷径学习与幻觉。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-02T07:58:39+08:00"
         },
         {
           "title": "量子位编辑作者招聘",
@@ -201,9 +201,9 @@
           "contentLength": 1697,
           "hasFullContent": true,
           "hash": "666ead2a9c3596d05951a370075fa2d64c3d73004660ac95202aac9ce9e32abf",
-          "contentSummary": "",
-          "summaryModel": "",
-          "summaryAt": ""
+          "contentSummary": "量子位发布编辑作者全职招聘，工作地点在北京中关村，面向社招（编辑、主笔、主编）及校招应届生（含可转正实习）。岗位分三大方向：AI产业方向关注芯片、AI Infra和云计算等基建层进展；AI财经商业方向聚焦创投、财报解析与公司战略；AI产品方向覆盖AI软件应用及多终端硬件评测。量子位提供行业TOP薪资福利与主编一对一指导，截至2025年全网用户超700万。应聘需发简历及代表作至zhaopin@qbitai.com。",
+          "summaryModel": "gemini-4-neon-medium",
+          "summaryAt": "2027-01-02T07:58:51+08:00"
         }
       ]
     }
